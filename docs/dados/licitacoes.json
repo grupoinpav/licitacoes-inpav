@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-11-28T20:15:49",
+ "atualizado_em": "2026-11-29T11:17:23",
  "fontes": {
-  "PNCP": 95,
-  "Jornal Oficial AMM": 50,
+  "PNCP": 94,
+  "Jornal Oficial AMM": 48,
   "Diário Oficial (Querido Diário)": 0
  },
- "total": 208,
+ "total": 207,
  "licitacoes": [
   {
    "id": "AMM-1928459",
@@ -4326,7 +4326,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-11-28T20:15:49"
+   "visto_em": "2026-11-29T11:17:23"
   },
   {
    "id": "03702217000131-1-000062/2026",
@@ -4983,38 +4983,6 @@
     "sarjeta",
     "terraplanagem",
     "vicinais"
-   ],
-   "visto_em": "2026-11-17T14:48:10"
-  },
-  {
-   "id": "AMM-1934151",
-   "fonte": "Jornal AMM",
-   "municipio": "Nova Maringá",
-   "orgao": "Prefeitura Municipal de Nova Maringá",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA CONFECÇÃO, FORNECIMENTO E INSTALAÇÃO DE PLACA INDICATIVA DE OBRA COM SUPORTE, REFERENTE À PAVIMENTAÇÃO ASFÁLTICA EM TRATAMENTO SUPERFICIAL DUPLO (TSD) NA AGROESTRADA BOA SORTE, NO MUNICÍPIO DE NOVA MARINGÁ – MT, EM ATENDIMENTO AO CONVÊNIO Nº 0656-2026 a empresa AMARELINHA COMUNICAÇÃO VISUAL E PRESTADORA DE SERVICOS LTDA com CNPJ nº",
-   "info": "AVISO DE LICITAÇÃO DISPENSA DE LICITAÇÃO 050/2026",
-   "numero": "",
-   "processo": "",
-   "modalidade": "Dispensa",
-   "modo_disputa": "",
-   "forma": "Não informado",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-10-29",
-   "situacao": "AVISO DE LICITAÇÃO DISPENSA DE LICITAÇÃO 050/2026",
-   "link": "https://amm.diariomunicipal.org/publicacao/1934151/",
-   "link_sistema": "",
-   "categorias": [
-    "Pavimentação"
-   ],
-   "termos": [
-    "asfalt",
-    "pavimentacao",
-    "tratamento superficial",
-    "tsd"
    ],
    "visto_em": "2026-11-17T14:48:10"
   },
@@ -6075,7 +6043,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-11-28T20:15:49"
+   "visto_em": "2026-11-29T11:17:23"
   },
   {
    "id": "AMM-1937685",
@@ -6106,7 +6074,7 @@
     "pavimentacao",
     "rodovia"
    ],
-   "visto_em": "2026-11-28T20:15:49"
+   "visto_em": "2026-11-29T11:17:23"
   },
   {
    "id": "AMM-1937826",
@@ -6136,7 +6104,7 @@
     "ampliacao",
     "reforma"
    ],
-   "visto_em": "2026-11-28T20:15:49"
+   "visto_em": "2026-11-29T11:17:23"
   },
   {
    "id": "AMM-1938524",
@@ -6165,7 +6133,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-11-28T20:15:49"
+   "visto_em": "2026-11-29T11:17:23"
   },
   {
    "id": "AMM-1939380",
@@ -6194,7 +6162,7 @@
    "termos": [
     "contencao"
    ],
-   "visto_em": "2026-11-28T20:15:49"
+   "visto_em": "2026-11-29T11:17:23"
   },
   {
    "id": "AMM-1940392",
@@ -6223,7 +6191,7 @@
    "termos": [
     "ampliacao"
    ],
-   "visto_em": "2026-11-28T20:15:49"
+   "visto_em": "2026-11-29T11:17:23"
   },
   {
    "id": "AMM-1944972",
@@ -6252,7 +6220,7 @@
    "termos": [
     "asfalt"
    ],
-   "visto_em": "2026-11-28T20:15:49"
+   "visto_em": "2026-11-29T11:17:23"
   },
   {
    "id": "AMM-1946060",
@@ -6281,7 +6249,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-11-28T20:15:49"
+   "visto_em": "2026-11-29T11:17:23"
   },
   {
    "id": "AMM-1949937",
@@ -6310,7 +6278,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-11-28T20:15:49"
+   "visto_em": "2026-11-29T11:17:23"
   }
  ]
 }
