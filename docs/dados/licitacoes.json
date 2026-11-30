@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-11-29T20:16:00",
+ "atualizado_em": "2026-11-30T11:39:07",
  "fontes": {
-  "PNCP": 94,
-  "Jornal Oficial AMM": 48,
+  "PNCP": 92,
+  "Jornal Oficial AMM": 45,
   "Diário Oficial (Querido Diário)": 0
  },
- "total": 207,
+ "total": 204,
  "licitacoes": [
   {
    "id": "AMM-1928459",
@@ -4326,7 +4326,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-11-29T20:16:00"
+   "visto_em": "2026-11-30T11:39:07"
   },
   {
    "id": "03702217000131-1-000062/2026",
@@ -5163,93 +5163,6 @@
    "visto_em": "2026-11-17T14:48:10"
   },
   {
-   "id": "AMM-1934889",
-   "fonte": "Jornal AMM",
-   "municipio": "Barra do Garças",
-   "orgao": "Prefeitura Municipal de Barra do Garças",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "“Contratação de empresa especializada para execução da obra de reforma e adequação de acessibilidade da edificação onde funciona a Academia de Letras, Cultura e Artes do Centro-Oeste – ALCARTES, situada na Rua Simião Arraya, nº 354, Setor Cidade Velha, no Município de Barra do Garças/MT, com área construída de 405,41 m², incluindo o fornecimento de materiais, mão de obra, equipamentos, ferramentas e demais insumos necessários à completa execução do objeto.” DATA: 17/10/2026",
-   "info": "AVISO DE LICITAÇÃO/EDITAL",
-   "numero": "",
-   "processo": "",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-10-30",
-   "situacao": "AVISO DE LICITAÇÃO/EDITAL",
-   "link": "https://amm.diariomunicipal.org/publicacao/1934889/",
-   "link_sistema": "",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "reforma"
-   ],
-   "visto_em": "2026-11-17T14:56:51"
-  },
-  {
-   "id": "AMM-1934886",
-   "fonte": "Jornal AMM",
-   "municipio": "Barra do Garças",
-   "orgao": "Prefeitura Municipal de Barra do Garças",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "“Contratação de empresa especializada para execução da obra de reforma e revitalização da Praça de Esportes Dr",
-   "info": "AVISO DE LICITAÇÃO/EDITAL",
-   "numero": "",
-   "processo": "",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-10-30",
-   "situacao": "AVISO DE LICITAÇÃO/EDITAL",
-   "link": "https://amm.diariomunicipal.org/publicacao/1934886/",
-   "link_sistema": "",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "reforma"
-   ],
-   "visto_em": "2026-11-17T14:56:51"
-  },
-  {
-   "id": "AMM-1934281",
-   "fonte": "Jornal AMM",
-   "municipio": "Juruena",
-   "orgao": "Prefeitura Municipal de Juruena",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "Contratação de empresa especializada para execução da obra de CONSTRUÇÃO DO HOSPITAL MUNICIPAL DE JURUENA – RENILDA DE FÁTIMA DE MORAES, localizado na Rua São Cristóvão, Quadra 23, Município de Juruena/MT, com área construída de 2.423,30 m², conforme projetos, especificações técnicas, planilhas orçamentárias, memoriais e demais anexos do Edital",
-   "info": "AVISO DE LICITAÇÃO CONCORRÊNCIA PRESENCIAL Nº 004/2026 PROCESSO ADMINISTRATIVO Nº 184/2026",
-   "numero": "4/2026",
-   "processo": "",
-   "modalidade": "Concorrência - Presencial",
-   "modo_disputa": "",
-   "forma": "Presencial",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-10-30",
-   "situacao": "AVISO DE LICITAÇÃO CONCORRÊNCIA PRESENCIAL Nº 004/2026 PROCESSO ADMINISTRATIVO Nº 184/2026",
-   "link": "https://amm.diariomunicipal.org/publicacao/1934281/",
-   "link_sistema": "",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "construcao"
-   ],
-   "visto_em": "2026-11-17T14:56:51"
-  },
-  {
    "id": "AMM-1935337",
    "fonte": "Jornal AMM",
    "municipio": "São Félix do Araguaia",
@@ -6043,7 +5956,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-11-29T20:16:00"
+   "visto_em": "2026-11-30T11:39:07"
   },
   {
    "id": "AMM-1937685",
@@ -6074,7 +5987,7 @@
     "pavimentacao",
     "rodovia"
    ],
-   "visto_em": "2026-11-29T20:16:00"
+   "visto_em": "2026-11-30T11:39:07"
   },
   {
    "id": "AMM-1937826",
@@ -6104,7 +6017,7 @@
     "ampliacao",
     "reforma"
    ],
-   "visto_em": "2026-11-29T20:16:00"
+   "visto_em": "2026-11-30T11:39:07"
   },
   {
    "id": "AMM-1938524",
@@ -6133,7 +6046,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-11-29T20:16:00"
+   "visto_em": "2026-11-30T11:39:07"
   },
   {
    "id": "AMM-1939380",
@@ -6162,7 +6075,7 @@
    "termos": [
     "contencao"
    ],
-   "visto_em": "2026-11-29T20:16:00"
+   "visto_em": "2026-11-30T11:39:07"
   },
   {
    "id": "AMM-1940392",
@@ -6191,7 +6104,7 @@
    "termos": [
     "ampliacao"
    ],
-   "visto_em": "2026-11-29T20:16:00"
+   "visto_em": "2026-11-30T11:39:07"
   },
   {
    "id": "AMM-1944972",
@@ -6220,7 +6133,7 @@
    "termos": [
     "asfalt"
    ],
-   "visto_em": "2026-11-29T20:16:00"
+   "visto_em": "2026-11-30T11:39:07"
   },
   {
    "id": "AMM-1946060",
@@ -6249,7 +6162,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-11-29T20:16:00"
+   "visto_em": "2026-11-30T11:39:07"
   },
   {
    "id": "AMM-1949937",
@@ -6278,7 +6191,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-11-29T20:16:00"
+   "visto_em": "2026-11-30T11:39:07"
   }
  ]
 }
