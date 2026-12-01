@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-01T12:56:29",
+ "atualizado_em": "2026-12-01T21:30:49",
  "fontes": {
   "PNCP": 90,
   "Jornal Oficial AMM": 47,
@@ -2421,35 +2421,6 @@
    "visto_em": "2026-11-25T11:28:38"
   },
   {
-   "id": "01614521000100-1-000138/2026",
-   "fonte": "PNCP",
-   "municipio": "Nova Ubiratã",
-   "orgao": "MUNICIPIO DE NOVA UBIRATA",
-   "unidade": "PREFEITURA MUNICIPAL DE NOVA UBIRATÃ-MT",
-   "esfera": "Municipal",
-   "objeto": "Contratação de empresa especializada para à reforma no barracão do Clube dos Idosos localizada no Distrito de Entre Rios.",
-   "info": "",
-   "numero": "12/2026",
-   "processo": "12",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "Fechado-Aberto",
-   "forma": "Eletrônica",
-   "valor": 196697.7,
-   "abertura": "2026-11-11T08:00:00",
-   "encerramento": "2026-12-04T08:00:00",
-   "publicacao": "2026-11-03T08:42:12",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/01614521000100/2026/138",
-   "link_sistema": "https://transparencia.novaubirata.mt.gov.br/novaubirata/licitacoes/licitacao?id=14180",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "reforma"
-   ],
-   "visto_em": "2026-11-17T13:33:14"
-  },
-  {
    "id": "37464997000140-1-000077/2026",
    "fonte": "PNCP",
    "municipio": "Tabaporã",
@@ -4195,6 +4166,35 @@
    "visto_em": "2026-11-17T13:33:14"
   },
   {
+   "id": "01614521000100-1-000138/2026",
+   "fonte": "PNCP",
+   "municipio": "Nova Ubiratã",
+   "orgao": "MUNICIPIO DE NOVA UBIRATA",
+   "unidade": "PREFEITURA MUNICIPAL DE NOVA UBIRATÃ-MT",
+   "esfera": "Municipal",
+   "objeto": "Contratação de empresa especializada para à reforma no barracão do Clube dos Idosos localizada no Distrito de Entre Rios.",
+   "info": "",
+   "numero": "12/2026",
+   "processo": "12",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "Fechado-Aberto",
+   "forma": "Eletrônica",
+   "valor": 233220.24,
+   "abertura": "2026-12-01T08:00:00",
+   "encerramento": "2026-12-15T08:00:00",
+   "publicacao": "2026-11-03T08:42:12",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/01614521000100/2026/138",
+   "link_sistema": "https://transparencia.novaubirata.mt.gov.br/novaubirata/licitacoes/licitacao?id=14180",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "reforma"
+   ],
+   "visto_em": "2026-11-17T13:33:14"
+  },
+  {
    "id": "04178518000170-1-000028/2026",
    "fonte": "PNCP",
    "municipio": "Santa Cruz do Xingu",
@@ -4444,7 +4444,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-01T12:56:29"
+   "visto_em": "2026-12-01T21:30:49"
   },
   {
    "id": "03702217000131-1-000062/2026",
@@ -6162,7 +6162,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-01T12:56:29"
+   "visto_em": "2026-12-01T21:30:49"
   },
   {
    "id": "AMM-1937685",
@@ -6193,7 +6193,7 @@
     "pavimentacao",
     "rodovia"
    ],
-   "visto_em": "2026-12-01T12:56:29"
+   "visto_em": "2026-12-01T21:30:49"
   },
   {
    "id": "AMM-1937826",
@@ -6223,7 +6223,7 @@
     "ampliacao",
     "reforma"
    ],
-   "visto_em": "2026-12-01T12:56:29"
+   "visto_em": "2026-12-01T21:30:49"
   },
   {
    "id": "AMM-1938524",
@@ -6252,7 +6252,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-01T12:56:29"
+   "visto_em": "2026-12-01T21:30:49"
   },
   {
    "id": "AMM-1939380",
@@ -6281,7 +6281,7 @@
    "termos": [
     "contencao"
    ],
-   "visto_em": "2026-12-01T12:56:29"
+   "visto_em": "2026-12-01T21:30:49"
   },
   {
    "id": "AMM-1940392",
@@ -6310,7 +6310,7 @@
    "termos": [
     "ampliacao"
    ],
-   "visto_em": "2026-12-01T12:56:29"
+   "visto_em": "2026-12-01T21:30:49"
   },
   {
    "id": "AMM-1944972",
@@ -6339,7 +6339,7 @@
    "termos": [
     "asfalt"
    ],
-   "visto_em": "2026-12-01T12:56:29"
+   "visto_em": "2026-12-01T21:30:49"
   },
   {
    "id": "AMM-1946060",
@@ -6368,7 +6368,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-01T12:56:29"
+   "visto_em": "2026-12-01T21:30:49"
   },
   {
    "id": "AMM-1949937",
@@ -6397,7 +6397,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-01T12:56:29"
+   "visto_em": "2026-12-01T21:30:49"
   },
   {
    "id": "AMM-1951891",
@@ -6427,7 +6427,7 @@
     "construcao",
     "servicos de engenharia"
    ],
-   "visto_em": "2026-12-01T12:56:29"
+   "visto_em": "2026-12-01T21:30:49"
   }
  ]
 }
