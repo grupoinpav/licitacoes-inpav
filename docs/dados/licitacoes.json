@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-11-30T20:25:07",
+ "atualizado_em": "2026-12-01T12:56:29",
  "fontes": {
   "PNCP": 90,
-  "Jornal Oficial AMM": 45,
+  "Jornal Oficial AMM": 47,
   "Diário Oficial (Querido Diário)": 0
  },
- "total": 205,
+ "total": 212,
  "licitacoes": [
   {
    "id": "AMM-1928459",
@@ -2020,6 +2020,35 @@
    "visto_em": "2026-11-17T13:33:14"
   },
   {
+   "id": "AMM-1937936",
+   "fonte": "Jornal AMM",
+   "municipio": "Aripuanã",
+   "orgao": "Prefeitura Municipal de Aripuanã",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "Contratação de serviços de empresa especializada para execução de obra de ampliação da garagem da Secretaria Municipal de Meio Ambiente, com área de 101,64 m², neste município de Aripuanã-MT, conforme especificações técnicas, memorial descritivo, projetos e planilhas orçamentárias constantes nos anexos deste instrumento",
+   "info": "AVISO DE LICITAÇÃO CONCORRÊNCIA PÚBLICA N.º 20/2026 PROCESSO ADMINISTRATIVO N°. 185/2026",
+   "numero": "20/2026",
+   "processo": "",
+   "modalidade": "Concorrência",
+   "modo_disputa": "",
+   "forma": "Não informado",
+   "valor": null,
+   "abertura": "2026-12-01T14:00",
+   "encerramento": "2026-12-01T14:00",
+   "publicacao": "2026-11-09",
+   "situacao": "AVISO DE LICITAÇÃO CONCORRÊNCIA PÚBLICA N.º 20/2026 PROCESSO ADMINISTRATIVO N°. 185/2026",
+   "link": "https://amm.diariomunicipal.org/publicacao/1937936/",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "ampliacao"
+   ],
+   "visto_em": "2026-12-01T12:56:29"
+  },
+  {
    "id": "AMM-1940910",
    "fonte": "Jornal AMM",
    "municipio": "Novo Mundo",
@@ -3229,6 +3258,35 @@
    "visto_em": "2026-11-25T11:28:38"
   },
   {
+   "id": "03507498000171-1-000161/2026",
+   "fonte": "PNCP",
+   "municipio": "Aripuanã",
+   "orgao": "MUNICIPIO DE ARIPUANA",
+   "unidade": "PREFEITURA MUNICIPAL DE ARIPUANÃ - MT",
+   "esfera": "Municipal",
+   "objeto": "contratação de empresa para aquisição de 21 (vinte e uma) poltronas individuais novas, destinadas ao Hospital Municipal Santo Antônio, para acomodação de pacientes e acompanhantes, com recursos oriundos do convenio nº 01/2026 TERMO DE CONVENIO 01/2026 - PLANO DE TRABALHO 18/2026 DECRETO 5.925/2026 Recursos remanescente de saldo de Reforma Hospital Nexa, em atendimento as demandas da Secretaria Municipal de Saúde de Aripuanã.",
+   "info": "",
+   "numero": "52/2026",
+   "processo": "213",
+   "modalidade": "Dispensa",
+   "modo_disputa": "Dispensa Com Disputa",
+   "forma": "Não informado",
+   "valor": 13636.56,
+   "abertura": "2026-12-01T09:00:00",
+   "encerramento": "2026-12-08T23:59:00",
+   "publicacao": "2026-11-30T17:45:08",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/03507498000171/2026/161",
+   "link_sistema": "https://transparencia.agilicloud.com.br/aripuana/licitacoes/licitacao?id=8694",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "reforma"
+   ],
+   "visto_em": "2026-12-01T12:56:29"
+  },
+  {
    "id": "03507498000171-1-000133/2026",
    "fonte": "PNCP",
    "municipio": "Aripuanã",
@@ -4297,6 +4355,35 @@
    "visto_em": "2026-11-17T13:33:14"
   },
   {
+   "id": "01362680000156-1-000145/2026",
+   "fonte": "PNCP",
+   "municipio": "Alto Taquari",
+   "orgao": "MUNICIPIO DE ALTO TAQUARI",
+   "unidade": "MUNICIPIO DE ALTO TAQUARI/MT",
+   "esfera": "Municipal",
+   "objeto": "[LICITANET] - REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE ÓLEO DIESEL B S-10, A GRANEL, PARA ATENDER ÀS DEMANDAS DA SECRETARIA MUNICIPAL DE EDUCAÇÃO E CULTURA, SECRETARIA DE MOBILIDADE URBANA, PAVIMENTAÇÃO E SERVIÇOS VIÁRIOS, SECRETARIA DE AGRICULTURA E MEIO AMBIENTE E DA SECRETARIA MUNICIPAL DE INFRAESTRUTURA RURAL, FROTAS E TRANSPORTES DO MUNICÍPIO DE ALTO TAQUARI–MT",
+   "info": "",
+   "numero": "044/2026",
+   "processo": "4066/2026",
+   "modalidade": "Pregão - Eletrônico",
+   "modo_disputa": "Aberto",
+   "forma": "Eletrônica",
+   "valor": 0.0,
+   "abertura": "2026-11-30T10:32:32",
+   "encerramento": "2026-12-17T08:30:00",
+   "publicacao": "2026-11-30T10:32:39",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/01362680000156/2026/145",
+   "link_sistema": "https://licitanet.com.br/sessao/209605",
+   "categorias": [
+    "Pavimentação"
+   ],
+   "termos": [
+    "pavimentacao"
+   ],
+   "visto_em": "2026-12-01T12:56:29"
+  },
+  {
    "id": "06068089000104-1-000070/2026",
    "fonte": "PNCP",
    "municipio": "Tangará da Serra",
@@ -4357,7 +4444,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-11-30T20:25:07"
+   "visto_em": "2026-12-01T12:56:29"
   },
   {
    "id": "03702217000131-1-000062/2026",
@@ -4800,6 +4887,35 @@
     "servicos de engenharia"
    ],
    "visto_em": "2026-11-26T20:32:05"
+  },
+  {
+   "id": "24772246000140-1-000168/2026",
+   "fonte": "PNCP",
+   "municipio": "Lucas do Rio Verde",
+   "orgao": "MUNICIPIO DE LUCAS DO RIO VERDE",
+   "unidade": "Prefeitura Municipal de Lucas do Rio Verde - MT",
+   "esfera": "Municipal",
+   "objeto": "PREGÃO ELETRÔNICO COM REGISTRO DE PREÇOS PARA AQUISIÇÕES DE MATERIAIS DE SINALIZAÇÃO VIÁRIA VERTICAL E HORIZONTAL PARA ATENDER AS NECESSIDADES DO MUNICÍPIO DE LUCAS DO RIO VERDE – MT.",
+   "info": "",
+   "numero": "PE 96/2026",
+   "processo": "182/2026",
+   "modalidade": "Pregão - Eletrônico",
+   "modo_disputa": "Aberto-Fechado",
+   "forma": "Eletrônica",
+   "valor": 0.0,
+   "abertura": "2026-12-01T12:00:00",
+   "encerramento": "2027-01-19T08:00:00",
+   "publicacao": "2026-11-30T11:18:27",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/24772246000140/2026/168",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "sinalizacao viaria"
+   ],
+   "visto_em": "2026-12-01T12:56:29"
   },
   {
    "id": "03162872000144-1-000062/2026",
@@ -5961,6 +6077,65 @@
    "visto_em": "2026-11-28T11:17:51"
   },
   {
+   "id": "01614517000133-1-000088/2026",
+   "fonte": "PNCP",
+   "municipio": "Novo Mundo",
+   "orgao": "MUNICIPIO DE NOVO MUNDO",
+   "unidade": "PREFEITURA MUNICIPAL DE NOVO MUNDO - MT",
+   "esfera": "Municipal",
+   "objeto": "DISPENSA DE LICITAÇÃO PARA AQUISIÇÃO DE 01 (UM) COMPRESSOR DE AR DE 2 HP E 01 (UM) COMPRESSOR DE AR DE 60 PCM, DESTINADOS AO CONTROLE E ACIONAMENTO DAS VÁLVULAS DA ESTAÇÃO DE TRATAMENTO DE ÁGUA – ETA, PARA ATENDER ÀS NECESSIDADES DO DEPARTAMENTO DE ÁGUA E ESGOTO DA SECRETARIA MUNICIPAL DE TRANSPORTE E OBRAS PÚBLICAS DO MUNICÍPIO DE NOVO MUNDO – MT.",
+   "info": "",
+   "numero": "28/2026",
+   "processo": "99",
+   "modalidade": "Dispensa",
+   "modo_disputa": "Não se aplica",
+   "forma": "Não informado",
+   "valor": 40640.0,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-11-30T10:03:46",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/01614517000133/2026/88",
+   "link_sistema": "https://transparencia.agilicloud.com.br/prefnovomundo-mt/licitacoes/licitacao?id=1652",
+   "categorias": [
+    "Saneamento e Água"
+   ],
+   "termos": [
+    "estacao de tratamento",
+    "eta"
+   ],
+   "visto_em": "2026-12-01T12:56:29"
+  },
+  {
+   "id": "15024037000127-1-000091/2026",
+   "fonte": "PNCP",
+   "municipio": "São José do Rio Claro",
+   "orgao": "MUNICIPIO DE SAO JOSE DO RIO CLARO",
+   "unidade": "MMT-PREFEITURA MUN. S. JOSE RIO CLARO",
+   "esfera": "Municipal",
+   "objeto": "Aquisição de fórmula à base de aminoácidos livres, nutricionalmente completa, hipoalergênica, em pó, lata de 400 g (referência: Neocate LCP), por meio da plataforma Contrata+Brasil, destinada ao atendimento, pelo período de 60 (sessenta) dias, dos pacientes assistidos pela Secretaria Municipal de Saúde e Saneamento Básico de São José do Rio Claro – MT que fazem uso exclusivo dessa fórmula como fonte de nutrição",
+   "info": "Contratação realizada por meio do Contrata+Brasil",
+   "numero": "1671/2026",
+   "processo": "1671",
+   "modalidade": "Inexigibilidade",
+   "modo_disputa": "Não se aplica",
+   "forma": "Não informado",
+   "valor": 144000.0,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-01T02:30:47",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/15024037000127/2026/91",
+   "link_sistema": "",
+   "categorias": [
+    "Saneamento e Água"
+   ],
+   "termos": [
+    "saneamento"
+   ],
+   "visto_em": "2026-12-01T12:56:29"
+  },
+  {
    "id": "AMM-1936693",
    "fonte": "Jornal AMM",
    "municipio": "Arenápolis",
@@ -5987,7 +6162,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-11-30T20:25:07"
+   "visto_em": "2026-12-01T12:56:29"
   },
   {
    "id": "AMM-1937685",
@@ -6018,7 +6193,7 @@
     "pavimentacao",
     "rodovia"
    ],
-   "visto_em": "2026-11-30T20:25:07"
+   "visto_em": "2026-12-01T12:56:29"
   },
   {
    "id": "AMM-1937826",
@@ -6048,7 +6223,7 @@
     "ampliacao",
     "reforma"
    ],
-   "visto_em": "2026-11-30T20:25:07"
+   "visto_em": "2026-12-01T12:56:29"
   },
   {
    "id": "AMM-1938524",
@@ -6077,7 +6252,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-11-30T20:25:07"
+   "visto_em": "2026-12-01T12:56:29"
   },
   {
    "id": "AMM-1939380",
@@ -6106,7 +6281,7 @@
    "termos": [
     "contencao"
    ],
-   "visto_em": "2026-11-30T20:25:07"
+   "visto_em": "2026-12-01T12:56:29"
   },
   {
    "id": "AMM-1940392",
@@ -6135,7 +6310,7 @@
    "termos": [
     "ampliacao"
    ],
-   "visto_em": "2026-11-30T20:25:07"
+   "visto_em": "2026-12-01T12:56:29"
   },
   {
    "id": "AMM-1944972",
@@ -6164,7 +6339,7 @@
    "termos": [
     "asfalt"
    ],
-   "visto_em": "2026-11-30T20:25:07"
+   "visto_em": "2026-12-01T12:56:29"
   },
   {
    "id": "AMM-1946060",
@@ -6193,7 +6368,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-11-30T20:25:07"
+   "visto_em": "2026-12-01T12:56:29"
   },
   {
    "id": "AMM-1949937",
@@ -6222,7 +6397,37 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-11-30T20:25:07"
+   "visto_em": "2026-12-01T12:56:29"
+  },
+  {
+   "id": "AMM-1951891",
+   "fonte": "Jornal AMM",
+   "municipio": "Arenápolis",
+   "orgao": "Prefeitura Municipal de Arenápolis",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "O MUNICÍPIO DE ARENÁPOLIS , Estado de Mato Grosso, através da Agente de Contratação e Equipe de apoio, torna público aos interessados que fará realizar, no dia 16 DE DEZEMBRO DE 2026, às 09h00min (Horário Oficial de Mato Grosso), na sala de Licitações da Prefeitura Municipal, situada à Rua Presidente Costa e Silva nº 105/E, esquina com a Rua Castelo Branco, Vila Nova, neste Município de Arenápolis-MT, a CONCORRÊNCIA PUBLICA PRESENCIAL Nº 014/2026, Menor Preço global, com a finalidade de CONTRATA",
+   "info": "AVISO DE LICITAÇÃO CONCORRENCIA PUBLICA PRESENCIAL Nº 014/2026",
+   "numero": "14/2026",
+   "processo": "",
+   "modalidade": "Concorrência",
+   "modo_disputa": "",
+   "forma": "Presencial",
+   "valor": null,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-01",
+   "situacao": "AVISO DE LICITAÇÃO CONCORRENCIA PUBLICA PRESENCIAL Nº 014/2026",
+   "link": "https://amm.diariomunicipal.org/publicacao/1951891/",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao",
+    "servicos de engenharia"
+   ],
+   "visto_em": "2026-12-01T12:56:29"
   }
  ]
 }
