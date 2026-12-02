@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-12-01T21:30:49",
+ "atualizado_em": "2026-12-02T12:52:25",
  "fontes": {
-  "PNCP": 90,
-  "Jornal Oficial AMM": 47,
+  "PNCP": 94,
+  "Jornal Oficial AMM": 54,
   "Diário Oficial (Querido Diário)": 0
  },
- "total": 212,
+ "total": 227,
  "licitacoes": [
   {
    "id": "AMM-1928459",
@@ -2721,6 +2721,35 @@
    "visto_em": "2026-11-22T11:09:43"
   },
   {
+   "id": "15023906000107-1-000171/2026",
+   "fonte": "PNCP",
+   "municipio": "Alta Floresta",
+   "orgao": "MUNICIPIO DE ALTA FLORESTA",
+   "unidade": "PREFEITURA MUNICIPAL DE ALTA FLORESTA - MT",
+   "esfera": "Municipal",
+   "objeto": "EXECUÇÃO DA OBRA DE AMPLIAÇÃO DA ESCOLA MUNICIPAL BENJAMIM DE PADOA - BLOCO ADMINISTRATIVO 180M² CONSTRUIDOS",
+   "info": "",
+   "numero": "198/2026",
+   "processo": "00002118/2026",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "Aberto-Fechado",
+   "forma": "Eletrônica",
+   "valor": 758120.88,
+   "abertura": "2026-12-07T08:30:00",
+   "encerramento": "2026-12-07T08:30:00",
+   "publicacao": "2026-12-01T09:38:41",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/15023906000107/2026/171",
+   "link_sistema": "https://www.gp.srv.br/transparencia_altafloresta/servlet/licitacoes_v2?1",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "ampliacao"
+   ],
+   "visto_em": "2026-12-02T12:52:24"
+  },
+  {
    "id": "AMM-1944028",
    "fonte": "Jornal AMM",
    "municipio": "Novo Horizonte do Norte",
@@ -4355,6 +4384,98 @@
    "visto_em": "2026-11-17T13:33:14"
   },
   {
+   "id": "24950495000188-1-000175/2026",
+   "fonte": "PNCP",
+   "municipio": "Campo Verde",
+   "orgao": "MUNICIPIO DE CAMPO VERDE",
+   "unidade": "MUNICÍPIO DE CAMPO VERDE/MT",
+   "esfera": "Municipal",
+   "objeto": "[LICITANET] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DA OBRA DE REFORMA E AMPLIAÇÃO DA ESCOLA MUNICIPAL SANTO ANTÔNIO, LOCALIZADA NO ASSENTAMENTO SANTO ANTÔNIO DA FARTURA, ZONA RURAL DO MUNICÍPIO DE CAMPO VERDE/MT, COM FORNECIMENTO INTEGRAL DE MATERIAIS, MÃO DE OBRA, EQUIPAMENTOS E DEMAIS INSUMOS NECESSÁRIOS, EM CONFORMIDADE COM O PROJETO EXECUTIVO, MEMORIAL DESCRITIVO, PLANILHA ORÇAMENTÁRIA, CRONOGRAMA FÍSICO-FINANCEIRO E DEMAIS DOCUMENTOS TÉCNICOS INTEGRANTES DO EDITAL",
+   "info": "",
+   "numero": "017/2026",
+   "processo": "3356",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "Aberto",
+   "forma": "Eletrônica",
+   "valor": 3905220.53,
+   "abertura": "2026-12-01T14:56:01",
+   "encerramento": "2026-12-16T08:30:00",
+   "publicacao": "2026-12-01T14:56:05",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/24950495000188/2026/175",
+   "link_sistema": "https://licitanet.com.br/sessao/209860",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "ampliacao",
+    "reforma"
+   ],
+   "visto_em": "2026-12-02T12:52:24"
+  },
+  {
+   "id": "AMM-1953043",
+   "fonte": "Jornal AMM",
+   "municipio": "Guarantã do Norte",
+   "orgao": "Prefeitura Municipal de Guarantã do Norte",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "O município de Guarantã do Norte/MT, representado pela Prefeitura Municipal, torna público para conhecimento dos interessados, que realizará a licitação na modalidade de Licitação CONCORRÊNCIA ELETRÔNICA Nº 08/2026 , cujo objeto é Contratação de empresa especializada para execução das fundações, fornecimento, montagem e instalação de 06 (seis) reservatórios metálicos tipo taça, com capacidade de 20.000 litros cada e altura de 10,20 metros, incluindo todos os materiais, equipamentos, mão de obra,",
+   "info": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA Nº 08/2026",
+   "numero": "8/2026",
+   "processo": "",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "",
+   "forma": "Eletrônica",
+   "valor": null,
+   "abertura": "2026-12-16T09:00",
+   "encerramento": "2026-12-16T09:00",
+   "publicacao": "2026-12-02",
+   "situacao": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA Nº 08/2026",
+   "link": "https://amm.diariomunicipal.org/publicacao/1953043/",
+   "link_sistema": "",
+   "categorias": [
+    "Saneamento e Água"
+   ],
+   "termos": [
+    "reservatorio"
+   ],
+   "visto_em": "2026-12-02T12:52:24"
+  },
+  {
+   "id": "AMM-1953393",
+   "fonte": "Jornal AMM",
+   "municipio": "Aripuanã",
+   "orgao": "Prefeitura Municipal de Aripuanã",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "A Prefeitura Municipal de Aripuanã-MT, através de seu Agente de Contratação, nomeado pela Portaria 20.935/2026, torna público que estará realizando licitação na Modalidade de Concorrência Pública 23/2026 , regido pela Lei nº. 14.133/2021 de 1º de abril de 2021. Objeto: Contratação de empresa especializada na área de engenharia para a execução de obra de implantação de calçadas e áreas de convivência na Avenida Tancredo Neves, no Município de Aripuanã/MT, compreendendo o fornecimento de materiais",
+   "info": "AVISO DE LICITAÇÃO CONCORRÊNCIA PÚBLICA N.º 24/2026 PROCESSO ADMINISTRATIVO N°. 228/2026",
+   "numero": "24/2026",
+   "processo": "",
+   "modalidade": "Concorrência",
+   "modo_disputa": "",
+   "forma": "Não informado",
+   "valor": null,
+   "abertura": "2026-12-17T08:00",
+   "encerramento": "2026-12-17T08:00",
+   "publicacao": "2026-12-02",
+   "situacao": "AVISO DE LICITAÇÃO CONCORRÊNCIA PÚBLICA N.º 24/2026 PROCESSO ADMINISTRATIVO N°. 228/2026",
+   "link": "https://amm.diariomunicipal.org/publicacao/1953393/",
+   "link_sistema": "",
+   "categorias": [
+    "Drenagem",
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "calcada",
+    "calcadas",
+    "drenagem",
+    "terraplenagem"
+   ],
+   "visto_em": "2026-12-02T12:52:24"
+  },
+  {
    "id": "01362680000156-1-000145/2026",
    "fonte": "PNCP",
    "municipio": "Alto Taquari",
@@ -4444,7 +4565,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-01T21:30:49"
+   "visto_em": "2026-12-02T12:52:24"
   },
   {
    "id": "03702217000131-1-000062/2026",
@@ -4601,6 +4722,66 @@
     "servicos de engenharia"
    ],
    "visto_em": "2026-11-17T13:33:14"
+  },
+  {
+   "id": "AMM-1953328",
+   "fonte": "Jornal AMM",
+   "municipio": "Querência",
+   "orgao": "Prefeitura Municipal de Querência",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "PREGÃO ELETRÔNICO Nº 27/2026 PROCESSO ADMINISTRATIVO: 118/2026 O Município de Querência MT, por intermédio de seu Agente de Contratação e Equipe de Apoio, torna público, para conhecimento dos interessados, que realizará licitação na modalidade Pregão eletrônico para Registro de Preços para futura Contratação de empresa especializada na execução de serviços de engenharia para manutenção, conservação, recuperação, adequação, reformas e melhorias de edificações, instalações e espaços públicos, com",
+   "info": "AVISO DE LICITAÇÃO",
+   "numero": "",
+   "processo": "",
+   "modalidade": "Pregão - Eletrônico",
+   "modo_disputa": "",
+   "forma": "Eletrônica",
+   "valor": null,
+   "abertura": "2026-12-22T00:00",
+   "encerramento": "2026-12-22T00:00",
+   "publicacao": "2026-12-02",
+   "situacao": "AVISO DE LICITAÇÃO",
+   "link": "https://amm.diariomunicipal.org/publicacao/1953328/",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "reforma",
+    "servicos de engenharia"
+   ],
+   "visto_em": "2026-12-02T12:52:24"
+  },
+  {
+   "id": "37465002000166-1-000046/2026",
+   "fonte": "PNCP",
+   "municipio": "Querência",
+   "orgao": "PREFEITURA MUNICIPAL DE QUERENCIA",
+   "unidade": "PREFEITURA MUNICIPAL DE QUERÊNCIA/MT",
+   "esfera": "Municipal",
+   "objeto": "[LICITANET] - Contratação de empresa especializada na execução de serviços de engenharia para manutenção, conservação, recuperação, adequação, reformas e melhorias de edificações, instalações e espaços públicos, com fornecimento de materiais, equipamentos e mão de obra, sob demanda, conforme Termo de Referência",
+   "info": "",
+   "numero": "27/2026",
+   "processo": "118",
+   "modalidade": "Pregão - Eletrônico",
+   "modo_disputa": "Aberto-Fechado",
+   "forma": "Eletrônica",
+   "valor": 15000000.0,
+   "abertura": "2026-12-01T17:13:42",
+   "encerramento": "2026-12-22T08:00:00",
+   "publicacao": "2026-12-01T17:13:46",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/37465002000166/2026/46",
+   "link_sistema": "https://licitanet.com.br/sessao/209896",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "reforma",
+    "servicos de engenharia"
+   ],
+   "visto_em": "2026-12-02T12:52:24"
   },
   {
    "id": "03214145000183-1-000104/2026",
@@ -4857,6 +5038,36 @@
     "sinalizacao viaria"
    ],
    "visto_em": "2026-11-20T11:28:28"
+  },
+  {
+   "id": "15024037000127-1-000095/2026",
+   "fonte": "PNCP",
+   "municipio": "São José do Rio Claro",
+   "orgao": "MUNICIPIO DE SAO JOSE DO RIO CLARO",
+   "unidade": "MUNICÍPIO DE SÃO JOSÉ DO RIO CLARO/MT",
+   "esfera": "Municipal",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NO RAMO DA CONSTRUÇÃO CIVIL PARA EXE-CUÇÃO DE OBRA DE REFORMA E REVITALIZA-ÇÃO DA PRAÇA CRISTOBAL GASQUES, CON-FORME PROJETOS EXECUTIVOS E DEMAIS DOCUMENTOS PERTINENTES, ATRAVÉS DO CONTRATO DE REPASSE Nº 983111/2025/MTUR/CAIXA, FIRMADO ENTRE O MUNICÍPIO DE SÃO JOSÉ DO RIO CLARO E A UNIÃO FEDERAL, POR INTERMÉDIO DO MINIS-TÉRIO DO TURISMO, REPRESENTADO PELA CAIXA ECONÔMICA FEDERAL.",
+   "info": "",
+   "numero": "007/2026",
+   "processo": "131/2026",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "Aberto",
+   "forma": "Eletrônica",
+   "valor": 1778857.54,
+   "abertura": "2026-12-02T08:00:00",
+   "encerramento": "2027-01-11T08:00:00",
+   "publicacao": "2026-12-01T10:34:11",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/15024037000127/2026/95",
+   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]UXfsJ/mV8_TPWsl6ez0BvJu5rBwuPpyzVVPOR1BesbC1MKHc8U8mKIrMkWIdJomSp1wVi2wAUgckRHD5/8uDhat_dbNWNdDOH7Zx06GFPZ8=",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao",
+    "reforma"
+   ],
+   "visto_em": "2026-12-02T12:52:24"
   },
   {
    "id": "15023948000130-1-000076/2026",
@@ -6136,6 +6347,157 @@
    "visto_em": "2026-12-01T12:56:29"
   },
   {
+   "id": "03507498000171-1-000162/2026",
+   "fonte": "PNCP",
+   "municipio": "Aripuanã",
+   "orgao": "MUNICIPIO DE ARIPUANA",
+   "unidade": "PREFEITURA MUNICIPAL DE ARIPUANÃ - MT",
+   "esfera": "Municipal",
+   "objeto": "Contratação de empresa especializada para execução dos serviços de implantação de sinalização viária horizontal e vertical nas vias urbanas do Município de Aripuanã/MT, abrangendo a instalação de placas de sinalização e a execução de pintura e demarcação viária, com mão de obra especializada, equipamentos, ferramentas, transporte e materiais e insumos de responsabilidade da contratada, conforme o Projeto Básico, as especificações técnicas e a planilha orçamentária, de acordo com o art. 75, inciso I, da Lei n.º 14.133/2021.",
+   "info": "",
+   "numero": "49/2026",
+   "processo": "218",
+   "modalidade": "Dispensa",
+   "modo_disputa": "Não se aplica",
+   "forma": "Não informado",
+   "valor": 130581.98,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-01T11:45:43",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/03507498000171/2026/162",
+   "link_sistema": "https://transparencia.agilicloud.com.br/aripuana/licitacoes/licitacao?id=8699",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "sinalizacao viaria"
+   ],
+   "visto_em": "2026-12-02T12:52:24"
+  },
+  {
+   "id": "03507548000110-1-000055/2026",
+   "fonte": "PNCP",
+   "municipio": "Várzea Grande",
+   "orgao": "MUNICIPIO DE VARZEA GRANDE",
+   "unidade": "SEC. MUN. DESENV URBANO, REGULARIZACAO FUNDIARIA E HABITACAO",
+   "esfera": "Municipal",
+   "objeto": "CONTRATACAO DE TECNICOS ESPECIALIZADOS DE ENCOMENDA TECNOLOGICA EM TECNOLOGIA DA INFORMACAO PARA O DESENVOLVIMENTO, SUSTENTACAO E EVOLUCAO DE SOLUCOES INVADORAS, APLICADAS A GESTAO PUBLICA MUNICIPAL DE MEIO AMBIENTE, DESENVOLVIMENTO RURAL, DESENVOLVIMENTO URABANO, REGULARIZACAO FUNDIARIA E HABITACAO, MEDIDOS EM UNIDADES DE SERVICOS TECNICOS (UST).",
+   "info": "ESTA MEDIDA E ESSENCIAL PARA A MODERNIZACAO  ADMINISTRATIVA, A INTEGRACAO ENTRE AREAS, O AUMENTO DA EFICIENCIA NA GESTAO DOS RECURSOS PUBLICOS E AMPLIACAO DA QUALIDADE DOS SERVICOS OFERECIDOS A SOCIEDADE",
+   "numero": "11/2026",
+   "processo": "17/2026",
+   "modalidade": "Dispensa",
+   "modo_disputa": "Não se aplica",
+   "forma": "Não informado",
+   "valor": 3707287.5,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-01T15:47:53",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/03507548000110/2026/55",
+   "link_sistema": "www.abaco.com.br",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "ampliacao"
+   ],
+   "visto_em": "2026-12-02T12:52:24"
+  },
+  {
+   "id": "03507548000110-1-000056/2026",
+   "fonte": "PNCP",
+   "municipio": "Várzea Grande",
+   "orgao": "MUNICIPIO DE VARZEA GRANDE",
+   "unidade": "SECRETARIA MUNICIPAL DE VIACAO E OBRAS",
+   "esfera": "Municipal",
+   "objeto": "CONTRATACAO DIRETA POR DISPENSA DE LICITACAO DE EMPRESA ESPECIALIZADA EM ENGENHARIA PARA A EXECUCAO DOS SERVICOS DE PAVIMENTACAO DAS RUAS S/D, RONDONOPOLIS, CUIABA, J.A CURVO E ARGENTINA, NO BAIRRO JOAQUIM CURVO NO MUNICIPIO DE VARZEA GRANDE.",
+   "info": "DE ACORDO COM A TR",
+   "numero": "13/2026",
+   "processo": "54/2026",
+   "modalidade": "Dispensa",
+   "modo_disputa": "Não se aplica",
+   "forma": "Não informado",
+   "valor": 1619649.32,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-01T15:53:14",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/03507548000110/2026/56",
+   "link_sistema": "www.abaco.com.br",
+   "categorias": [
+    "Pavimentação"
+   ],
+   "termos": [
+    "pavimentacao"
+   ],
+   "visto_em": "2026-12-02T12:52:24"
+  },
+  {
+   "id": "03507548000110-1-000058/2026",
+   "fonte": "PNCP",
+   "municipio": "Várzea Grande",
+   "orgao": "MUNICIPIO DE VARZEA GRANDE",
+   "unidade": "SECRETARIA MUNICIPAL DE VIACAO E OBRAS",
+   "esfera": "Municipal",
+   "objeto": "DISPENSA DE LICITACAO PARA CONTRATACAO EMERGENCIAL DE EMPRESA ESPECIALIZADA PARA EXECUCAO DE OBRA DE RECUPERACAO DE PAVIMENTACAO, EXECUCAO DE DRENO DE PAVIMENTO PROFUNDO E DRENAGEM DO LEITO DE SECAGEM NA ESTACAO DE TRATAMENTO DE AGUA (ETA) DO PARI.",
+   "info": "CONFORME A TR",
+   "numero": "14/2026",
+   "processo": "98/2026",
+   "modalidade": "Dispensa",
+   "modo_disputa": "Não se aplica",
+   "forma": "Não informado",
+   "valor": 580858.86,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-01T15:58:41",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/03507548000110/2026/58",
+   "link_sistema": "www.abaco.com.br",
+   "categorias": [
+    "Pavimentação",
+    "Drenagem",
+    "Saneamento e Água"
+   ],
+   "termos": [
+    "drenagem",
+    "estacao de tratamento",
+    "eta",
+    "pavimentacao",
+    "pavimento"
+   ],
+   "visto_em": "2026-12-02T12:52:24"
+  },
+  {
+   "id": "03507548000110-1-000059/2026",
+   "fonte": "PNCP",
+   "municipio": "Várzea Grande",
+   "orgao": "MUNICIPIO DE VARZEA GRANDE",
+   "unidade": "SECRETARIA MUN. DE ADMINISTRACAO",
+   "esfera": "Municipal",
+   "objeto": "CELEBRACAO DE CONVENIO DE COOPERACAO TECNICO-CIENTIFICA E FINANCEIRA PARA EXECUCAO DE INVENTARIO,AVALIACAO,REAVALIACAO,SANEAMENTO E CONCILIACAO FISICO-CONTABIL DO ACERVO PATRIMONIAL DA PREFEITURA MUNICIPAL DE VARZEA GRANDE, COM PARTICIPACAO DA UFMT E DA FUNDACAO UNISELVA.",
+   "info": "CONFORME ETP",
+   "numero": "10/2026",
+   "processo": "100/2026",
+   "modalidade": "Dispensa",
+   "modo_disputa": "Não se aplica",
+   "forma": "Não informado",
+   "valor": 1324525.0,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-01T16:00:18",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/03507548000110/2026/59",
+   "link_sistema": "www.abaco.com.br",
+   "categorias": [
+    "Saneamento e Água"
+   ],
+   "termos": [
+    "saneamento"
+   ],
+   "visto_em": "2026-12-02T12:52:24"
+  },
+  {
    "id": "AMM-1936693",
    "fonte": "Jornal AMM",
    "municipio": "Arenápolis",
@@ -6162,7 +6524,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-01T21:30:49"
+   "visto_em": "2026-12-02T12:52:24"
   },
   {
    "id": "AMM-1937685",
@@ -6193,7 +6555,7 @@
     "pavimentacao",
     "rodovia"
    ],
-   "visto_em": "2026-12-01T21:30:49"
+   "visto_em": "2026-12-02T12:52:24"
   },
   {
    "id": "AMM-1937826",
@@ -6223,7 +6585,7 @@
     "ampliacao",
     "reforma"
    ],
-   "visto_em": "2026-12-01T21:30:49"
+   "visto_em": "2026-12-02T12:52:24"
   },
   {
    "id": "AMM-1938524",
@@ -6252,7 +6614,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-01T21:30:49"
+   "visto_em": "2026-12-02T12:52:24"
   },
   {
    "id": "AMM-1939380",
@@ -6281,7 +6643,7 @@
    "termos": [
     "contencao"
    ],
-   "visto_em": "2026-12-01T21:30:49"
+   "visto_em": "2026-12-02T12:52:24"
   },
   {
    "id": "AMM-1940392",
@@ -6310,7 +6672,7 @@
    "termos": [
     "ampliacao"
    ],
-   "visto_em": "2026-12-01T21:30:49"
+   "visto_em": "2026-12-02T12:52:24"
   },
   {
    "id": "AMM-1944972",
@@ -6339,7 +6701,7 @@
    "termos": [
     "asfalt"
    ],
-   "visto_em": "2026-12-01T21:30:49"
+   "visto_em": "2026-12-02T12:52:24"
   },
   {
    "id": "AMM-1946060",
@@ -6368,7 +6730,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-01T21:30:49"
+   "visto_em": "2026-12-02T12:52:24"
   },
   {
    "id": "AMM-1949937",
@@ -6397,7 +6759,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-01T21:30:49"
+   "visto_em": "2026-12-02T12:52:24"
   },
   {
    "id": "AMM-1951891",
@@ -6427,7 +6789,98 @@
     "construcao",
     "servicos de engenharia"
    ],
-   "visto_em": "2026-12-01T21:30:49"
+   "visto_em": "2026-12-02T12:52:24"
+  },
+  {
+   "id": "AMM-1952840",
+   "fonte": "Jornal AMM",
+   "municipio": "Barra do Bugres",
+   "orgao": "Prefeitura Municipal de Barra do Bugres",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "O município de Barra do Bugres/MT, através do pregoeiro, torna público a realização do processo licitatório na modalidade CONCORRÊNCIA PÚBLICA N°06/2026 - ELETRÔNICA que tem como objeto o “CONTRATAÇÃO SOB O REGIME DE EMPREITADA GLOBAL DE EMPRESA DE OBRAS E SERVIÇOS DE ENGENHARIA PARA RECUPERAÇÃO E MANUTENÇÃO EM ESTRADAS VICINAIS, ACESSO A COMUNIDADE VÃO GRANDE, ATENDENDO O CONVÊNIO Nº986564/2025 - TRANSFEREGOV.BR Nº057731/2025, CONFORME PROJETOS, MEMORIAL DESCRITIVO, EDITAL E SEUS ANEXOS, CELEBR",
+   "info": "AVISO DE LICITAÇÃO - CONCORRÊNCIA PÚBLICA N°06/2026 - ELETRÔNICA",
+   "numero": "6/2026",
+   "processo": "",
+   "modalidade": "Concorrência",
+   "modo_disputa": "",
+   "forma": "Eletrônica",
+   "valor": null,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-02",
+   "situacao": "AVISO DE LICITAÇÃO - CONCORRÊNCIA PÚBLICA N°06/2026 - ELETRÔNICA",
+   "link": "https://amm.diariomunicipal.org/publicacao/1952840/",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "estrada",
+    "estradas",
+    "servicos de engenharia",
+    "vicinais"
+   ],
+   "visto_em": "2026-12-02T12:52:24"
+  },
+  {
+   "id": "AMM-1952456",
+   "fonte": "Jornal AMM",
+   "municipio": "São Félix do Araguaia",
+   "orgao": "Prefeitura Municipal de São Félix do Araguaia",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "A Prefeitura Municipal de São Félix do Araguaia , Estado de Mato Grosso , TORNA PÚBLICO para conhecimento dos interessados que realizará sessão pública na Modalidade de CONCORRÊNCIA ELETRÔNICA Nº 012/2026: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM ENGENHARIA CIVIL PARA EXECUÇÃO DE OBRA DE REFORMA E REVITALIZAÇÃO DA ACADEMIA DA SAÚDE, LOCALIZADA NA RUA SETE, BAIRRO VILA SANTO ANTÔNIO, SETOR COHAB, CEP 78.670-000, NO MUNICÍPIO DE SÃO FÉLIX DO ARAGUAIA – MT, CONFORME PROJETO BÁSICO, MEMORIAL DESCRITI",
+   "info": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA Nº 012/2026 PROCESSO ADMINISTRATIVO Nº 127/2026",
+   "numero": "12/2026",
+   "processo": "",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "",
+   "forma": "Eletrônica",
+   "valor": null,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-02",
+   "situacao": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA Nº 012/2026 PROCESSO ADMINISTRATIVO Nº 127/2026",
+   "link": "https://amm.diariomunicipal.org/publicacao/1952456/",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "reforma"
+   ],
+   "visto_em": "2026-12-02T12:52:24"
+  },
+  {
+   "id": "AMM-1953173",
+   "fonte": "Jornal AMM",
+   "municipio": "Cocalinho",
+   "orgao": "Prefeitura Municipal de Cocalinho",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "CONTRATAÇÃO DE EMPRESA DE ENGENHARIA – ÁREA CIVIL, PARA AMPLIAÇÃO DO BLOCO PEDAGÓGICO, MEDIANTE A CONSTRUÇÃO DE 02 (DUAS) SALAS DE AULA NA ESCOLA MUNICIPAL RAIMUNDO SOARES NAVA, LOCALIZADA NO MUNICÍPIO DE COCALINHO/MT, DESTINADAS À AMPLIAÇÃO DA OFERTA DE VAGAS E À IMPLEMENTAÇÃO DA EDUCAÇÃO EM TEMPO INTEGRAL (ETI), CONFORME PROJETO BÁSICO",
+   "info": "AVISO DE LICITAÇÃO",
+   "numero": "",
+   "processo": "",
+   "modalidade": "Concorrência",
+   "modo_disputa": "",
+   "forma": "Não informado",
+   "valor": null,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-02",
+   "situacao": "AVISO DE LICITAÇÃO",
+   "link": "https://amm.diariomunicipal.org/publicacao/1953173/",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "ampliacao",
+    "construcao"
+   ],
+   "visto_em": "2026-12-02T12:52:24"
   }
  ]
 }
