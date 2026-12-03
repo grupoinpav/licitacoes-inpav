@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-03T12:57:16",
+ "atualizado_em": "2026-12-03T21:31:54",
  "fontes": {
-  "PNCP": 94,
+  "PNCP": 93,
   "Jornal Oficial AMM": 55,
   "Diário Oficial (Querido Diário)": 0
  },
@@ -4624,7 +4624,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-03T12:57:16"
+   "visto_em": "2026-12-03T21:31:54"
   },
   {
    "id": "03702217000131-1-000062/2026",
@@ -6753,6 +6753,35 @@
    "visto_em": "2026-12-02T12:52:24"
   },
   {
+   "id": "AMM-1954503",
+   "fonte": "Jornal AMM",
+   "municipio": "Marcelândia",
+   "orgao": "Prefeitura Municipal de Marcelândia",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM ENGENHARIA/CONSTRUÇÃO CIVIL, COM FORNECIMENTO DE MATERIAIS E MÃO DE OBRA, PARA A CONSTRUÇÃO DO BARRACÃO NO DISTRITO BOM JAGUAR, NO MUNICIPIO DE MARCELANDIA-MT",
+   "info": "AVISO DE LICITAÇÃO – CONCORRÊNCIA PÚBLICA Nº 009/2026",
+   "numero": "9/2026",
+   "processo": "",
+   "modalidade": "Concorrência",
+   "modo_disputa": "",
+   "forma": "Não informado",
+   "valor": null,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-03",
+   "situacao": "AVISO DE LICITAÇÃO – CONCORRÊNCIA PÚBLICA Nº 009/2026",
+   "link": "https://amm.diariomunicipal.org/publicacao/1954503/",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao"
+   ],
+   "visto_em": "2026-12-03T12:57:16"
+  },
+  {
    "id": "AMM-1936693",
    "fonte": "Jornal AMM",
    "municipio": "Arenápolis",
@@ -6779,7 +6808,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-03T12:57:16"
+   "visto_em": "2026-12-03T21:31:54"
   },
   {
    "id": "AMM-1937685",
@@ -6810,7 +6839,7 @@
     "pavimentacao",
     "rodovia"
    ],
-   "visto_em": "2026-12-03T12:57:16"
+   "visto_em": "2026-12-03T21:31:54"
   },
   {
    "id": "AMM-1937826",
@@ -6840,7 +6869,7 @@
     "ampliacao",
     "reforma"
    ],
-   "visto_em": "2026-12-03T12:57:16"
+   "visto_em": "2026-12-03T21:31:54"
   },
   {
    "id": "AMM-1938524",
@@ -6869,7 +6898,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-03T12:57:16"
+   "visto_em": "2026-12-03T21:31:54"
   },
   {
    "id": "AMM-1939380",
@@ -6898,7 +6927,7 @@
    "termos": [
     "contencao"
    ],
-   "visto_em": "2026-12-03T12:57:16"
+   "visto_em": "2026-12-03T21:31:54"
   },
   {
    "id": "AMM-1940392",
@@ -6927,7 +6956,7 @@
    "termos": [
     "ampliacao"
    ],
-   "visto_em": "2026-12-03T12:57:16"
+   "visto_em": "2026-12-03T21:31:54"
   },
   {
    "id": "AMM-1944972",
@@ -6956,7 +6985,7 @@
    "termos": [
     "asfalt"
    ],
-   "visto_em": "2026-12-03T12:57:16"
+   "visto_em": "2026-12-03T21:31:54"
   },
   {
    "id": "AMM-1946060",
@@ -6985,7 +7014,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-03T12:57:16"
+   "visto_em": "2026-12-03T21:31:54"
   },
   {
    "id": "AMM-1949937",
@@ -7014,7 +7043,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-03T12:57:16"
+   "visto_em": "2026-12-03T21:31:54"
   },
   {
    "id": "AMM-1951891",
@@ -7044,36 +7073,7 @@
     "construcao",
     "servicos de engenharia"
    ],
-   "visto_em": "2026-12-03T12:57:16"
-  },
-  {
-   "id": "AMM-1954503",
-   "fonte": "Jornal AMM",
-   "municipio": "Marcelândia",
-   "orgao": "Prefeitura Municipal de Marcelândia",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM ENGENHARIA/CONSTRUÇÃO CIVIL, COM FORNECIMENTO DE MATERIAIS E MÃO DE OBRA, PARA A CONSTRUÇÃO DO BARRACÃO NO DISTRITO BOM JAGUAR, NO MUNICIPIO DE MARCELANDIA-MT",
-   "info": "AVISO DE LICITAÇÃO – CONCORRÊNCIA PÚBLICA Nº 009/2026",
-   "numero": "9/2026",
-   "processo": "",
-   "modalidade": "Concorrência",
-   "modo_disputa": "",
-   "forma": "Não informado",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-12-03",
-   "situacao": "AVISO DE LICITAÇÃO – CONCORRÊNCIA PÚBLICA Nº 009/2026",
-   "link": "https://amm.diariomunicipal.org/publicacao/1954503/",
-   "link_sistema": "",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "construcao"
-   ],
-   "visto_em": "2026-12-03T12:57:16"
+   "visto_em": "2026-12-03T21:31:54"
   },
   {
    "id": "AMM-1954458",
@@ -7103,7 +7103,7 @@
     "ampliacao",
     "construcao"
    ],
-   "visto_em": "2026-12-03T12:57:16"
+   "visto_em": "2026-12-03T21:31:54"
   }
  ]
 }
