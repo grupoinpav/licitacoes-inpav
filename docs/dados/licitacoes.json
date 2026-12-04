@@ -1,42 +1,12 @@
 {
- "atualizado_em": "2026-12-03T21:31:54",
+ "atualizado_em": "2026-12-04T11:40:21",
  "fontes": {
-  "PNCP": 93,
-  "Jornal Oficial AMM": 55,
+  "PNCP": 103,
+  "Jornal Oficial AMM": 53,
   "Diário Oficial (Querido Diário)": 0
  },
- "total": 234,
+ "total": 242,
  "licitacoes": [
-  {
-   "id": "AMM-1928459",
-   "fonte": "Jornal AMM",
-   "municipio": "Glória d´Oeste",
-   "orgao": "Prefeitura Municipal de Glória d´Oeste",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE MANILHAS DE CONCRETO, DESTINADAS À EXECUÇÃO E RECUPERAÇÃO DE BUEIROS, PONTILHÕES E SISTEMAS DE DRENAGEM EM VIAS URBANAS E RURAIS DO MUNICÍPIO DE GLÓRIA D’OESTE/MT",
-   "info": "AVISO DE LICITAÇÃO PREGÃO ELETRÔNICO Nº 02/2026 PROCESSO ADMINISTRATIVO Nº 045/2026",
-   "numero": "2/2026",
-   "processo": "",
-   "modalidade": "Pregão - Eletrônico",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": "2026-11-03T00:00",
-   "encerramento": "2026-11-03T00:00",
-   "publicacao": "2026-10-21",
-   "situacao": "AVISO DE LICITAÇÃO PREGÃO ELETRÔNICO Nº 02/2026 PROCESSO ADMINISTRATIVO Nº 045/2026",
-   "link": "https://amm.diariomunicipal.org/publicacao/1928459/",
-   "link_sistema": "",
-   "categorias": [
-    "Drenagem"
-   ],
-   "termos": [
-    "bueiro",
-    "drenagem"
-   ],
-   "visto_em": "2026-11-17T14:48:10"
-  },
   {
    "id": "AMM-1927169",
    "fonte": "Jornal AMM",
@@ -4325,6 +4295,37 @@
    "visto_em": "2026-11-26T11:29:27"
   },
   {
+   "id": "AMM-1955126",
+   "fonte": "Jornal AMM",
+   "municipio": "Itaúba",
+   "orgao": "Prefeitura Municipal de Itaúba",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "Registro de preços para futura e eventual aquisição de tubos de concreto (manilhas) para atender às necessidades da Secretaria Municipal de Infraestrutura, Obras, Urbanismo e Saneamento Básico e da Secretaria Municipal de Agricultura, Desenvolvimento, Meio Ambiente e Turismo de Itaúba/MT",
+   "info": "AVISO DE LICITAÇÃO - PREGÃO ELETRÔNICO Nº 028/2026 – SRP.",
+   "numero": "28/2026",
+   "processo": "",
+   "modalidade": "Pregão - Eletrônico",
+   "modo_disputa": "",
+   "forma": "Eletrônica",
+   "valor": null,
+   "abertura": "2026-12-16T08:30",
+   "encerramento": "2026-12-16T08:30",
+   "publicacao": "2026-12-04",
+   "situacao": "AVISO DE LICITAÇÃO - PREGÃO ELETRÔNICO Nº 028/2026 – SRP.",
+   "link": "https://amm.diariomunicipal.org/publicacao/1955126/",
+   "link_sistema": "",
+   "categorias": [
+    "Drenagem",
+    "Saneamento e Água"
+   ],
+   "termos": [
+    "saneamento",
+    "tubos de concreto"
+   ],
+   "visto_em": "2026-12-04T11:40:20"
+  },
+  {
    "id": "37464716000150-1-000090/2026",
    "fonte": "PNCP",
    "municipio": "Confresa",
@@ -4598,6 +4599,67 @@
    "visto_em": "2026-11-20T11:28:28"
   },
   {
+   "id": "03507522000172-1-000053/2026",
+   "fonte": "PNCP",
+   "municipio": "Barra do Bugres",
+   "orgao": "MUNICIPIO DE BARRA DO BUGRES",
+   "unidade": "MUNICÍPIO DE BARRA DO BUGRES/MT",
+   "esfera": "Municipal",
+   "objeto": "CONTRATAÇÃO DE EMPRESA DE OBRAS E SERVIÇOS DE ENGENHARIA PARA RECUPERAÇÃO E MANUTENÇÃO EM ESTRADAS VICINAIS, ACESSO A COMUNIDADE VÃO GRANDE, ATENDENDO O CONVÊNIO Nº986564/2025 - TRANSFEREGOV.BR Nº057731/2025, CELEBRADO COM A UNIÃO, POR INTERMÉDIO DO MAPA",
+   "info": "",
+   "numero": "57/2026",
+   "processo": "00003684/2026",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "Aberto",
+   "forma": "Eletrônica",
+   "valor": 3991947.56,
+   "abertura": "2026-12-17T08:45:00",
+   "encerramento": "2026-12-17T09:00:00",
+   "publicacao": "2026-12-03T12:56:45",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/03507522000172/2026/53",
+   "link_sistema": "https://www.gp.srv.br/transparencia_barradobugres/servlet/licitacoes_v2?1",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "estrada",
+    "estradas",
+    "servicos de engenharia",
+    "vicinais"
+   ],
+   "visto_em": "2026-12-04T11:40:20"
+  },
+  {
+   "id": "03788239000166-1-000285/2026",
+   "fonte": "PNCP",
+   "municipio": "Tangará da Serra",
+   "orgao": "MUNICIPIO DE TANGARA DA SERRA",
+   "unidade": "MUNICIPIO DE TANGARÁ DA SERRA/MT",
+   "esfera": "Municipal",
+   "objeto": "[LICITANET] - CONTRATAÇÃO DE CONSTRUÇÃO DE GUARDA CORPO NO PARQUE DA FAMÍLIA – JOSÉ CARDOSO CAMPOS, NO MUNICÍPIO DE TANGARÁ DA SERRA-MT.",
+   "info": "",
+   "numero": "019/2026",
+   "processo": "0011794",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "Aberto",
+   "forma": "Eletrônica",
+   "valor": 166186.41,
+   "abertura": "2026-12-03T15:33:24",
+   "encerramento": "2026-12-17T09:00:00",
+   "publicacao": "2026-12-03T15:33:31",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/03788239000166/2026/285",
+   "link_sistema": "https://licitanet.com.br/sessao/210189",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao"
+   ],
+   "visto_em": "2026-12-04T11:40:20"
+  },
+  {
    "id": "AMM-1939628",
    "fonte": "Jornal AMM",
    "municipio": "Boa Esperança do Norte",
@@ -4624,7 +4686,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-03T21:31:54"
+   "visto_em": "2026-12-04T11:40:20"
   },
   {
    "id": "03702217000131-1-000062/2026",
@@ -4689,6 +4751,38 @@
     "servicos de engenharia"
    ],
    "visto_em": "2026-12-03T12:57:16"
+  },
+  {
+   "id": "15359201000157-1-000174/2026",
+   "fonte": "PNCP",
+   "municipio": "Juína",
+   "orgao": "MUNICIPIO DE JUINA",
+   "unidade": "PREFEITURA MUNICIPAL DE JUINA - MT",
+   "esfera": "Municipal",
+   "objeto": "CONTRATAÇÃO DE EMPRESA DE ENGENHARIA E/OU ARQUITETURA PARA EXECUÇÃO DE OBRA DE PAVIMENTAÇÃO ASFÁLTICA EM CONCRETO BETUMINOSO USINADO A QUENTE - CBUQ NAS RUAS IRAÍ, MONTENEGRO E BOA VISTA DO BURICÁ, LOCALIZADAS NA QUADRA 305, BAIRRO MÓDULO 06, COM FORNECIMENTO DE MATERIAIS, MÃO DE OBRA E EQUIPAMENTOS NECESSÁRIOS À EXECUÇÃO DA OBRA, CONFORME ESPECIFICAÇÕES CONSTANTES NO PROJETO BÁSICO, PLANILHA ORÇAMENTÁRIA, CRONOGRAMA FÍSICO-FINANCEIRO E MEMORIAL DESCRITIVO, VISANDO SUPRIR AS DEMANDAS DA SECRETARIA MUNICIPAL DE INFRAESTRUTURA DE JUÍNA, ESTADO DE MATO GROSSO.",
+   "info": "",
+   "numero": "8/2026",
+   "processo": "233",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "Fechado-Aberto",
+   "forma": "Eletrônica",
+   "valor": 941153.44,
+   "abertura": "2026-12-03T19:00:00",
+   "encerramento": "2026-12-18T08:59:00",
+   "publicacao": "2026-10-28T10:26:04",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/15359201000157/2026/174",
+   "link_sistema": "https://transparencia.juina.mt.gov.br/prefjuinamt/licitacoes/licitacao?id=5866",
+   "categorias": [
+    "Pavimentação"
+   ],
+   "termos": [
+    "asfalt",
+    "cbuq",
+    "concreto betuminoso",
+    "pavimentacao"
+   ],
+   "visto_em": "2026-12-04T11:40:20"
   },
   {
    "id": "07209245000172-1-000102/2026",
@@ -4889,7 +4983,7 @@
    "modo_disputa": "Aberto-Fechado",
    "forma": "Eletrônica",
    "valor": 15000000.0,
-   "abertura": "2026-12-01T17:13:42",
+   "abertura": "2026-12-03T18:08:26",
    "encerramento": "2026-12-22T08:00:00",
    "publicacao": "2026-12-01T17:13:46",
    "situacao": "Divulgada no PNCP",
@@ -5190,6 +5284,35 @@
    "visto_em": "2026-12-02T12:52:24"
   },
   {
+   "id": "03238987000175-1-000114/2026",
+   "fonte": "PNCP",
+   "municipio": "Marcelândia",
+   "orgao": "MUNICIPIO DE MARCELANDIA",
+   "unidade": "Prefeitura Municipal de Marcelândia",
+   "esfera": "Municipal",
+   "objeto": "Contratação de empresa especializada em engenharia/ construção civil, com fornecimento de materiais e mão de obra, para a construção do barracão no distrito Bom Jaguar, no Município de Marcelândia-MT",
+   "info": "",
+   "numero": "9/2026",
+   "processo": "115",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "Fechado-Aberto",
+   "forma": "Eletrônica",
+   "valor": 403200.07,
+   "abertura": "2026-12-04T07:00:00",
+   "encerramento": "2027-01-11T08:00:00",
+   "publicacao": "2026-12-03T10:58:32",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/03238987000175/2026/114",
+   "link_sistema": "https://transparencia.agilicloud.com.br/prefmarcelandia/licitacoes/licitacao?id=31082",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao"
+   ],
+   "visto_em": "2026-12-04T11:40:20"
+  },
+  {
    "id": "15023948000130-1-000076/2026",
    "fonte": "PNCP",
    "municipio": "Jauru",
@@ -5289,6 +5412,80 @@
     "sinalizacao viaria"
    ],
    "visto_em": "2026-12-01T12:56:29"
+  },
+  {
+   "id": "03214145000183-1-000105/2026",
+   "fonte": "PNCP",
+   "municipio": "Cáceres",
+   "orgao": "MUNICIPIO DE CACERES",
+   "unidade": "MUNICÍPIO DE CÁCERES/MT",
+   "esfera": "Municipal",
+   "objeto": "[LICITANET] - Conclusão das obras remanescentes de pavimentação de vias públicas urbanas, remanescentes do Instrumento Contratual IC-115/2014, compreendendo serviços preliminares, terraplenagem, regularização do subleito, sub-base, base, imprimação e revestimento asfáltico por Tratamento Superficial Duplo (TSD), meio-fio, sarjetas, drenagem de águas pluviais e sinalização horizontal e vertical.",
+   "info": "",
+   "numero": "12/2026",
+   "processo": "38093/2026",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "Aberto",
+   "forma": "Eletrônica",
+   "valor": 4911767.12,
+   "abertura": "2026-12-03T09:47:04",
+   "encerramento": "2027-01-19T09:00:00",
+   "publicacao": "2026-12-03T09:47:08",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/03214145000183/2026/105",
+   "link_sistema": "https://licitanet.com.br/sessao/210051",
+   "categorias": [
+    "Pavimentação",
+    "Drenagem",
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "aguas pluviais",
+    "asfalt",
+    "drenagem",
+    "imprimacao",
+    "meio-fio",
+    "pavimentacao",
+    "sarjeta",
+    "sinalizacao horizontal",
+    "sub-base",
+    "terraplenagem",
+    "tratamento superficial",
+    "tsd"
+   ],
+   "visto_em": "2026-12-04T11:40:20"
+  },
+  {
+   "id": "AMM-1954895",
+   "fonte": "Jornal AMM",
+   "municipio": "Sorriso",
+   "orgao": "Prefeitura Municipal de Sorriso",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "OBJETO: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA CONSTRUÇÃO DE PONTE EM CONCRETO ARMADO E PROTENDIDO SOBRE O RIO CELESTE, NA ESTRADA VICINAL PAU OCO, NO LIMITE DOS MUNICÍPIOS DE SORRISO E VERA/MT, COM EXTENSÃO DE 55,10 METROS E LARGURA DE 8,80 METROS, CONFORME PROJETOS E DEMAIS DOCUMENTOS TÉCNICOS",
+   "info": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA N.º 010/2026",
+   "numero": "10/2026",
+   "processo": "",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "",
+   "forma": "Eletrônica",
+   "valor": null,
+   "abertura": "2027-01-22T09:00",
+   "encerramento": "2027-01-22T09:00",
+   "publicacao": "2026-12-04",
+   "situacao": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA N.º 010/2026",
+   "link": "https://amm.diariomunicipal.org/publicacao/1954895/",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao",
+    "estrada",
+    "ponte",
+    "vicinal"
+   ],
+   "visto_em": "2026-12-04T11:40:20"
   },
   {
    "id": "03162872000144-1-000062/2026",
@@ -5469,44 +5666,6 @@
    "visto_em": "2026-11-17T14:03:02"
   },
   {
-   "id": "AMM-1935349",
-   "fonte": "Jornal AMM",
-   "municipio": "Consórcio Intermunicipal de Desenvolvimento Econômico, Social e Ambiental do Araguaia - CIDESAA",
-   "orgao": "Consórcio Intermunicipal de Desenvolvimento Econômico, Social e Ambiental do Araguaia - CIDESAA",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "Registro de preços para futura e eventual contratação de empresa especializada na locação de máquinas pesadas e equipamentos rodoviários (com operador, combustível, manutenção e transporte) para execução de serviços de terraplanagem, pavimentação asfáltica, construção de sarjetas, meio-fio, transporte e manutenção de estradas vicinais não pavimentadas, visando atender às demandas do CIDESAA e municípios consorciados",
-   "info": "AVISO DE LICITAÇÃO PROCESSO ADMINISTRATIVO Nº 08/2026 PREGÃO PRESENCIAL SRP Nº 02/2026",
-   "numero": "8/2026",
-   "processo": "",
-   "modalidade": "Pregão - Presencial",
-   "modo_disputa": "",
-   "forma": "Presencial",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-03",
-   "situacao": "AVISO DE LICITAÇÃO PROCESSO ADMINISTRATIVO Nº 08/2026 PREGÃO PRESENCIAL SRP Nº 02/2026",
-   "link": "https://amm.diariomunicipal.org/publicacao/1935349/",
-   "link_sistema": "",
-   "categorias": [
-    "Pavimentação",
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "asfalt",
-    "construcao",
-    "estrada",
-    "estradas",
-    "meio-fio",
-    "pavimentacao",
-    "sarjeta",
-    "terraplanagem",
-    "vicinais"
-   ],
-   "visto_em": "2026-11-17T14:48:10"
-  },
-  {
    "id": "AMM-1943561",
    "fonte": "Jornal AMM",
    "municipio": "Barra do Garças",
@@ -5681,35 +5840,6 @@
     "construcao"
    ],
    "visto_em": "2026-11-17T14:48:10"
-  },
-  {
-   "id": "AMM-1935337",
-   "fonte": "Jornal AMM",
-   "municipio": "São Félix do Araguaia",
-   "orgao": "Prefeitura Municipal de São Félix do Araguaia",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "A Prefeitura Municipal de São Félix do Araguaia, Estado de Mato Grosso, TORNA PÚBLICO para conhecimento dos interessados que realizará sessão pública para julgamento do procedimento licitatório na Modalidade de CONCORRÊNCIA ELETRÔNICA Nº 009/2026: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA DE ENGENHARIA PARA A CONSTRUÇÃO DE PRAÇA ESPORTIVA NO MUNICÍPIO DE SÃO FÉLIX DO ARAGUAIA/MT, VINCULADA À PROPOSTA Nº 21950/2026 E INSTRUMENTO Nº 998923, NO ÂMBITO DO PROGRAMA SNEAELIS – PROGRAMA DE APOIO À IMPLANTAÇ",
-   "info": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA Nº 009/2026 PROCESSO ADMINISTRATIVO Nº 116/2026",
-   "numero": "9/2026",
-   "processo": "",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-03",
-   "situacao": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA Nº 009/2026 PROCESSO ADMINISTRATIVO Nº 116/2026",
-   "link": "https://amm.diariomunicipal.org/publicacao/1935337/",
-   "link_sistema": "",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "construcao"
-   ],
-   "visto_em": "2026-11-17T14:56:51"
   },
   {
    "id": "AMM-1939630",
@@ -6782,6 +6912,125 @@
    "visto_em": "2026-12-03T12:57:16"
   },
   {
+   "id": "03507548000110-1-000080/2025",
+   "fonte": "PNCP",
+   "municipio": "Várzea Grande",
+   "orgao": "MUNICIPIO DE VARZEA GRANDE",
+   "unidade": "SECRETARIA MUN SERVICOS PUBLICOS E MOBIL. URBANA",
+   "esfera": "Municipal",
+   "objeto": "CONTRATACAO EMERGENCIAL DE EMPRESA CAPACITADA PARA EXECUCAO DE SERVICOS DE VARRICAO E LIMPEZA DAS VIAS E LOGRADOUROS PUBLICOS, PODACAO, PINTURA DE MEIOS-FIOS, COM REMOCAO E TRANSPORTE DE RESIDUOS PUBLICOS COM CARGA MANUAL E VARRICAO MECANIZADA.",
+   "info": "DE ACORDO COM O TR",
+   "numero": "93/2025",
+   "processo": "213/2025",
+   "modalidade": "Dispensa",
+   "modo_disputa": "Não se aplica",
+   "forma": "Não informado",
+   "valor": 19298593.47,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-03T13:21:11",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/03507548000110/2025/80",
+   "link_sistema": "www.abaco.com.br",
+   "categorias": [
+    "Pavimentação"
+   ],
+   "termos": [
+    "meios-fios"
+   ],
+   "visto_em": "2026-12-04T11:40:20"
+  },
+  {
+   "id": "03507548000110-1-000081/2025",
+   "fonte": "PNCP",
+   "municipio": "Várzea Grande",
+   "orgao": "MUNICIPIO DE VARZEA GRANDE",
+   "unidade": "SECRETARIA MUN. DE ADMINISTRACAO",
+   "esfera": "Municipal",
+   "objeto": "CONTRATACAO DE INSTITUICAO ESPECIALIZADA PARA ATUALIZACAO DO PLANO MUNICIPAL DE SANEAMENTO BASICO, BEM COMO PARA ELABORACAO DE ESTUDOS QUE ANALISEM A VIABILIDADE E MELHOR MODELAGEM PARA CONCESSAO DO SISTEMA DE ABASTECIMENTO DE AGUA E ESGOTAMENTO SANITARIO DO MUNICIPIO DE VARZEA GRANDE/MT.",
+   "info": "CONFORME ESTUDO TECNICO.",
+   "numero": "43/2025",
+   "processo": "96/2025",
+   "modalidade": "Dispensa",
+   "modo_disputa": "Não se aplica",
+   "forma": "Não informado",
+   "valor": 15192738.05,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-03T13:23:11",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/03507548000110/2025/81",
+   "link_sistema": "www.abaco.com.br",
+   "categorias": [
+    "Saneamento e Água"
+   ],
+   "termos": [
+    "abastecimento de agua",
+    "esgotamento sanitario",
+    "saneamento",
+    "sistema de abastecimento"
+   ],
+   "visto_em": "2026-12-04T11:40:20"
+  },
+  {
+   "id": "03507548000110-1-000083/2025",
+   "fonte": "PNCP",
+   "municipio": "Várzea Grande",
+   "orgao": "MUNICIPIO DE VARZEA GRANDE",
+   "unidade": "SECRETARIA MUNICIPAL DE VIACAO E OBRAS",
+   "esfera": "Municipal",
+   "objeto": "ABERTURA DE PROCESSO POR DISPENSA DE LICITACAO PARA CONTRATACAO EMERGENCIAL DE EMPRESA ESPECIALIZADA PARA EXECUCAO DE REPARO DE PASSAGEM HIDRAULICA COM  UTILIZACAO DE ADUELAS DE CONCRETO,  SOBE O CORREGO TRAIRA,  LOCALIZADO NAS COORDENADAS 15o40'17.00\"S / 56o7'11.21\"0, E OUTRA SOBRE O CORREGO PICARRAO NAS COORDENADAS 15o41'28.77\" / 56o8'11.78\"0, UTILIZANDO ADUELAS METALICAS PRE-FABRICADAS, LOCALIZADAS NO MUNICIPIO DE VARZEA GRANDE-MT.",
+   "info": "DE ACORDO COM O TR",
+   "numero": "87/2025",
+   "processo": "108/2025",
+   "modalidade": "Dispensa",
+   "modo_disputa": "Não se aplica",
+   "forma": "Não informado",
+   "valor": 228582.5,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-03T15:43:32",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/03507548000110/2025/83",
+   "link_sistema": "www.abaco.com.br",
+   "categorias": [
+    "Drenagem"
+   ],
+   "termos": [
+    "aduela"
+   ],
+   "visto_em": "2026-12-04T11:40:20"
+  },
+  {
+   "id": "03507548000110-1-000084/2025",
+   "fonte": "PNCP",
+   "municipio": "Várzea Grande",
+   "orgao": "MUNICIPIO DE VARZEA GRANDE",
+   "unidade": "SECRETARIA MUN SERVICOS PUBLICOS E MOBIL. URBANA",
+   "esfera": "Municipal",
+   "objeto": "DISPENSA EMERGENCIAL PARA A CONTRATACAO DE PESSOA JURIDICA CAPACITADA PARA RECEPCAO E TRATAMENTO DE RESIDUOS DE CONSTRUCAO CIVIL E VEGETAIS ORIGINADAS DOS SERVICOS DE LIMPEZA URBANA DO MUNICIPIO DE VARZEA GRANDE-MT",
+   "info": "CONFORME TERMO DE REFEENCIA",
+   "numero": "48/2025",
+   "processo": "77/2025",
+   "modalidade": "Dispensa",
+   "modo_disputa": "Não se aplica",
+   "forma": "Não informado",
+   "valor": 300000.0,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-03T15:47:32",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/03507548000110/2025/84",
+   "link_sistema": "www.abaco.com.br",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao"
+   ],
+   "visto_em": "2026-12-04T11:40:20"
+  },
+  {
    "id": "AMM-1936693",
    "fonte": "Jornal AMM",
    "municipio": "Arenápolis",
@@ -6808,7 +7057,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-03T21:31:54"
+   "visto_em": "2026-12-04T11:40:20"
   },
   {
    "id": "AMM-1937685",
@@ -6839,7 +7088,7 @@
     "pavimentacao",
     "rodovia"
    ],
-   "visto_em": "2026-12-03T21:31:54"
+   "visto_em": "2026-12-04T11:40:20"
   },
   {
    "id": "AMM-1937826",
@@ -6869,7 +7118,7 @@
     "ampliacao",
     "reforma"
    ],
-   "visto_em": "2026-12-03T21:31:54"
+   "visto_em": "2026-12-04T11:40:20"
   },
   {
    "id": "AMM-1938524",
@@ -6898,7 +7147,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-03T21:31:54"
+   "visto_em": "2026-12-04T11:40:20"
   },
   {
    "id": "AMM-1939380",
@@ -6927,7 +7176,7 @@
    "termos": [
     "contencao"
    ],
-   "visto_em": "2026-12-03T21:31:54"
+   "visto_em": "2026-12-04T11:40:20"
   },
   {
    "id": "AMM-1940392",
@@ -6956,7 +7205,7 @@
    "termos": [
     "ampliacao"
    ],
-   "visto_em": "2026-12-03T21:31:54"
+   "visto_em": "2026-12-04T11:40:20"
   },
   {
    "id": "AMM-1944972",
@@ -6985,7 +7234,7 @@
    "termos": [
     "asfalt"
    ],
-   "visto_em": "2026-12-03T21:31:54"
+   "visto_em": "2026-12-04T11:40:20"
   },
   {
    "id": "AMM-1946060",
@@ -7014,7 +7263,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-03T21:31:54"
+   "visto_em": "2026-12-04T11:40:20"
   },
   {
    "id": "AMM-1949937",
@@ -7043,7 +7292,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-03T21:31:54"
+   "visto_em": "2026-12-04T11:40:20"
   },
   {
    "id": "AMM-1951891",
@@ -7073,7 +7322,7 @@
     "construcao",
     "servicos de engenharia"
    ],
-   "visto_em": "2026-12-03T21:31:54"
+   "visto_em": "2026-12-04T11:40:20"
   },
   {
    "id": "AMM-1954458",
@@ -7103,7 +7352,7 @@
     "ampliacao",
     "construcao"
    ],
-   "visto_em": "2026-12-03T21:31:54"
+   "visto_em": "2026-12-04T11:40:20"
   }
  ]
 }
