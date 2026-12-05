@@ -1,103 +1,12 @@
 {
- "atualizado_em": "2026-12-04T20:39:32",
+ "atualizado_em": "2026-12-05T11:35:27",
  "fontes": {
-  "PNCP": 102,
+  "PNCP": 109,
   "Jornal Oficial AMM": 53,
   "Diário Oficial (Querido Diário)": 0
  },
- "total": 244,
+ "total": 249,
  "licitacoes": [
-  {
-   "id": "AMM-1927169",
-   "fonte": "Jornal AMM",
-   "municipio": "Nova Maringá",
-   "orgao": "Prefeitura Municipal de Nova Maringá",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE MATERIAIS PARA PAVIMENTAÇÃO ASFÁLTICA EM TSD NA AGROESTRADA BOA SORTE NO MUNICIPIO DE NOVA MARINGA – MT, ATENDENDO AO CONVENIO 0656-2026, conforme especificações do Anexo I - Termo de Referência do Edital",
-   "info": "AVISO DE LICITAÇÃO - PREGÃO ELETRÔNICO 024/2026. REGISTRO DE PREÇOS.",
-   "numero": "",
-   "processo": "",
-   "modalidade": "Pregão - Eletrônico",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": "2026-11-04T00:00",
-   "encerramento": "2026-11-04T00:00",
-   "publicacao": "2026-10-19",
-   "situacao": "AVISO DE LICITAÇÃO - PREGÃO ELETRÔNICO 024/2026. REGISTRO DE PREÇOS.",
-   "link": "https://amm.diariomunicipal.org/publicacao/1927169/",
-   "link_sistema": "",
-   "categorias": [
-    "Pavimentação"
-   ],
-   "termos": [
-    "asfalt",
-    "pavimentacao",
-    "tsd"
-   ],
-   "visto_em": "2026-11-17T14:48:10"
-  },
-  {
-   "id": "AMM-1927375",
-   "fonte": "Jornal AMM",
-   "municipio": "Porto Alegre do Norte",
-   "orgao": "Prefeitura Municipal de Porto Alegre do Norte",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "REGISTRO DE PREÇO PARA FUTURA E EVENTUAL – PRESTAÇÃO DE SERVIÇO COM HORAS MAQUINAS, CAMINHOES E EQUIPAMENTOS PARA - PAVIMENTAÇÃO DA RODOVIA MT-550, com extensão de 15 km",
-   "info": "AVISO DE LICITAÇÃO PREGÃO ELETRONICO N°.26/2026 REGISTRO DE PREÇOS",
-   "numero": "26/2026",
-   "processo": "",
-   "modalidade": "Pregão - Eletrônico",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": "2026-11-04T09:00",
-   "encerramento": "2026-11-04T09:00",
-   "publicacao": "2026-10-20",
-   "situacao": "AVISO DE LICITAÇÃO PREGÃO ELETRONICO N°.26/2026 REGISTRO DE PREÇOS",
-   "link": "https://amm.diariomunicipal.org/publicacao/1927375/",
-   "link_sistema": "",
-   "categorias": [
-    "Pavimentação",
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "pavimentacao",
-    "rodovia"
-   ],
-   "visto_em": "2026-11-17T14:48:10"
-  },
-  {
-   "id": "AMM-1927039",
-   "fonte": "Jornal AMM",
-   "municipio": "Campos de Júlio",
-   "orgao": "Prefeitura Municipal de Campos de Júlio",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "AVISO DE LICITAÇÃO O Município de Campos de Júlio, Estado de Mato Grosso, torna público que está realizando licitação na modalidade CONCORRÊNCIA, na forma ELETRÔNICA, autuada sob o nº 17/2026, com o objetivo de selecionar proposta de empresa especializada em construção civil para execução de obra de construção de estufa agrícola no Horto Municipal. Valor estimado: R$ 431.074,52. Regime de execução: Empreitada por preço global. Critério de julgamento : Menor preço. Modo de disputa: Aberto. Local",
-   "info": "CONCORRÊNCIA ELETRÔNICA Nº 17/2026",
-   "numero": "17/2026",
-   "processo": "",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": "2026-11-04T09:00",
-   "encerramento": "2026-11-04T09:00",
-   "publicacao": "2026-10-19",
-   "situacao": "CONCORRÊNCIA ELETRÔNICA Nº 17/2026",
-   "link": "https://amm.diariomunicipal.org/publicacao/1927039/",
-   "link_sistema": "",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "construcao"
-   ],
-   "visto_em": "2026-11-17T14:56:51"
-  },
   {
    "id": "AMM-1927032",
    "fonte": "Jornal AMM",
@@ -3106,36 +3015,6 @@
    "visto_em": "2026-11-18T11:26:20"
   },
   {
-   "id": "01377043000153-1-000057/2026",
-   "fonte": "PNCP",
-   "municipio": "Lucas do Rio Verde",
-   "orgao": "SERVICO AUTONOMO DE AGUA E ESGOTO",
-   "unidade": "SAAE - Lucas do Rio Verde - MT",
-   "esfera": "Municipal",
-   "objeto": "Pregão Eletrônico com Registro de Preços para contratação de empresa especializada no fornecimento de materiais hidráulicos, destinados ao atendimento das necessidades dos setores de Abastecimento de Água, Administrativo, Arrecadação, Esgotamento Sanitário, e Resíduos Sólidos do Serviço Autônomo de Água e Esgoto – SAAE de Lucas do Rio Verde-MT.",
-   "info": "",
-   "numero": "020/2026",
-   "processo": "29.718/2026",
-   "modalidade": "Pregão - Eletrônico",
-   "modo_disputa": "Aberto",
-   "forma": "Eletrônica",
-   "valor": 0.0,
-   "abertura": "2026-11-25T07:00:00",
-   "encerramento": "2026-12-08T08:50:00",
-   "publicacao": "2026-11-24T09:51:17",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/01377043000153/2026/57",
-   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]eqUfk3pZm_FbCx2_eMJ7RG6N2vcnnwBaf79fF4PAuSAMPF7b68elJd2d/VAAGGAgy2CWxVOdnkWUeQa7qqNey8cFouJt9Sdwf2_7yiXrIko=",
-   "categorias": [
-    "Saneamento e Água"
-   ],
-   "termos": [
-    "abastecimento de agua",
-    "esgotamento sanitario"
-   ],
-   "visto_em": "2026-11-24T20:26:09"
-  },
-  {
    "id": "03347135000116-1-000088/2026",
    "fonte": "PNCP",
    "municipio": "Jaciara",
@@ -4295,6 +4174,37 @@
    "visto_em": "2026-11-26T11:29:27"
   },
   {
+   "id": "03238961000127-1-000067/2026",
+   "fonte": "PNCP",
+   "municipio": "Itaúba",
+   "orgao": "MUNICIPIO DE ITAUBA",
+   "unidade": "Prefeitura Municipal de Itauba",
+   "esfera": "Municipal",
+   "objeto": "[Portal de Compras Públicas] - Registro de Preços para Futura e Eventual Aquisição de tubos de concreto (manilhas) para atender às necessidades da Secretaria Municipal de Infraestrutura, Obras, Urbanismo e Saneamento Básico e da Secretaria Municipal de Agricultura, Desenvolvimento, Meio Ambiente e Turismo de Itaúba/MT.",
+   "info": "",
+   "numero": "028/2026",
+   "processo": "057/2026",
+   "modalidade": "Pregão - Eletrônico",
+   "modo_disputa": "Aberto",
+   "forma": "Eletrônica",
+   "valor": 793804.0,
+   "abertura": "2026-12-04T08:30:00",
+   "encerramento": "2026-12-16T08:29:00",
+   "publicacao": "2026-12-04T17:46:09",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/03238961000127/2026/67",
+   "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/MT/Prefeitura-Municipal-de-Itauba-1024/RPE-028-2026-2026-530077",
+   "categorias": [
+    "Drenagem",
+    "Saneamento e Água"
+   ],
+   "termos": [
+    "saneamento",
+    "tubos de concreto"
+   ],
+   "visto_em": "2026-12-05T11:35:26"
+  },
+  {
    "id": "AMM-1955126",
    "fonte": "Jornal AMM",
    "municipio": "Itaúba",
@@ -4476,6 +4386,35 @@
    "visto_em": "2026-12-02T21:38:03"
   },
   {
+   "id": "03507498000171-1-000164/2026",
+   "fonte": "PNCP",
+   "municipio": "Aripuanã",
+   "orgao": "MUNICIPIO DE ARIPUANA",
+   "unidade": "PREFEITURA MUNICIPAL DE ARIPUANÃ - MT",
+   "esfera": "Municipal",
+   "objeto": "Contratação de empresa especializada na área de engenharia para a execução de obra de construção de salas multiuso na quadra poliesportiva da Escola Municipal Jari Edgar Zambiasi, com área total de 88,60 m², compreendendo o fornecimento de materiais e mão de obra para a execução de sala de jogos, sala de reuniões, circulação, corredor de acesso e escadas metálicas de acesso, em conformidade com o projeto, memorial descritivo, cronograma físico-financeiro, planilha orçamentária, termo de compromisso PAC2 09475/2014 E  demais especificações técnicas constantes nos anexos deste Edital.",
+   "info": "",
+   "numero": "25/2026",
+   "processo": "220",
+   "modalidade": "Concorrência - Presencial",
+   "modo_disputa": "Fechado",
+   "forma": "Presencial",
+   "valor": 275534.0,
+   "abertura": "2026-12-04T07:00:00",
+   "encerramento": "2026-12-17T07:59:00",
+   "publicacao": "2026-12-04T11:21:31",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/03507498000171/2026/164",
+   "link_sistema": "https://transparencia.agilicloud.com.br/aripuana/licitacoes/licitacao?id=8709",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao"
+   ],
+   "visto_em": "2026-12-05T11:35:26"
+  },
+  {
    "id": "AMM-1953393",
    "fonte": "Jornal AMM",
    "municipio": "Aripuanã",
@@ -4504,6 +4443,35 @@
     "calcadas"
    ],
    "visto_em": "2026-12-02T12:52:24"
+  },
+  {
+   "id": "15024037000127-1-000112/2026",
+   "fonte": "PNCP",
+   "municipio": "São José do Rio Claro",
+   "orgao": "MUNICIPIO DE SAO JOSE DO RIO CLARO",
+   "unidade": "MUNICÍPIO DE SÃO JOSÉ DO RIO CLARO/MT",
+   "esfera": "Municipal",
+   "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE BENS PERMANENTES – CAMAS HOSPITALA\r\nRES ELÉTRICAS, SENSORES DIGITAIS PARA APARELHO RADIOGRÁFICO ODONTOLÓGICO, APARELHOS DE ULTRASSONOGRAFIA E CENTRÍFUGAS DIGITAIS – VISANDO ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE E SANEAMENTO BÁSICO DO MUNICÍPIO DE SÃO JOSÉ DO RIO CLARO-MT.",
+   "info": "",
+   "numero": "041/2026",
+   "processo": "141/2026",
+   "modalidade": "Pregão - Eletrônico",
+   "modo_disputa": "Aberto-Fechado",
+   "forma": "Eletrônica",
+   "valor": 712618.9,
+   "abertura": "2026-12-07T08:00:00",
+   "encerramento": "2026-12-17T08:00:00",
+   "publicacao": "2026-12-04T12:38:18",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/15024037000127/2026/112",
+   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]uWP9iNQTjArz3spLbfnvEMtj5M37qrv7hTsKQrUA3Qs4tHiRyCAjePvI5U7NhjJGIXzPC0YIW8L6od7e9du7TCDYmbXY5Oct3t_bOBMnc/w=",
+   "categorias": [
+    "Saneamento e Água"
+   ],
+   "termos": [
+    "saneamento"
+   ],
+   "visto_em": "2026-12-05T11:35:26"
   },
   {
    "id": "01362680000156-1-000145/2026",
@@ -4686,7 +4654,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-04T20:39:32"
+   "visto_em": "2026-12-05T11:35:26"
   },
   {
    "id": "03702217000131-1-000062/2026",
@@ -5032,6 +5000,39 @@
    "visto_em": "2026-11-17T13:33:14"
   },
   {
+   "id": "03533064000146-1-000212/2026",
+   "fonte": "PNCP",
+   "municipio": "Cuiabá",
+   "orgao": "MUNICIPIO DE CUIABA",
+   "unidade": "MUNICIPIO DE CUIABA",
+   "esfera": "Municipal",
+   "objeto": "Contratação de empresa de engenharia para execução de obra de pavimentação asfáltica, drenagem de águas pluviais e sinalização na Rua 11, localizada no Bairro Osmar Cabral, e na Rua Major José Pereira Diniz, situada no Bairro Carumbé, nesta capital;",
+   "info": "",
+   "numero": "009/2026",
+   "processo": "101188/2026",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "Aberto-Fechado",
+   "forma": "Eletrônica",
+   "valor": 1419739.17,
+   "abertura": "2026-12-07T12:00:00",
+   "encerramento": "2026-12-23T09:30:00",
+   "publicacao": "2026-12-04T19:09:40",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/03533064000146/2026/212",
+   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]tbdxk47DQ5WLf7nlAJDyu1DXxUAbEYNYJ4eK1WRewOFx7Fx1GENcyvPFXJmphL0vwOHhdpTZth0dh6Jelr0ONUbBqzxsqYTHR2/2S9slRiA=",
+   "categorias": [
+    "Pavimentação",
+    "Drenagem"
+   ],
+   "termos": [
+    "aguas pluviais",
+    "asfalt",
+    "drenagem",
+    "pavimentacao"
+   ],
+   "visto_em": "2026-12-05T11:35:26"
+  },
+  {
    "id": "AMM-1944400",
    "fonte": "Jornal AMM",
    "municipio": "Guarantã do Norte",
@@ -5211,6 +5212,36 @@
    "visto_em": "2026-12-04T20:39:32"
   },
   {
+   "id": "01377043000153-1-000057/2026",
+   "fonte": "PNCP",
+   "municipio": "Lucas do Rio Verde",
+   "orgao": "SERVICO AUTONOMO DE AGUA E ESGOTO",
+   "unidade": "SAAE - Lucas do Rio Verde - MT",
+   "esfera": "Municipal",
+   "objeto": "Pregão Eletrônico com Registro de Preços para contratação de empresa especializada no fornecimento de materiais hidráulicos, destinados ao atendimento das necessidades dos setores de Abastecimento de Água, Administrativo, Arrecadação, Esgotamento Sanitário, e Resíduos Sólidos do Serviço Autônomo de Água e Esgoto – SAAE de Lucas do Rio Verde-MT.",
+   "info": "",
+   "numero": "020/2026",
+   "processo": "29.718/2026",
+   "modalidade": "Pregão - Eletrônico",
+   "modo_disputa": "Aberto",
+   "forma": "Eletrônica",
+   "valor": 0.0,
+   "abertura": "2026-11-25T07:00:00",
+   "encerramento": "2027-01-06T08:50:00",
+   "publicacao": "2026-11-24T09:51:17",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/01377043000153/2026/57",
+   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]HrEOjDmfSHlYcssl1lP5a2NrBWOWlj8dcSoAhieACTVeI4GJkg9V9z2zowXXmbw4S4t/zO4BE4W6XIsduj/VP9YUEhbtIVPuQN9yNPienRc=",
+   "categorias": [
+    "Saneamento e Água"
+   ],
+   "termos": [
+    "abastecimento de agua",
+    "esgotamento sanitario"
+   ],
+   "visto_em": "2026-11-24T20:26:09"
+  },
+  {
    "id": "15024003000132-1-000215/2026",
    "fonte": "PNCP",
    "municipio": "Sinop",
@@ -5340,6 +5371,35 @@
     "construcao"
    ],
    "visto_em": "2026-12-04T11:40:20"
+  },
+  {
+   "id": "24772246000140-1-000176/2026",
+   "fonte": "PNCP",
+   "municipio": "Lucas do Rio Verde",
+   "orgao": "MUNICIPIO DE LUCAS DO RIO VERDE",
+   "unidade": "Prefeitura Municipal de Lucas do Rio Verde - MT",
+   "esfera": "Municipal",
+   "objeto": "PREGÃO ELETRÔNICO COM REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS PARA CONSTRUÇÃO E MANUTENÇÕES DIVERSAS (TIJOLOS, TELHAS, GRANITOS, CALHAS, RUFOS, DIVISÓRIAS, ENTRE OUTROS), QUE SERÃO UTILIZADAS PARA ATENDER AS DEMANDAS DAS SECRETARIAS DO MUNICÍPIO DE LUCAS DO RIO VERDE – MT.",
+   "info": "",
+   "numero": "PE 94/2026",
+   "processo": "180/2026",
+   "modalidade": "Pregão - Eletrônico",
+   "modo_disputa": "Aberto-Fechado",
+   "forma": "Eletrônica",
+   "valor": 0.0,
+   "abertura": "2026-11-30T15:00:00",
+   "encerramento": "2027-01-14T08:00:00",
+   "publicacao": "2026-12-04T13:43:29",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/24772246000140/2026/176",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao"
+   ],
+   "visto_em": "2026-12-05T11:35:26"
   },
   {
    "id": "15023948000130-1-000076/2026",
@@ -7090,6 +7150,66 @@
    "visto_em": "2026-12-04T20:39:32"
   },
   {
+   "id": "24672727000183-1-000039/2026",
+   "fonte": "PNCP",
+   "municipio": "Primavera do Leste",
+   "orgao": "PRIMAVERA DO LESTE CAMARA MUNICIPAL",
+   "unidade": "CÂMARA MUNICIPAL PRIMAVERA DO LESTE - MT ",
+   "esfera": "Municipal",
+   "objeto": "[LICITANET] - Contratação de Empresa detentora da Concessão Pública dos serviços de abastecimento de Água Potável e de Esgotamento Sanitário no município, visando a formalização contratual específica para a prestação de serviços públicos de fornecimento de água potável tratada e esgotamento sanitário em atendimento às necessidades da Câmara Municipal de Primavera do Leste/MT.",
+   "info": "",
+   "numero": "22/2026",
+   "processo": "39/2026",
+   "modalidade": "Inexigibilidade",
+   "modo_disputa": "Não se aplica",
+   "forma": "Não informado",
+   "valor": 81696.0,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-04T11:26:00",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/24672727000183/2026/39",
+   "link_sistema": "https://licitanet.com.br/sessao/210271",
+   "categorias": [
+    "Saneamento e Água"
+   ],
+   "termos": [
+    "abastecimento de agua",
+    "esgotamento sanitario"
+   ],
+   "visto_em": "2026-12-05T11:35:26"
+  },
+  {
+   "id": "24772253000141-1-000168/2026",
+   "fonte": "PNCP",
+   "municipio": "Tapurah",
+   "orgao": "MUNICIPIO DE TAPURAH",
+   "unidade": "PREFEITURA MUNICIPAL DE TAPURAH - MT",
+   "esfera": "Municipal",
+   "objeto": "COOPERAÇÃO TÉCNICA, ADMINISTRATIVA, OPERACIONAL E FINANCEIRA, VISANDO À EXECUÇÃO DE OBRAS DE REFORMA, ADEQUAÇÃO, AMPLIAÇÃO E MELHORIA DA INFRAESTRUTURA FÍSICA DA DELEGACIA DE POLÍCIA CIVIL DE TAPURAH/MT, CONFORME AUTORIZADO PELA LEI ORDINÁRIA Nº 1.805/202",
+   "info": "",
+   "numero": "132/2026",
+   "processo": "00002037/2026",
+   "modalidade": "Inexigibilidade",
+   "modo_disputa": "Não se aplica",
+   "forma": "Não informado",
+   "valor": 100000.0,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-04T14:54:10",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/24772253000141/2026/168",
+   "link_sistema": "https://www.gp.srv.br/transparencia_tapurah/servlet/licitacoes_v2?1",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "ampliacao",
+    "reforma"
+   ],
+   "visto_em": "2026-12-05T11:35:26"
+  },
+  {
    "id": "AMM-1936693",
    "fonte": "Jornal AMM",
    "municipio": "Arenápolis",
@@ -7116,7 +7236,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-04T20:39:32"
+   "visto_em": "2026-12-05T11:35:26"
   },
   {
    "id": "AMM-1937685",
@@ -7147,7 +7267,7 @@
     "pavimentacao",
     "rodovia"
    ],
-   "visto_em": "2026-12-04T20:39:32"
+   "visto_em": "2026-12-05T11:35:26"
   },
   {
    "id": "AMM-1937826",
@@ -7177,7 +7297,7 @@
     "ampliacao",
     "reforma"
    ],
-   "visto_em": "2026-12-04T20:39:32"
+   "visto_em": "2026-12-05T11:35:26"
   },
   {
    "id": "AMM-1938524",
@@ -7206,7 +7326,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-04T20:39:32"
+   "visto_em": "2026-12-05T11:35:26"
   },
   {
    "id": "AMM-1939380",
@@ -7235,7 +7355,7 @@
    "termos": [
     "contencao"
    ],
-   "visto_em": "2026-12-04T20:39:32"
+   "visto_em": "2026-12-05T11:35:26"
   },
   {
    "id": "AMM-1940392",
@@ -7264,7 +7384,7 @@
    "termos": [
     "ampliacao"
    ],
-   "visto_em": "2026-12-04T20:39:32"
+   "visto_em": "2026-12-05T11:35:26"
   },
   {
    "id": "AMM-1944972",
@@ -7293,7 +7413,37 @@
    "termos": [
     "asfalt"
    ],
-   "visto_em": "2026-12-04T20:39:32"
+   "visto_em": "2026-12-05T11:35:26"
+  },
+  {
+   "id": "AMM-1944902",
+   "fonte": "Jornal AMM",
+   "municipio": "Canarana",
+   "orgao": "Prefeitura Municipal de Canarana",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "O município de Canarana - MT, torna público que realizará a CONCORRÊNCIA Nº 012/2026 , do tipo obras e serviços de engenharia, na forma eletrônica, critério de julgamento MENOR PREÇO sob o regime de empreitada global nos termos da Lei Federal nº 14.133/2021, Decreto Municipal nº 3.450/2023 e demais legislações pertinentes , que tem por objeto a construção Unidade de Atenção Especializada em Saúde – CAPS, conforme proposta nº 13978186000126037 junto ao Ministério da Saúde, conforme edital anexos,",
+   "info": "AVISO DE LICITAÇÃO - CONCORRÊNCIA Nº 012/2026",
+   "numero": "12/2026",
+   "processo": "",
+   "modalidade": "Concorrência",
+   "modo_disputa": "",
+   "forma": "Eletrônica",
+   "valor": null,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-11-19",
+   "situacao": "AVISO DE LICITAÇÃO - CONCORRÊNCIA Nº 012/2026",
+   "link": "https://amm.diariomunicipal.org/publicacao/1944902/",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao",
+    "servicos de engenharia"
+   ],
+   "visto_em": "2026-12-05T11:35:26"
   },
   {
    "id": "AMM-1946060",
@@ -7322,7 +7472,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-04T20:39:32"
+   "visto_em": "2026-12-05T11:35:26"
   },
   {
    "id": "AMM-1949937",
@@ -7351,7 +7501,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-04T20:39:32"
+   "visto_em": "2026-12-05T11:35:26"
   },
   {
    "id": "AMM-1951891",
@@ -7381,7 +7531,7 @@
     "construcao",
     "servicos de engenharia"
    ],
-   "visto_em": "2026-12-04T20:39:32"
+   "visto_em": "2026-12-05T11:35:26"
   },
   {
    "id": "AMM-1954458",
@@ -7411,7 +7561,7 @@
     "ampliacao",
     "construcao"
    ],
-   "visto_em": "2026-12-04T20:39:32"
+   "visto_em": "2026-12-05T11:35:26"
   }
  ]
 }
