@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-12-06T20:26:01",
+ "atualizado_em": "2026-12-07T11:42:26",
  "fontes": {
-  "PNCP": 108,
-  "Jornal Oficial AMM": 50,
+  "PNCP": 100,
+  "Jornal Oficial AMM": 51,
   "Diário Oficial (Querido Diário)": 0
  },
- "total": 245,
+ "total": 246,
  "licitacoes": [
   {
    "id": "AMM-1930332",
@@ -4623,7 +4623,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-06T20:26:01"
+   "visto_em": "2026-12-07T11:42:26"
   },
   {
    "id": "03702217000131-1-000062/2026",
@@ -7143,67 +7143,6 @@
    "visto_em": "2026-12-05T11:35:26"
   },
   {
-   "id": "AMM-1937685",
-   "fonte": "Jornal AMM",
-   "municipio": "Vila Rica",
-   "orgao": "Prefeitura Municipal de Vila Rica",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "AVISO DE LICITAÇÃO PROCESSO DE LICITAÇÃO Nº 100/2026 PREGÃO ELETRÔNICO Nº 043/2026 PLATAFORMA: Portal do Bolsa de Licitações e Leilões – BLL ( www.bll.org.br ) A Pregoeira oficial Cristina Magalhaes Castro, designada pela Portaria nº. 012/2015 comunica aos interessados que será aberta licitação na modalidade de Pregão Eletrônico que será regida pela Lei 14.133, de 1º de abril de 2021 e pelo Decreto n° 11.462/2023 suas alterações e demais disposições aplicáveis. OBJETO: Registro de preço para fut",
-   "info": "AVISO DE LICITAÇÃO",
-   "numero": "",
-   "processo": "",
-   "modalidade": "Pregão - Eletrônico",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-06",
-   "situacao": "AVISO DE LICITAÇÃO",
-   "link": "https://amm.diariomunicipal.org/publicacao/1937685/",
-   "link_sistema": "",
-   "categorias": [
-    "Pavimentação",
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "pavimentacao",
-    "rodovia"
-   ],
-   "visto_em": "2026-12-06T20:26:01"
-  },
-  {
-   "id": "AMM-1937826",
-   "fonte": "Jornal AMM",
-   "municipio": "União do Sul",
-   "orgao": "Prefeitura Municipal de União do Sul",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "A PREFEITURA MUNICIPAL DE UNIÃO DO SUL - MT, através da Equipe de Contratação, designada pela Portaria Municipal nº 036/2025 de 02 de janeiro de 2025, em cumprimento aos termos da Lei federal nº. 14.133, de 01 de abril de 2021, Lei Complementar federal 123/2006 bem como os Decretos Municipais de Regulamentação, torna público que encontra-se aberta licitação na modalidade de CONCORRÊNCIA ELETRÔNICA sob Nº 006/2026, relativo ao Processo de Licitação de Nº 030/2026, cujo objeto refere-se a Contrata",
-   "info": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA Nº 006/2026 PROCESSO DE LICITAÇÃO Nº 030/2026",
-   "numero": "6/2026",
-   "processo": "",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-06",
-   "situacao": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA Nº 006/2026 PROCESSO DE LICITAÇÃO Nº 030/2026",
-   "link": "https://amm.diariomunicipal.org/publicacao/1937826/",
-   "link_sistema": "",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "ampliacao",
-    "reforma"
-   ],
-   "visto_em": "2026-12-06T20:26:01"
-  },
-  {
    "id": "AMM-1938524",
    "fonte": "Jornal AMM",
    "municipio": "Boa Esperança do Norte",
@@ -7230,7 +7169,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-06T20:26:01"
+   "visto_em": "2026-12-07T11:42:26"
   },
   {
    "id": "AMM-1939380",
@@ -7259,7 +7198,7 @@
    "termos": [
     "contencao"
    ],
-   "visto_em": "2026-12-06T20:26:01"
+   "visto_em": "2026-12-07T11:42:26"
   },
   {
    "id": "AMM-1940392",
@@ -7288,7 +7227,7 @@
    "termos": [
     "ampliacao"
    ],
-   "visto_em": "2026-12-06T20:26:01"
+   "visto_em": "2026-12-07T11:42:26"
   },
   {
    "id": "AMM-1944972",
@@ -7317,7 +7256,36 @@
    "termos": [
     "asfalt"
    ],
-   "visto_em": "2026-12-06T20:26:01"
+   "visto_em": "2026-12-07T11:42:26"
+  },
+  {
+   "id": "AMM-1944933",
+   "fonte": "Jornal AMM",
+   "municipio": "Santa Carmem",
+   "orgao": "Prefeitura Municipal de Santa Carmem",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "Processo Administrativo Licitatório Nº 295/2026 O PREFEITO MUNICIPAL DE SANTA CARMEM - MT, no uso de suas atribuições, torna público que realizará, através do site https://www.portaldecompraspublicas.com.br/, licitação na modalidade de CONCORRÊNCIA, na forma ELETRÔNICA, do tipo de disputa MENOR PREÇO, objetivando a contratação de empresa especializada em engenharia para execução da obra de construção de passeio público e acessibilidade universal, em ruas e avenidas do município de Santa Carmem,",
+   "info": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA N° 13/2026",
+   "numero": "13/2026",
+   "processo": "",
+   "modalidade": "Pregão - Eletrônico",
+   "modo_disputa": "",
+   "forma": "Eletrônica",
+   "valor": null,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-11-19",
+   "situacao": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA N° 13/2026",
+   "link": "https://amm.diariomunicipal.org/publicacao/1944933/",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao"
+   ],
+   "visto_em": "2026-12-07T11:42:26"
   },
   {
    "id": "AMM-1946060",
@@ -7346,7 +7314,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-06T20:26:01"
+   "visto_em": "2026-12-07T11:42:26"
   },
   {
    "id": "AMM-1949937",
@@ -7375,7 +7343,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-06T20:26:01"
+   "visto_em": "2026-12-07T11:42:26"
   },
   {
    "id": "AMM-1951891",
@@ -7405,7 +7373,7 @@
     "construcao",
     "servicos de engenharia"
    ],
-   "visto_em": "2026-12-06T20:26:01"
+   "visto_em": "2026-12-07T11:42:26"
   },
   {
    "id": "AMM-1954458",
@@ -7435,7 +7403,65 @@
     "ampliacao",
     "construcao"
    ],
-   "visto_em": "2026-12-06T20:26:01"
+   "visto_em": "2026-12-07T11:42:26"
+  },
+  {
+   "id": "AMM-1955702",
+   "fonte": "Jornal AMM",
+   "municipio": "Juscimeira",
+   "orgao": "Prefeitura Municipal de Juscimeira",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "AVISO DE LICITAÇÃO A Prefeitura Municipal de Juscimeira/MT, localizada a Avenida Joaquim Miguel dos Santos, nº 210 – Bairro Cajus, Juscimeira-MT através de seu Pregoeiro Oficial, nomeada pela Portaria nº 087/2025, TORNA PÚBLICO que realizará às 08:00 HORAS/MATO GROSSO DO DIA 21 DE DEZEMBRO 2026 na sede da Prefeitura Municipal, no endereço acima citado, sessão pública para realização de licitação na modalidade CONCORRENCIA PÚBLICA PRESENCIAL Nº 007/2026 , do tipo MENOR PREÇO GLOBAL , tendo por ob",
+   "info": "PROCESSO ADMINISTRATIVO Nº 072/2026 - CONCORRENCIA PÚBLICA PRESENCIAL Nº 007/2026",
+   "numero": "72/2026",
+   "processo": "",
+   "modalidade": "Concorrência",
+   "modo_disputa": "",
+   "forma": "Presencial",
+   "valor": null,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-07",
+   "situacao": "PROCESSO ADMINISTRATIVO Nº 072/2026 - CONCORRENCIA PÚBLICA PRESENCIAL Nº 007/2026",
+   "link": "https://amm.diariomunicipal.org/publicacao/1955702/",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "reforma"
+   ],
+   "visto_em": "2026-12-07T11:42:26"
+  },
+  {
+   "id": "AMM-1955577",
+   "fonte": "Jornal AMM",
+   "municipio": "Nova Xavantina",
+   "orgao": "Prefeitura Municipal de Nova Xavantina",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "CONTRATAÇÃO INTEGRADA DE EMPRESA ESPECIALIZADA EM ENGENHARIA PARA ELABORAÇÃO E DESENVOLVIMENTO DOS PROJETOS BÁSICO, EXECUTIVO E COMPLEMENTARES, BEM COMO PARA EXECUÇÃO INTEGRAL DA OBRA DE CONSTRUÇÃO DO CENTRO EDUCACIONAL INTEGRADO – CEI ESTADUAL JUSCELINO KUBITSCHECK, NO MUNICÍPIO DE NOVA XAVANTINA-MT",
+   "info": "AVISO DE LICITAÇÃO – CONCORRÊNCIA ELETRÔNICA Nº 005/2.026.",
+   "numero": "",
+   "processo": "",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "",
+   "forma": "Eletrônica",
+   "valor": null,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-07",
+   "situacao": "AVISO DE LICITAÇÃO – CONCORRÊNCIA ELETRÔNICA Nº 005/2.026.",
+   "link": "https://amm.diariomunicipal.org/publicacao/1955577/",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao"
+   ],
+   "visto_em": "2026-12-07T11:42:26"
   }
  ]
 }
