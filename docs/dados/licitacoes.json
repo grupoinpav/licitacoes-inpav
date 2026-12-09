@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-12-08T20:35:20",
+ "atualizado_em": "2026-12-09T12:09:56",
  "fontes": {
-  "PNCP": 90,
+  "PNCP": 86,
   "Jornal Oficial AMM": 55,
   "Diário Oficial (Querido Diário)": 0
  },
- "total": 256,
+ "total": 265,
  "licitacoes": [
   {
    "id": "AMM-1930332",
@@ -1636,6 +1636,35 @@
    "visto_em": "2026-11-17T13:33:14"
   },
   {
+   "id": "24772246000140-1-000177/2026",
+   "fonte": "PNCP",
+   "municipio": "Lucas do Rio Verde",
+   "orgao": "MUNICIPIO DE LUCAS DO RIO VERDE",
+   "unidade": "Prefeitura Municipal de Lucas do Rio Verde - MT",
+   "esfera": "Municipal",
+   "objeto": "CONCESSÃO ONEROSA, INTRANSFERÍVEL E POR TEMPO DETERMINADO, DE ÁREA PÚBLICA AEROPORTUÁRIA EXTERNA (HANGAR 05), DESTINADO A CONSTRUÇÃO E EXPLORAÇÃO COMERCIAL DE ESTACIONAMENTO DE AERONAVES NO AEROPORTO BOM FUTURO, LOCALIZADO NO AEROPORTO BOM FUTURO NO MUNICÍPIO DE LUCAS DO RIO VERDE – MT.",
+   "info": "",
+   "numero": "CC 18/2026",
+   "processo": "162/2026",
+   "modalidade": "Concorrência - Presencial",
+   "modo_disputa": "Aberto-Fechado",
+   "forma": "Presencial",
+   "valor": 487555.2,
+   "abertura": "2026-10-29T17:00:00",
+   "encerramento": "2026-11-30T08:00:00",
+   "publicacao": "2026-12-08T14:42:26",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/24772246000140/2026/177",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao"
+   ],
+   "visto_em": "2026-12-09T12:09:55"
+  },
+  {
    "id": "01974088000105-1-000161/2026",
    "fonte": "PNCP",
    "municipio": "Primavera do Leste",
@@ -2982,7 +3011,7 @@
     "asfalt",
     "pavimentacao"
    ],
-   "visto_em": "2026-12-08T20:35:20"
+   "visto_em": "2026-12-09T12:09:55"
   },
   {
    "id": "03347135000116-1-000088/2026",
@@ -4622,7 +4651,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-08T20:35:20"
+   "visto_em": "2026-12-09T12:09:55"
   },
   {
    "id": "03702217000131-1-000062/2026",
@@ -5084,6 +5113,35 @@
    "visto_em": "2026-12-08T11:39:22"
   },
   {
+   "id": "03347101000121-1-000199/2026",
+   "fonte": "PNCP",
+   "municipio": "Rondonópolis",
+   "orgao": "MUNICIPIO DE RONDONOPOLIS",
+   "unidade": "PREFEITURA MUNICIPAL DE RONDONÓPOLIS - MT",
+   "esfera": "Municipal",
+   "objeto": "CONTRATAÇÃO DE EMPRESA PARA EXECUÇÃO DE CONSTRUÇÃO DO CENTRO COMUNITÁRIO PEDRA 90, NO MUNICÍPIO DE RONDONÓPOLIS-MT",
+   "info": "",
+   "numero": "22/2026",
+   "processo": "22740",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "Fechado-Aberto",
+   "forma": "Eletrônica",
+   "valor": 1555308.67,
+   "abertura": "2026-12-03T17:00:00",
+   "encerramento": "2026-12-22T14:30:00",
+   "publicacao": "2026-09-17T14:37:44",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/03347101000121/2026/199",
+   "link_sistema": "https://transparencia.rondonopolis.mt.gov.br/rondonopolis/licitacoes/licitacao?id=30207",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao"
+   ],
+   "visto_em": "2026-12-09T12:09:55"
+  },
+  {
    "id": "03214145000183-1-000104/2026",
    "fonte": "PNCP",
    "municipio": "Cáceres",
@@ -5378,7 +5436,7 @@
    "publicacao": "2026-11-24T09:51:17",
    "situacao": "Divulgada no PNCP",
    "link": "https://pncp.gov.br/app/editais/01377043000153/2026/57",
-   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]HrEOjDmfSHlYcssl1lP5a2NrBWOWlj8dcSoAhieACTVeI4GJkg9V9z2zowXXmbw4S4t/zO4BE4W6XIsduj/VP9YUEhbtIVPuQN9yNPienRc=",
+   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]SdbWotKwIS54GAT7IcVtk7s2byJRPHVgJ2TB83ze_pUSdpXS4yoXumxL36nEYvG16B7sPDwp/M3GAQ8qIc_fZuWa7b9uwsOeROBjt/zpYg4=",
    "categorias": [
     "Saneamento e Água"
    ],
@@ -5520,6 +5578,37 @@
    "visto_em": "2026-12-04T11:40:20"
   },
   {
+   "id": "24772162000106-1-000247/2026",
+   "fonte": "PNCP",
+   "municipio": "Nova Mutum",
+   "orgao": "MUNICIPIO DE NOVA MUTUM",
+   "unidade": "PREFEITURA MUNICIPAL DE NOVA MUTUM - MT",
+   "esfera": "Municipal",
+   "objeto": "REGISTRO DE PREÇO PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SERVIÇOS DE LIMPEZA E DESOBSTRUÇÃO DE CAIXAS COLETORAS DE ÁGUAS PLUVIAIS (BOCAS DE LOBO), VISANDO AO PLENO FUNCIONAMENTO DO SISTEMA DE DRENAGEM URBANA DO MUN",
+   "info": "",
+   "numero": "235/2026",
+   "processo": "00001508/2026",
+   "modalidade": "Pregão - Eletrônico",
+   "modo_disputa": "Aberto-Fechado",
+   "forma": "Eletrônica",
+   "valor": 1964400.0,
+   "abertura": "2027-01-13T08:00:00",
+   "encerramento": "2027-01-13T09:00:00",
+   "publicacao": "2026-12-08T17:36:01",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/24772162000106/2026/247",
+   "link_sistema": "https://www.gp.srv.br/transparencia_novamutum/servlet/licitacoes_v2?1",
+   "categorias": [
+    "Drenagem"
+   ],
+   "termos": [
+    "aguas pluviais",
+    "bocas de lobo",
+    "drenagem"
+   ],
+   "visto_em": "2026-12-09T12:09:55"
+  },
+  {
    "id": "24772246000140-1-000176/2026",
    "fonte": "PNCP",
    "municipio": "Lucas do Rio Verde",
@@ -5577,6 +5666,35 @@
     "servicos de engenharia"
    ],
    "visto_em": "2026-11-26T20:32:05"
+  },
+  {
+   "id": "15024037000127-1-000119/2026",
+   "fonte": "PNCP",
+   "municipio": "São José do Rio Claro",
+   "orgao": "MUNICIPIO DE SAO JOSE DO RIO CLARO",
+   "unidade": "MUNICÍPIO DE SÃO JOSÉ DO RIO CLARO/MT",
+   "esfera": "Municipal",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NO RAMO DA CONSTRUÇÃO CIVIL PARA CONSTRUÇÃO DO NOVO CENTRO DE REFERÊNCIA DE ASSISTÊNCIA SOCIAL – CRAS, PARA ATENDER A SECRETARIA DE PROMOÇÃO E ASSISTENCIA SOCIAL DO MUNICIPIO DE SÃO JOSÉ DO RIO CLARO – MT.",
+   "info": "",
+   "numero": "008/2026",
+   "processo": "122/2026",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "Aberto",
+   "forma": "Eletrônica",
+   "valor": 6440442.47,
+   "abertura": "2026-12-09T07:00:00",
+   "encerramento": "2027-01-18T08:00:00",
+   "publicacao": "2026-12-08T12:38:09",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/15024037000127/2026/119",
+   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]8OsKtq38DtIX80znly5/8_9bGTQWkdv4bbLqrkn_AQ__GOS3d1uYfgRgdF3yu1sRtxuOWlvzCK9ufQpHJVZAQKK20WTBrC1DcMboa98r_ww=",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao"
+   ],
+   "visto_em": "2026-12-09T12:09:55"
   },
   {
    "id": "03214145000183-1-000001/2027",
@@ -5692,6 +5810,38 @@
    "visto_em": "2026-12-04T11:40:20"
   },
   {
+   "id": "03239076000162-1-000173/2026",
+   "fonte": "PNCP",
+   "municipio": "Sorriso",
+   "orgao": "MUNICIPIO DE SORRISO",
+   "unidade": "PREFEITURA MUNICIPAL DE SORRISO - MT",
+   "esfera": "Municipal",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA CONSTRUÇÃO DE PONTE EM CONCRETO ARMADO E PROTENDIDO SOBRE O RIO CELESTE, NA ESTRADA VICINAL PAU OCO, NO LIMITE DOS MUNICÍPIOS DE SORRISO E VERA/MT, COM EXTENSÃO DE 55,10 METROS E LARGURA DE 8,80 METROS, CONFORME PROJETOS E DEMAIS DOCUMENTOS TÉCNICOS.",
+   "info": "",
+   "numero": "10/2026",
+   "processo": "183",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "Fechado-Aberto",
+   "forma": "Eletrônica",
+   "valor": 4822185.8,
+   "abertura": "2026-12-04T17:00:00",
+   "encerramento": "2027-01-22T08:59:00",
+   "publicacao": "2026-12-08T13:10:20",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/03239076000162/2026/173",
+   "link_sistema": "sorriso/licitacoes/licitacao?id=6678",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao",
+    "estrada",
+    "ponte",
+    "vicinal"
+   ],
+   "visto_em": "2026-12-09T12:09:55"
+  },
+  {
    "id": "AMM-1954895",
    "fonte": "Jornal AMM",
    "municipio": "Sorriso",
@@ -5722,6 +5872,35 @@
     "vicinal"
    ],
    "visto_em": "2026-12-04T11:40:20"
+  },
+  {
+   "id": "01614225000109-1-000377/2026",
+   "fonte": "PNCP",
+   "municipio": "Sapezal",
+   "orgao": "MUNICIPIO DE SAPEZAL",
+   "unidade": "MUNICÍPIO DE SAPEZAL/MT",
+   "esfera": "Municipal",
+   "objeto": "VENHO ATRAVES DESTE SOLCITAR QUE SEJA FEITO UM PROCESSO LCITATORIO PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA ÁREA DE ENGENHARIA E ARQUITETURA PARA EXECUÇÃO DA OBRA DE CONSTRUÇÃO DE 04 UNIDADES HABITACIONAIS, NOS LOTEAMENTOS NOVA JERUSALÉM II E III NO MUNICÍPIO DE SAPEZAL/MT CONFORME CONVÊNIO Nº 0694-2023/SINFRA – PROGRAMA SER FAMÍLIA HABITAÇÃO,",
+   "info": "",
+   "numero": "CE 9/2026",
+   "processo": "1609/2026",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "Aberto",
+   "forma": "Eletrônica",
+   "valor": 808788.29,
+   "abertura": "2026-12-07T07:00:00",
+   "encerramento": "2027-01-27T08:59:00",
+   "publicacao": "2026-12-08T11:43:17",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/01614225000109/2026/377",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao"
+   ],
+   "visto_em": "2026-12-09T12:09:55"
   },
   {
    "id": "01614225000109-1-000376/2026",
@@ -5780,6 +5959,35 @@
     "construcao"
    ],
    "visto_em": "2026-11-25T11:28:38"
+  },
+  {
+   "id": "15024045000173-1-000045/2026",
+   "fonte": "PNCP",
+   "municipio": "Nova Xavantina",
+   "orgao": "MUNICIPIO DE NOVA XAVANTINA",
+   "unidade": "PREFEITURA MUNICIPAL DE NOVA XAVANTINA - MT",
+   "esfera": "Municipal",
+   "objeto": "CONTRATAÇÃO INTEGRADA DE EMPRESA ESPECIALIZADA EM ENGENHARIA PARA ELABORAÇÃO E DESENVOLVIMENTO DOS PROJETOS BÁSICO, EXECUTIVO E COMPLEMENTARES, BEM COMO PARA EXECUÇÃO INTEGRAL DA OBRA DE CONSTRUÇÃO DO CENTRO EDUCACIONAL INTEGRADO – CEI ESTADUAL JUSCELINO KUBITSCHECK, NO MUNICÍPIO DE NOVA XAVANTINA-MT",
+   "info": "",
+   "numero": "CE 5/2026",
+   "processo": "61/2026",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "Aberto-Fechado",
+   "forma": "Eletrônica",
+   "valor": 21939862.41,
+   "abertura": "2027-03-16T13:30:00",
+   "encerramento": "2027-03-16T13:30:00",
+   "publicacao": "2026-12-08T12:22:16",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/15024045000173/2026/45",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao"
+   ],
+   "visto_em": "2026-12-09T12:09:55"
   },
   {
    "id": "03347101000121-1-000240/2026",
@@ -7523,7 +7731,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-08T20:35:20"
+   "visto_em": "2026-12-09T12:09:55"
   },
   {
    "id": "AMM-1939380",
@@ -7552,7 +7760,7 @@
    "termos": [
     "contencao"
    ],
-   "visto_em": "2026-12-08T20:35:20"
+   "visto_em": "2026-12-09T12:09:55"
   },
   {
    "id": "AMM-1940392",
@@ -7581,7 +7789,40 @@
    "termos": [
     "ampliacao"
    ],
-   "visto_em": "2026-12-08T20:35:20"
+   "visto_em": "2026-12-09T12:09:55"
+  },
+  {
+   "id": "AMM-1940593",
+   "fonte": "Jornal AMM",
+   "municipio": "Alto Paraguai",
+   "orgao": "Prefeitura Municipal de Alto Paraguai",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "A PREFEITURA MUNICIPAL DE ALTO PARAGUAI – MT, por meio da Equipe do Agente Contratação, designado pela Portaria Municipal nº 005/2026, de 05 de janeiro de 2026, em conformidade com a Lei Federal nº 14.133, de 1º de abril de 2021, Lei Complementar Federal nº 123/2006, Decreto Municipal nº 007/2024 e demais normas aplicáveis, torna público que encontra-se aberta licitação na modalidade de CONCORRÊNCIA ELETRÔNICA Nº 008/2026, relativo ao Processo de Licitação de Nº 031/2026, visando à CONTRATAÇÃO D",
+   "info": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA Nº 008/2026 PROCESSO DE LICITAÇÃO Nº 031/2026",
+   "numero": "8/2026",
+   "processo": "",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "",
+   "forma": "Eletrônica",
+   "valor": null,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-11-12",
+   "situacao": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA Nº 008/2026 PROCESSO DE LICITAÇÃO Nº 031/2026",
+   "link": "https://amm.diariomunicipal.org/publicacao/1940593/",
+   "link_sistema": "",
+   "categorias": [
+    "Pavimentação",
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "asfalt",
+    "microrrevestimento",
+    "sinalizacao viaria",
+    "tapa-buraco"
+   ],
+   "visto_em": "2026-12-09T12:09:55"
   },
   {
    "id": "AMM-1944972",
@@ -7610,7 +7851,7 @@
    "termos": [
     "asfalt"
    ],
-   "visto_em": "2026-12-08T20:35:20"
+   "visto_em": "2026-12-09T12:09:55"
   },
   {
    "id": "AMM-1946060",
@@ -7639,7 +7880,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-08T20:35:20"
+   "visto_em": "2026-12-09T12:09:55"
   },
   {
    "id": "AMM-1949937",
@@ -7668,7 +7909,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-08T20:35:20"
+   "visto_em": "2026-12-09T12:09:55"
   },
   {
    "id": "AMM-1951891",
@@ -7698,7 +7939,7 @@
     "construcao",
     "servicos de engenharia"
    ],
-   "visto_em": "2026-12-08T20:35:20"
+   "visto_em": "2026-12-09T12:09:55"
   },
   {
    "id": "AMM-1954458",
@@ -7728,7 +7969,7 @@
     "ampliacao",
     "construcao"
    ],
-   "visto_em": "2026-12-08T20:35:20"
+   "visto_em": "2026-12-09T12:09:55"
   },
   {
    "id": "AMM-1955702",
@@ -7757,7 +7998,38 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-08T20:35:20"
+   "visto_em": "2026-12-09T12:09:55"
+  },
+  {
+   "id": "AMM-1958827",
+   "fonte": "Jornal AMM",
+   "municipio": "Terra Nova do Norte",
+   "orgao": "Prefeitura Municipal de Terra Nova do Norte",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA PARA PRESTAR SERVIÇOS DE TOPOGRAFIA E ACOMPANHAMENTO TÉCNICO DA EXECUÇÃO DA PAVIMENTAÇÃO DA ESTRADA MUNICIPAL PAULO VICENTE DA SILVA, NO MUNICÍPIO DE TERRA NOVA DO NORTE/MT",
+   "info": "PUBLICAÇÃO AVISO PP 039/2026",
+   "numero": "",
+   "processo": "",
+   "modalidade": "Pregão - Presencial",
+   "modo_disputa": "",
+   "forma": "Presencial",
+   "valor": null,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-09",
+   "situacao": "PUBLICAÇÃO AVISO PP 039/2026",
+   "link": "https://amm.diariomunicipal.org/publicacao/1958827/",
+   "link_sistema": "",
+   "categorias": [
+    "Pavimentação",
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "estrada",
+    "pavimentacao"
+   ],
+   "visto_em": "2026-12-09T12:09:55"
   }
  ]
 }
