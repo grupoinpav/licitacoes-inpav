@@ -1,72 +1,12 @@
 {
- "atualizado_em": "2026-12-09T20:47:44",
+ "atualizado_em": "2026-12-10T12:11:54",
  "fontes": {
-  "PNCP": 83,
-  "Jornal Oficial AMM": 55,
+  "PNCP": 80,
+  "Jornal Oficial AMM": 50,
   "Diário Oficial (Querido Diário)": 0
  },
  "total": 267,
  "licitacoes": [
-  {
-   "id": "AMM-1930332",
-   "fonte": "Jornal AMM",
-   "municipio": "Porto Alegre do Norte",
-   "orgao": "Prefeitura Municipal de Porto Alegre do Norte",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "Registro de preços para futura e eventual prestação de serviços com máquinas, caminhões e equipamentos destinados à pavimentação da Rodovia MT-550, trecho com extensão de 15 km, em total conformidade com o Termo de Referência constante no Anexo I do Edital",
-   "info": "AVISO DE LICITAÇÃO PREGÃO PRESENCIAL Nº 24/2026 SISTEMA DE REGISTRO DE PREÇOS",
-   "numero": "24/2026",
-   "processo": "",
-   "modalidade": "Pregão - Presencial",
-   "modo_disputa": "",
-   "forma": "Presencial",
-   "valor": null,
-   "abertura": "2026-11-09T09:00",
-   "encerramento": "2026-11-09T09:00",
-   "publicacao": "2026-10-23",
-   "situacao": "AVISO DE LICITAÇÃO PREGÃO PRESENCIAL Nº 24/2026 SISTEMA DE REGISTRO DE PREÇOS",
-   "link": "https://amm.diariomunicipal.org/publicacao/1930332/",
-   "link_sistema": "",
-   "categorias": [
-    "Pavimentação",
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "pavimentacao",
-    "rodovia"
-   ],
-   "visto_em": "2026-11-17T14:48:10"
-  },
-  {
-   "id": "37499373000169-1-000028/2026",
-   "fonte": "PNCP",
-   "municipio": "Peixoto de Azevedo",
-   "orgao": "CAMARA MUNICIPAL DE PEIXOTO DE AZEVEDO",
-   "unidade": "CAMARA MUNICIPAL DE PEIXOTO DE AZEVEDO",
-   "esfera": "Municipal",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS TÉCNICOS DE ENGENHARIA PARA APOIO À FISCALIZAÇÃO DA REFORMA E ADEQUAÇÃO DO PISO SUPERIOR DA CÂMARA MUNICIPAL DE PEIXOTO DE AZEVEDO–MT, OBJETO DO CONTRATO Nº 010/2026, COMPREENDENDO VISITAS TÉCN",
-   "info": "",
-   "numero": "28/2026",
-   "processo": "00000084/2026",
-   "modalidade": "Dispensa",
-   "modo_disputa": "Dispensa Com Disputa",
-   "forma": "Não informado",
-   "valor": 15839.1,
-   "abertura": "2026-11-09T12:00:00",
-   "encerramento": "2026-11-09T13:00:00",
-   "publicacao": "2026-11-12T18:38:36",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/37499373000169/2026/28",
-   "link_sistema": "https://www.gp.srv.br/transparencia_peixotodeazevedo/servlet/licitacoes_v2?2",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "reforma"
-   ],
-   "visto_em": "2026-11-17T13:33:14"
-  },
   {
    "id": "AMM-1932050",
    "fonte": "Jornal AMM",
@@ -3011,7 +2951,7 @@
     "asfalt",
     "pavimentacao"
    ],
-   "visto_em": "2026-12-09T20:47:44"
+   "visto_em": "2026-12-10T12:11:53"
   },
   {
    "id": "03347135000116-1-000088/2026",
@@ -4200,6 +4140,35 @@
    "visto_em": "2026-11-26T11:29:27"
   },
   {
+   "id": "01367853000129-1-000079/2026",
+   "fonte": "PNCP",
+   "municipio": "Comodoro",
+   "orgao": "MUNICIPIO DE COMODORO",
+   "unidade": "MUNICÍPIO DE COMODORO/MT",
+   "esfera": "Municipal",
+   "objeto": "[LICITANET] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA ELABORAÇÃO DE PLANO DE EXPLORAÇÃO FLORESTAL – PEF, DESTINADO À SUPRESSÃO DE VEGETAÇÃO NATIVA NA FAIXA DE DOMÍNIO DE ESTRADA A SER IMPLANTADA NO MUNICÍPIO DE COMODORO–MT, INCLUINDO LEVANTAMENTOS DE CAMPO, INVENTÁRIO FLORESTAL, MAPAS E DADOS GEOESPACIAIS, ART E ACOMPANHAMENTO TÉCNICO JUNTO À SEMA/MT, CONFORME NORMAS AMBIENTAIS APLICÁVEIS.",
+   "info": "",
+   "numero": "020/2026",
+   "processo": "082/2026",
+   "modalidade": "Dispensa",
+   "modo_disputa": "Dispensa Com Disputa",
+   "forma": "Não informado",
+   "valor": 30000.0,
+   "abertura": "2026-12-09T13:40:45",
+   "encerramento": "2026-12-16T08:00:00",
+   "publicacao": "2026-12-09T13:41:01",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/01367853000129/2026/79",
+   "link_sistema": "https://licitanet.com.br/sessao/210799",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "estrada"
+   ],
+   "visto_em": "2026-12-10T12:11:53"
+  },
+  {
    "id": "03238961000127-1-000067/2026",
    "fonte": "PNCP",
    "municipio": "Itaúba",
@@ -4680,7 +4649,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-09T20:47:44"
+   "visto_em": "2026-12-10T12:11:53"
   },
   {
    "id": "03702217000131-1-000062/2026",
@@ -4957,38 +4926,6 @@
    ],
    "termos": [
     "construcao"
-   ],
-   "visto_em": "2026-11-17T13:33:14"
-  },
-  {
-   "id": "03347127000170-1-000098/2026",
-   "fonte": "PNCP",
-   "municipio": "Guiratinga",
-   "orgao": "MUNICIPIO DE GUIRATINGA",
-   "unidade": "MUNICIPIO DE GUIRATINGA/MT",
-   "esfera": "Municipal",
-   "objeto": "[LICITANET] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE OBRAS E SERVIÇOS DE ENGENHARIA DE REFORMA E ADEQUAÇÃO DA ESCOLA MUNICIPAL TENENTE DANIEL ALUÍZIO NAZÁRIO, EM GUIRATINGA/MT, COMPREENDENDO A CONCLUSÃO DE SERVIÇOS REMANESCENTES E A EXECUÇÃO DE NOVOS SERVIÇOS: PASSARELA COBERTA EM ESTRUTURA METÁLICA, COM FUNDAÇÕES, PISO E DRENAGEM PLUVIAL; SUBSTITUIÇÃO E ADEQUAÇÃO DAS COBERTURAS DOS BLOCOS ESCOLARES; E EXECUÇÃO DE PISO, ESTRUTURA DE APOIO E ALAMBRADO DO PARQUE PLAYGROUND, INCLUSIVE SERVIÇOS COMPLEMENTARES, MATERIAIS, MÃO DE OBRA, EQUIPAMENTOS E DESTINAÇÃO DOS RESÍDUOS, CONFORME PROJETOS, MEMORIAL DESCRITIVO, PLANILHA ORÇAMENTÁRIA E CRONOGRAMA FÍSICO-FINANCEIRO INTEGRANTES DO EDITAL.",
-   "info": "",
-   "numero": "007/2026",
-   "processo": "190",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "Aberto-Fechado",
-   "forma": "Eletrônica",
-   "valor": 744052.64,
-   "abertura": "2026-11-11T15:28:30",
-   "encerramento": "2026-12-21T09:30:00",
-   "publicacao": "2026-11-11T15:28:57",
-   "situacao": "Suspensa",
-   "link": "https://pncp.gov.br/app/editais/03347127000170/2026/98",
-   "link_sistema": "https://licitanet.com.br/sessao/207736",
-   "categorias": [
-    "Drenagem",
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "drenagem",
-    "reforma",
-    "servicos de engenharia"
    ],
    "visto_em": "2026-11-17T13:33:14"
   },
@@ -5385,6 +5322,35 @@
     "construcao"
    ],
    "visto_em": "2026-11-25T11:28:38"
+  },
+  {
+   "id": "04178518000170-1-000030/2026",
+   "fonte": "PNCP",
+   "municipio": "Santa Cruz do Xingu",
+   "orgao": "MUNICIPIO DE SANTA CRUZ DO XINGU",
+   "unidade": "PREFEITURA MUNICIPAL SANTA CRUZ DO XINGU - MT",
+   "esfera": "Municipal",
+   "objeto": "Contratação de empresa especializada para execução de obra de construção de Pronto Atendimento Municipal, compreendendo o fornecimento de materiais, mão de obra, equipamentos e demais serviços necessários, conforme projeto básico/arquitetônico, memoriais descritivos, planilhas orçamentárias e especificações técnicas, conforme condições e exigências estabelecidas neste instrumento.",
+   "info": "",
+   "numero": "19/2026",
+   "processo": "73",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "Aberto-Fechado",
+   "forma": "Eletrônica",
+   "valor": 5973566.68,
+   "abertura": "2026-12-10T09:00:00",
+   "encerramento": "2026-12-29T09:00:00",
+   "publicacao": "2026-12-09T14:39:34",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/04178518000170/2026/30",
+   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98109403000192026",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao"
+   ],
+   "visto_em": "2026-12-10T12:11:53"
   },
   {
    "id": "37465317000103-1-000008/2026",
@@ -5932,6 +5898,45 @@
    "visto_em": "2026-12-04T11:40:20"
   },
   {
+   "id": "AMM-1959556",
+   "fonte": "Jornal AMM",
+   "municipio": "Sorriso",
+   "orgao": "Prefeitura Municipal de Sorriso",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "OBJETO: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE OBRA DE IMPLANTAÇÃO DE PAVIMENTAÇÃO ASFÁLTICA E DRENAGEM DE ÁGUAS PLUVIAIS NO DISTRITO DE PRIMAVERA DO NORTE, NO MUNICÍPIO DE SORRISO – MT, COM EXTENSÃO TOTAL DE 3,57 KM, CONTEMPLANDO SERVIÇOS DE TERRAPLENAGEM, REGULARIZAÇÃO DO SUBLEITO, EXECUÇÃO DE SUB-BASE E BASE, DISPOSITIVOS DE DRENAGEM, REVESTIMENTO ASFÁLTICO EM TRATAMENTO SUPERFICIAL DUPLO (TSD), SINALIZAÇÃO VIÁRIA E DEMAIS SERVIÇOS COMPLEMENTARES, CONFORME PROJETO BÁSICO, PROJETOS DE ENGENHARIA E DEMAIS DOCUMENTOS TÉCNICOS QUE INTEGRAM O PROCESSO",
+   "info": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA N.º 011/2026",
+   "numero": "11/2026",
+   "processo": "",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "",
+   "forma": "Eletrônica",
+   "valor": null,
+   "abertura": "2027-01-25T09:00",
+   "encerramento": "2027-01-25T09:00",
+   "publicacao": "2026-12-10",
+   "situacao": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA N.º 011/2026",
+   "link": "https://amm.diariomunicipal.org/publicacao/1959556/",
+   "link_sistema": "",
+   "categorias": [
+    "Pavimentação",
+    "Drenagem",
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "aguas pluviais",
+    "asfalt",
+    "drenagem",
+    "pavimentacao",
+    "sinalizacao viaria",
+    "sub-base",
+    "terraplenagem",
+    "tratamento superficial",
+    "tsd"
+   ],
+   "visto_em": "2026-12-10T12:11:53"
+  },
+  {
    "id": "01614225000109-1-000377/2026",
    "fonte": "PNCP",
    "municipio": "Sapezal",
@@ -5988,6 +5993,38 @@
     "construcao"
    ],
    "visto_em": "2026-12-08T11:39:22"
+  },
+  {
+   "id": "03347127000170-1-000098/2026",
+   "fonte": "PNCP",
+   "municipio": "Guiratinga",
+   "orgao": "MUNICIPIO DE GUIRATINGA",
+   "unidade": "MUNICIPIO DE GUIRATINGA/MT",
+   "esfera": "Municipal",
+   "objeto": "[LICITANET] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE OBRAS E SERVIÇOS DE ENGENHARIA DE REFORMA E ADEQUAÇÃO DA ESCOLA MUNICIPAL TENENTE DANIEL ALUÍZIO NAZÁRIO, EM GUIRATINGA/MT, COMPREENDENDO A CONCLUSÃO DE SERVIÇOS REMANESCENTES E A EXECUÇÃO DE NOVOS SERVIÇOS: PASSARELA COBERTA EM ESTRUTURA METÁLICA, COM FUNDAÇÕES, PISO E DRENAGEM PLUVIAL; SUBSTITUIÇÃO E ADEQUAÇÃO DAS COBERTURAS DOS BLOCOS ESCOLARES; E EXECUÇÃO DE PISO, ESTRUTURA DE APOIO E ALAMBRADO DO PARQUE PLAYGROUND, INCLUSIVE SERVIÇOS COMPLEMENTARES, MATERIAIS, MÃO DE OBRA, EQUIPAMENTOS E DESTINAÇÃO DOS RESÍDUOS, CONFORME PROJETOS, MEMORIAL DESCRITIVO, PLANILHA ORÇAMENTÁRIA E CRONOGRAMA FÍSICO-FINANCEIRO INTEGRANTES DO EDITAL.",
+   "info": "",
+   "numero": "007/2026",
+   "processo": "190",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "Aberto-Fechado",
+   "forma": "Eletrônica",
+   "valor": 744052.64,
+   "abertura": "2026-12-09T12:08:48",
+   "encerramento": "2027-01-27T09:30:00",
+   "publicacao": "2026-11-11T15:28:57",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/03347127000170/2026/98",
+   "link_sistema": "https://licitanet.com.br/sessao/207736",
+   "categorias": [
+    "Drenagem",
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "drenagem",
+    "reforma",
+    "servicos de engenharia"
+   ],
+   "visto_em": "2026-11-17T13:33:14"
   },
   {
    "id": "03162872000144-1-000062/2026",
@@ -6334,35 +6371,6 @@
    "publicacao": "2026-11-12",
    "situacao": "AVISO DE LICITAÇÃO/EDITAL",
    "link": "https://amm.diariomunicipal.org/publicacao/1940931/",
-   "link_sistema": "",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "construcao"
-   ],
-   "visto_em": "2026-11-17T14:48:10"
-  },
-  {
-   "id": "AMM-1938113",
-   "fonte": "Jornal AMM",
-   "municipio": "Novo São Joaquim",
-   "orgao": "Prefeitura Municipal de Novo São Joaquim",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "CONTRATAÇÃO DE EMPRESA DE ENGENHARIA – AREA CIVIL, PARA EXECUÇÃO DE CONSTRUÇÃO DO LAGO DA FAMÍLIA NA CIDADE DE NOVO SÃO JOAQUIM, CONFORME PROJETO BÁSICO, ATRAVÉS DO TERMO DE CONVÊNIO N° 0676/2026/SINFRA-MT",
-   "info": "AVISO DE LICITAÇÃO",
-   "numero": "",
-   "processo": "",
-   "modalidade": "Concorrência - Presencial",
-   "modo_disputa": "",
-   "forma": "Presencial",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-09",
-   "situacao": "AVISO DE LICITAÇÃO",
-   "link": "https://amm.diariomunicipal.org/publicacao/1938113/",
    "link_sistema": "",
    "categorias": [
     "Obras civis e Estradas"
@@ -7794,35 +7802,6 @@
    "visto_em": "2026-12-09T12:09:55"
   },
   {
-   "id": "AMM-1938524",
-   "fonte": "Jornal AMM",
-   "municipio": "Boa Esperança do Norte",
-   "orgao": "Prefeitura Municipal de Boa Esperança do Norte",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "CONCORRÊNCIA PRESENCIAL Nº 004/2026 PROCESSO ADMINISTRATIVO Nº 079/2026 O MUNICÍPIO DE BOA ESPERANÇA DO NORTE – MT, por intermédio da Prefeitura Municipal, torna público, para conhecimento dos interessados, a RETIFICAÇÃO do Aviso de Licitação da CONCORRÊNCIA PRESENCIAL Nº 004/2026, Processo Administrativo nº 079/2026, publicado no Jornal Oficial Eletrônico dos Municípios do Estado de Mato Grosso (AMM-MT), na edição de 06 de novembro de 2026, referente à contratação semi-integrada de empresa espe",
-   "info": "AVISO DE RETIFICAÇÃO – ADIAMENTO DA SESSÃO PÚBLICA",
-   "numero": "",
-   "processo": "",
-   "modalidade": "Concorrência - Presencial",
-   "modo_disputa": "",
-   "forma": "Presencial",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-09",
-   "situacao": "AVISO DE RETIFICAÇÃO – ADIAMENTO DA SESSÃO PÚBLICA",
-   "link": "https://amm.diariomunicipal.org/publicacao/1938524/",
-   "link_sistema": "",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "construcao"
-   ],
-   "visto_em": "2026-12-09T20:47:44"
-  },
-  {
    "id": "AMM-1939380",
    "fonte": "Jornal AMM",
    "municipio": "Juscimeira",
@@ -7849,7 +7828,7 @@
    "termos": [
     "contencao"
    ],
-   "visto_em": "2026-12-09T20:47:44"
+   "visto_em": "2026-12-10T12:11:53"
   },
   {
    "id": "AMM-1940392",
@@ -7878,7 +7857,7 @@
    "termos": [
     "ampliacao"
    ],
-   "visto_em": "2026-12-09T20:47:44"
+   "visto_em": "2026-12-10T12:11:53"
   },
   {
    "id": "AMM-1940593",
@@ -7911,7 +7890,7 @@
     "sinalizacao viaria",
     "tapa-buraco"
    ],
-   "visto_em": "2026-12-09T20:47:44"
+   "visto_em": "2026-12-10T12:11:53"
   },
   {
    "id": "AMM-1944972",
@@ -7940,7 +7919,7 @@
    "termos": [
     "asfalt"
    ],
-   "visto_em": "2026-12-09T20:47:44"
+   "visto_em": "2026-12-10T12:11:53"
   },
   {
    "id": "AMM-1946060",
@@ -7969,7 +7948,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-09T20:47:44"
+   "visto_em": "2026-12-10T12:11:53"
   },
   {
    "id": "AMM-1949937",
@@ -7998,7 +7977,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-09T20:47:44"
+   "visto_em": "2026-12-10T12:11:53"
   },
   {
    "id": "AMM-1951891",
@@ -8028,7 +8007,7 @@
     "construcao",
     "servicos de engenharia"
    ],
-   "visto_em": "2026-12-09T20:47:44"
+   "visto_em": "2026-12-10T12:11:53"
   },
   {
    "id": "AMM-1954458",
@@ -8058,7 +8037,7 @@
     "ampliacao",
     "construcao"
    ],
-   "visto_em": "2026-12-09T20:47:44"
+   "visto_em": "2026-12-10T12:11:53"
   },
   {
    "id": "AMM-1955702",
@@ -8087,7 +8066,36 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-09T20:47:44"
+   "visto_em": "2026-12-10T12:11:53"
+  },
+  {
+   "id": "AMM-1959905",
+   "fonte": "Jornal AMM",
+   "municipio": "Santa Cruz do Xingu",
+   "orgao": "Prefeitura Municipal de Santa Cruz do Xingu",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "Contratação de empresa especializada para execução de obra de construção de Pronto Atendimento Municipal, compreendendo o fornecimento de materiais, mão de obra, equipamentos e demais serviços necessários, conforme projeto básico/arquitetônico, memoriais descritivos, planilhas orçamentárias e especificações técnicas, conforme condições e exigências estabelecidas neste instrumento",
+   "info": "Aviso de Licitação Concorrência eletrônica n° 009/2026-Processo licitatório nº 073/2026",
+   "numero": "9/2026",
+   "processo": "",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "",
+   "forma": "Eletrônica",
+   "valor": null,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-10",
+   "situacao": "Aviso de Licitação Concorrência eletrônica n° 009/2026-Processo licitatório nº 073/2026",
+   "link": "https://amm.diariomunicipal.org/publicacao/1959905/",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao"
+   ],
+   "visto_em": "2026-12-10T12:11:53"
   }
  ]
 }
