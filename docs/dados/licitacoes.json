@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-12-11T20:46:04",
+ "atualizado_em": "2026-12-12T11:34:08",
  "fontes": {
   "PNCP": 78,
-  "Jornal Oficial AMM": 49,
+  "Jornal Oficial AMM": 47,
   "Diário Oficial (Querido Diário)": 0
  },
- "total": 272,
+ "total": 271,
  "licitacoes": [
   {
    "id": "03424272000107-1-000111/2026",
@@ -2886,7 +2886,7 @@
     "asfalt",
     "pavimentacao"
    ],
-   "visto_em": "2026-12-11T20:46:04"
+   "visto_em": "2026-12-12T11:34:08"
   },
   {
    "id": "03347135000116-1-000088/2026",
@@ -8019,35 +8019,6 @@
    "visto_em": "2026-12-11T20:46:04"
   },
   {
-   "id": "AMM-1940392",
-   "fonte": "Jornal AMM",
-   "municipio": "Juscimeira",
-   "orgao": "Prefeitura Municipal de Juscimeira",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "AVISO DE LICITAÇÃO A Prefeitura Municipal de Juscimeira/MT, localizada a Avenida Joaquim Miguel dos Santos, nº 210 – Bairro Cajus, Juscimeira-MT através de seu Pregoeiro Oficial, nomeada pela Portaria nº 087/2025, TORNA PÚBLICO que realizará às 08:00 HORAS/MATO GROSSO DO DIA 30 DE NOVEMBRO 2026 na sede da Prefeitura Municipal, no endereço acima citado, sessão pública para realização de licitação na modalidade CONCORRENCIA PÚBLICA PRESENCIAL Nº 002/2026 , do tipo MENOR PREÇO GLOBAL , tendo por ob",
-   "info": "PROCESSO ADMINISTRATIVO Nº 042/2026 - CONCORRENCIA PÚBLICA PRESENCIAL Nº 002/2026",
-   "numero": "42/2026",
-   "processo": "",
-   "modalidade": "Concorrência",
-   "modo_disputa": "",
-   "forma": "Presencial",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-11",
-   "situacao": "PROCESSO ADMINISTRATIVO Nº 042/2026 - CONCORRENCIA PÚBLICA PRESENCIAL Nº 002/2026",
-   "link": "https://amm.diariomunicipal.org/publicacao/1940392/",
-   "link_sistema": "",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "ampliacao"
-   ],
-   "visto_em": "2026-12-11T20:46:04"
-  },
-  {
    "id": "AMM-1940593",
    "fonte": "Jornal AMM",
    "municipio": "Alto Paraguai",
@@ -8078,7 +8049,7 @@
     "sinalizacao viaria",
     "tapa-buraco"
    ],
-   "visto_em": "2026-12-11T20:46:04"
+   "visto_em": "2026-12-12T11:34:08"
   },
   {
    "id": "AMM-1944972",
@@ -8107,7 +8078,7 @@
    "termos": [
     "asfalt"
    ],
-   "visto_em": "2026-12-11T20:46:04"
+   "visto_em": "2026-12-12T11:34:08"
   },
   {
    "id": "AMM-1946060",
@@ -8136,7 +8107,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-11T20:46:04"
+   "visto_em": "2026-12-12T11:34:08"
   },
   {
    "id": "AMM-1949937",
@@ -8165,7 +8136,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-11T20:46:04"
+   "visto_em": "2026-12-12T11:34:08"
   },
   {
    "id": "AMM-1951891",
@@ -8195,7 +8166,7 @@
     "construcao",
     "servicos de engenharia"
    ],
-   "visto_em": "2026-12-11T20:46:04"
+   "visto_em": "2026-12-12T11:34:08"
   },
   {
    "id": "AMM-1954458",
@@ -8225,7 +8196,7 @@
     "ampliacao",
     "construcao"
    ],
-   "visto_em": "2026-12-11T20:46:04"
+   "visto_em": "2026-12-12T11:34:08"
   },
   {
    "id": "AMM-1955702",
@@ -8254,7 +8225,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-11T20:46:04"
+   "visto_em": "2026-12-12T11:34:08"
   }
  ]
 }
