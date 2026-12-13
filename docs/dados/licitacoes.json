@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-12-12T20:40:33",
+ "atualizado_em": "2026-12-13T11:45:52",
  "fontes": {
-  "PNCP": 78,
-  "Jornal Oficial AMM": 47,
+  "PNCP": 77,
+  "Jornal Oficial AMM": 41,
   "Diário Oficial (Querido Diário)": 0
  },
- "total": 271,
+ "total": 267,
  "licitacoes": [
   {
    "id": "03424272000107-1-000111/2026",
@@ -2886,7 +2886,7 @@
     "asfalt",
     "pavimentacao"
    ],
-   "visto_em": "2026-12-12T20:40:33"
+   "visto_em": "2026-12-13T11:45:52"
   },
   {
    "id": "03347135000116-1-000088/2026",
@@ -4825,11 +4825,9 @@
    "link": "https://amm.diariomunicipal.org/publicacao/1941073/",
    "link_sistema": "",
    "categorias": [
-    "Drenagem",
     "Obras civis e Estradas"
    ],
    "termos": [
-    "drenagem",
     "reforma",
     "servicos de engenharia"
    ],
@@ -6417,66 +6415,6 @@
    "visto_em": "2026-11-17T14:48:10"
   },
   {
-   "id": "AMM-1940933",
-   "fonte": "Jornal AMM",
-   "municipio": "Barra do Garças",
-   "orgao": "Prefeitura Municipal de Barra do Garças",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "Contratação de empresa especializada para execução de obra de reforma da Unidade Escolar Castro Alves com quadra poliesportiva e ampliação de bloco de salas de aula (C.M.E.B",
-   "info": "AVISO DE LICITAÇÃO/EDITAL",
-   "numero": "",
-   "processo": "",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-12",
-   "situacao": "AVISO DE LICITAÇÃO/EDITAL",
-   "link": "https://amm.diariomunicipal.org/publicacao/1940933/",
-   "link_sistema": "",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "ampliacao",
-    "construcao",
-    "reforma"
-   ],
-   "visto_em": "2026-11-17T14:48:10"
-  },
-  {
-   "id": "AMM-1940931",
-   "fonte": "Jornal AMM",
-   "municipio": "Barra do Garças",
-   "orgao": "Prefeitura Municipal de Barra do Garças",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "“Contratação de empresa especializada para execução da obra de construção da Praça Residencial Carvalho, situada na Avenida 01, Quadra 36, Residencial Carvalho, no Município de Barra do Garças/MT, com área de intervenção de 3.962,56 m², incluindo o fornecimento de materiais, mão de obra, equipamentos, ferramentas e demais insumos necessários à completa execução do objeto, conforme condições estabelecidas neste Edital e em seus anexos.” DATA: 27/11/2026",
-   "info": "AVISO DE LICITAÇÃO/EDITAL",
-   "numero": "",
-   "processo": "",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-12",
-   "situacao": "AVISO DE LICITAÇÃO/EDITAL",
-   "link": "https://amm.diariomunicipal.org/publicacao/1940931/",
-   "link_sistema": "",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "construcao"
-   ],
-   "visto_em": "2026-11-17T14:48:10"
-  },
-  {
    "id": "AMM-1944189",
    "fonte": "Jornal AMM",
    "municipio": "Brasnorte",
@@ -7033,35 +6971,6 @@
     "reforma"
    ],
    "visto_em": "2026-11-25T11:28:38"
-  },
-  {
-   "id": "AMM-1941250",
-   "fonte": "Jornal AMM",
-   "municipio": "Marcelândia",
-   "orgao": "Prefeitura Municipal de Marcelândia",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "Registro de preços para futura e eventual CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM ENGENHARIA CIVIL PARA EXECUÇÃO DA OBRA DE CONSTRUÇÃO DO MURO DO CEMITÉRIO MUNICIPAL DE MARCELÂNDIA – MT, COM FORNECIMENTO DE MATERIAIS E MÃO DE OBRA",
-   "info": "AVISO DE LICITAÇÃO - PREGÃO ELETRÔNICO Nº 043/2026 – SRP",
-   "numero": "43/2026",
-   "processo": "",
-   "modalidade": "Pregão - Eletrônico",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-12",
-   "situacao": "AVISO DE LICITAÇÃO - PREGÃO ELETRÔNICO Nº 043/2026 – SRP",
-   "link": "https://amm.diariomunicipal.org/publicacao/1941250/",
-   "link_sistema": "",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "construcao"
-   ],
-   "visto_em": "2026-11-26T11:29:27"
   },
   {
    "id": "01515590000158-1-000029/2026",
@@ -8019,39 +7928,6 @@
    "visto_em": "2026-12-11T20:46:04"
   },
   {
-   "id": "AMM-1940593",
-   "fonte": "Jornal AMM",
-   "municipio": "Alto Paraguai",
-   "orgao": "Prefeitura Municipal de Alto Paraguai",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "A PREFEITURA MUNICIPAL DE ALTO PARAGUAI – MT, por meio da Equipe do Agente Contratação, designado pela Portaria Municipal nº 005/2026, de 05 de janeiro de 2026, em conformidade com a Lei Federal nº 14.133, de 1º de abril de 2021, Lei Complementar Federal nº 123/2006, Decreto Municipal nº 007/2024 e demais normas aplicáveis, torna público que encontra-se aberta licitação na modalidade de CONCORRÊNCIA ELETRÔNICA Nº 008/2026, relativo ao Processo de Licitação de Nº 031/2026, visando à CONTRATAÇÃO D",
-   "info": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA Nº 008/2026 PROCESSO DE LICITAÇÃO Nº 031/2026",
-   "numero": "8/2026",
-   "processo": "",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-12",
-   "situacao": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA Nº 008/2026 PROCESSO DE LICITAÇÃO Nº 031/2026",
-   "link": "https://amm.diariomunicipal.org/publicacao/1940593/",
-   "link_sistema": "",
-   "categorias": [
-    "Pavimentação",
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "asfalt",
-    "microrrevestimento",
-    "sinalizacao viaria",
-    "tapa-buraco"
-   ],
-   "visto_em": "2026-12-12T20:40:33"
-  },
-  {
    "id": "AMM-1944972",
    "fonte": "Jornal AMM",
    "municipio": "Nova Bandeirantes",
@@ -8078,7 +7954,7 @@
    "termos": [
     "asfalt"
    ],
-   "visto_em": "2026-12-12T20:40:33"
+   "visto_em": "2026-12-13T11:45:52"
   },
   {
    "id": "AMM-1946060",
@@ -8107,7 +7983,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-12T20:40:33"
+   "visto_em": "2026-12-13T11:45:52"
   },
   {
    "id": "AMM-1949937",
@@ -8136,7 +8012,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-12T20:40:33"
+   "visto_em": "2026-12-13T11:45:52"
   },
   {
    "id": "AMM-1951891",
@@ -8166,7 +8042,7 @@
     "construcao",
     "servicos de engenharia"
    ],
-   "visto_em": "2026-12-12T20:40:33"
+   "visto_em": "2026-12-13T11:45:52"
   },
   {
    "id": "AMM-1954458",
@@ -8196,7 +8072,7 @@
     "ampliacao",
     "construcao"
    ],
-   "visto_em": "2026-12-12T20:40:33"
+   "visto_em": "2026-12-13T11:45:52"
   },
   {
    "id": "AMM-1955702",
@@ -8225,7 +8101,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-12T20:40:33"
+   "visto_em": "2026-12-13T11:45:52"
   }
  ]
 }
