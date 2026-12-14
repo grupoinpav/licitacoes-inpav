@@ -1,103 +1,12 @@
 {
- "atualizado_em": "2026-12-13T20:33:48",
+ "atualizado_em": "2026-12-14T12:13:50",
  "fontes": {
-  "PNCP": 77,
-  "Jornal Oficial AMM": 41,
+  "PNCP": 73,
+  "Jornal Oficial AMM": 40,
   "Diário Oficial (Querido Diário)": 0
  },
- "total": 267,
+ "total": 262,
  "licitacoes": [
-  {
-   "id": "03424272000107-1-000111/2026",
-   "fonte": "PNCP",
-   "municipio": "Nobres",
-   "orgao": "MUNICIPIO DE NOBRES",
-   "unidade": "PREFEITURA MUNICIPAL DE NOBRES - MT",
-   "esfera": "Municipal",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA, SOB O REGIME DE EMPREITADA COM MATERIAL E MÃO-DE-OBRA, PARA SERVIÇOS/OBRAS DE PERFURAÇÃO DE POÇOS TUBULARES PROFUNDOS PARA USO DE ÁGUA SUBTERRÂNEA, PARA ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE OBRAS DE NOBRES/MT.",
-   "info": "",
-   "numero": "46/2026",
-   "processo": "136",
-   "modalidade": "Pregão - Eletrônico",
-   "modo_disputa": "Fechado-Aberto",
-   "forma": "Eletrônica",
-   "valor": 3519362.0,
-   "abertura": "2026-11-13T09:00:00",
-   "encerramento": "2026-11-13T09:30:00",
-   "publicacao": "2026-11-13T09:08:43",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/03424272000107/2026/111",
-   "link_sistema": "https://transparencia.nobres.mt.gov.br/prefnobres-mt/licitacoes/licitacao?id=5674",
-   "categorias": [
-    "Saneamento e Água"
-   ],
-   "termos": [
-    "pocos tubulares"
-   ],
-   "visto_em": "2026-11-17T13:33:14"
-  },
-  {
-   "id": "03238961000127-1-000064/2026",
-   "fonte": "PNCP",
-   "municipio": "Itaúba",
-   "orgao": "MUNICIPIO DE ITAUBA",
-   "unidade": "MUNICIPIO DE ITAUBA",
-   "esfera": "Municipal",
-   "objeto": "Registro de preços para futura e eventual aquisição de placas de sinalização viária de regulamentação, advertência e indicação, placas de identificação de logradouros públicos e postes metálicos galvanizados, destinados à implantação, manutenção e adequação da sinalização viária urbana, para atender às necessidades da Secretaria Municipal de Infraestrutura, Obras, Urbanismo e Saneamento Básico do Município de Itaúba/MT.",
-   "info": "",
-   "numero": "25/2026",
-   "processo": "052",
-   "modalidade": "Pregão - Eletrônico",
-   "modo_disputa": "Fechado-Aberto",
-   "forma": "Eletrônica",
-   "valor": 180819.3,
-   "abertura": "2026-10-30T08:30:00",
-   "encerramento": "2026-11-13T14:29:00",
-   "publicacao": "2026-11-26T08:42:09",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/03238961000127/2026/64",
-   "link_sistema": "https://transparencia.agilicloud.com.br/itauba/licitacoes/licitacao?id=24924",
-   "categorias": [
-    "Saneamento e Água",
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "saneamento",
-    "sinalizacao viaria"
-   ],
-   "visto_em": "2026-11-26T20:32:05"
-  },
-  {
-   "id": "AMM-1934289",
-   "fonte": "Jornal AMM",
-   "municipio": "Itaúba",
-   "orgao": "Prefeitura Municipal de Itaúba",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "Registro de preço para futura e eventual Aquisição de placas de sinalização viária de regulamentação, advertência e indicação, placas de identificação de logradouros públicos e postes metálicos galvanizados, destinados à implantação, manutenção e adequação da sinalização viária urbana, para atender às necessidades da Secretaria Municipal de Infraestrutura, Obras, Urbanismo e Saneamento Básico do Município de Itaúba/MT",
-   "info": "AVISO DE LICITAÇÃO - PREGÃO ELETRÔNICO Nº 025/2026 – SRP.",
-   "numero": "25/2026",
-   "processo": "",
-   "modalidade": "Pregão - Eletrônico",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": "2026-11-13T14:30",
-   "encerramento": "2026-11-13T14:30",
-   "publicacao": "2026-11-03",
-   "situacao": "AVISO DE LICITAÇÃO - PREGÃO ELETRÔNICO Nº 025/2026 – SRP.",
-   "link": "https://amm.diariomunicipal.org/publicacao/1934289/",
-   "link_sistema": "",
-   "categorias": [
-    "Saneamento e Água",
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "saneamento",
-    "sinalizacao viaria"
-   ],
-   "visto_em": "2026-11-17T14:56:51"
-  },
   {
    "id": "AMM-1933350",
    "fonte": "Jornal AMM",
@@ -2886,7 +2795,7 @@
     "asfalt",
     "pavimentacao"
    ],
-   "visto_em": "2026-12-13T20:33:48"
+   "visto_em": "2026-12-14T12:13:50"
   },
   {
    "id": "03347135000116-1-000088/2026",
@@ -5121,7 +5030,7 @@
    "abertura": "2026-12-08T09:00:00",
    "encerramento": "2026-12-23T09:00:00",
    "publicacao": "2026-12-07T11:19:57",
-   "situacao": "Divulgada no PNCP",
+   "situacao": "Suspensa",
    "link": "https://pncp.gov.br/app/editais/04178518000170/2026/29",
    "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98109403000202026",
    "categorias": [
@@ -6208,37 +6117,6 @@
    "visto_em": "2026-12-09T12:09:55"
   },
   {
-   "id": "03347101000121-1-000240/2026",
-   "fonte": "PNCP",
-   "municipio": "Rondonópolis",
-   "orgao": "MUNICIPIO DE RONDONOPOLIS",
-   "unidade": "PREFEITURA MUNICIPAL DE RONDONÓPOLIS - MT",
-   "esfera": "Municipal",
-   "objeto": "CORRESPONDE À CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇO DE REGULARIZAÇÃO - OUTORGA DE POÇO ARTRESIANO, RELATIVO AO POÇO TUBULAR EXISTENTE NO TERRENO DESTINADO À CONSTRUÇÃO DO NOVO AMBULATÓRIO DE SAÚDE MENTAL, PARA ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE DA PREFEITURA DE RONDONÓPOLIS - MT. CONFORME OFÍCIO Nº 1682/2026/DAF/SMS E O PROTOCOLO: 77937/2026.",
-   "info": "",
-   "numero": "85/2026",
-   "processo": "77937",
-   "modalidade": "Dispensa",
-   "modo_disputa": "Não se aplica",
-   "forma": "Não informado",
-   "valor": 10000.0,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-13T17:18:16",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/03347101000121/2026/240",
-   "link_sistema": "https://transparencia.rondonopolis.mt.gov.br/rondonopolis/licitacoes/licitacao?id=30273",
-   "categorias": [
-    "Saneamento e Água",
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "construcao",
-    "poco tubular"
-   ],
-   "visto_em": "2026-11-17T13:33:14"
-  },
-  {
    "id": "15024037000127-1-000071/2026",
    "fonte": "PNCP",
    "municipio": "São José do Rio Claro",
@@ -6474,35 +6352,6 @@
     "vicinais"
    ],
    "visto_em": "2026-11-18T11:26:20"
-  },
-  {
-   "id": "AMM-1941997",
-   "fonte": "Jornal AMM",
-   "municipio": "Nobres",
-   "orgao": "Prefeitura Municipal de Nobres",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "REGISTRO DE PREÇO PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA, SOB O REGIME DE EMPREITADA COM MATERIAL E MÃO-DE-OBRA, PARA SERVIÇOS/OBRAS DE PERFURAÇÃO DE POÇOS TUBULARES PROFUNDOS PARA USO DE ÁGUA SUBTERRÂNEA, PARA ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE OBRAS DE NOBRES/MT",
-   "info": "AVISO DE LICITAÇÃO PREGÃO ELETRÔNICO SRP n° 46/2026",
-   "numero": "46/2026",
-   "processo": "",
-   "modalidade": "Pregão - Eletrônico",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-13",
-   "situacao": "AVISO DE LICITAÇÃO PREGÃO ELETRÔNICO SRP n° 46/2026",
-   "link": "https://amm.diariomunicipal.org/publicacao/1941997/",
-   "link_sistema": "",
-   "categorias": [
-    "Saneamento e Água"
-   ],
-   "termos": [
-    "pocos tubulares"
-   ],
-   "visto_em": "2026-11-19T11:24:54"
   },
   {
    "id": "AMM-1945094",
@@ -7954,7 +7803,7 @@
    "termos": [
     "asfalt"
    ],
-   "visto_em": "2026-12-13T20:33:48"
+   "visto_em": "2026-12-14T12:13:50"
   },
   {
    "id": "AMM-1946060",
@@ -7983,7 +7832,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-13T20:33:48"
+   "visto_em": "2026-12-14T12:13:50"
   },
   {
    "id": "AMM-1949937",
@@ -8012,7 +7861,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-13T20:33:48"
+   "visto_em": "2026-12-14T12:13:50"
   },
   {
    "id": "AMM-1951891",
@@ -8042,7 +7891,7 @@
     "construcao",
     "servicos de engenharia"
    ],
-   "visto_em": "2026-12-13T20:33:48"
+   "visto_em": "2026-12-14T12:13:50"
   },
   {
    "id": "AMM-1954458",
@@ -8072,7 +7921,7 @@
     "ampliacao",
     "construcao"
    ],
-   "visto_em": "2026-12-13T20:33:48"
+   "visto_em": "2026-12-14T12:13:50"
   },
   {
    "id": "AMM-1955702",
@@ -8101,7 +7950,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-13T20:33:48"
+   "visto_em": "2026-12-14T12:13:50"
   }
  ]
 }
