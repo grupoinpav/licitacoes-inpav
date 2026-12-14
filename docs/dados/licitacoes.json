@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-12-14T12:13:50",
+ "atualizado_em": "2026-12-14T20:46:14",
  "fontes": {
-  "PNCP": 73,
+  "PNCP": 74,
   "Jornal Oficial AMM": 40,
   "Diário Oficial (Querido Diário)": 0
  },
- "total": 262,
+ "total": 266,
  "licitacoes": [
   {
    "id": "AMM-1933350",
@@ -2795,7 +2795,7 @@
     "asfalt",
     "pavimentacao"
    ],
-   "visto_em": "2026-12-14T12:13:50"
+   "visto_em": "2026-12-14T20:46:14"
   },
   {
    "id": "03347135000116-1-000088/2026",
@@ -2829,6 +2829,35 @@
     "vicinal"
    ],
    "visto_em": "2026-11-25T11:28:38"
+  },
+  {
+   "id": "37465408000149-1-000052/2026",
+   "fonte": "PNCP",
+   "municipio": "Lambari D'Oeste",
+   "orgao": "MUNICIPIO DE LAMBARI D'OESTE",
+   "unidade": "PREFEITURA MUNICIPAL LAMBARI DOESTE",
+   "esfera": "Municipal",
+   "objeto": "AQUISIÇÃO DE TUBOS DE CONCRETO (MANILHAS), COM DIMENSÕES DE 1,00 METRO DE COMPRIMENTO E DIÂMETROS DE 0,40 METRO E 0,60 METRO, PARA ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE INFRAESTRUTURA DO MUNICÍPIO DE LAMBARI D’OESTE/MT.",
+   "info": "",
+   "numero": "16/2026",
+   "processo": "16",
+   "modalidade": "Dispensa",
+   "modo_disputa": "Dispensa Com Disputa",
+   "forma": "Não informado",
+   "valor": 44475.7,
+   "abertura": "2026-12-08T09:20:00",
+   "encerramento": "2026-12-08T09:30:00",
+   "publicacao": "2026-12-14T16:31:52",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/37465408000149/2026/52",
+   "link_sistema": "https://lambaridoeste.mt.gov.br/transparencia/licitacoes/dispensas-de-licitacoes#listagem",
+   "categorias": [
+    "Drenagem"
+   ],
+   "termos": [
+    "tubos de concreto"
+   ],
+   "visto_em": "2026-12-14T20:46:14"
   },
   {
    "id": "03347101000121-1-000244/2026",
@@ -3257,6 +3286,35 @@
     "vicinal"
    ],
    "visto_em": "2026-11-27T11:26:10"
+  },
+  {
+   "id": "01614517000133-1-000094/2026",
+   "fonte": "PNCP",
+   "municipio": "Novo Mundo",
+   "orgao": "MUNICIPIO DE NOVO MUNDO",
+   "unidade": "PREFEITURA MUNICIPAL DE NOVO MUNDO - MT",
+   "esfera": "Municipal",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A EXECUÇÃO DA OBRA DE CONSTRUÇÃO DA COBERTURA DO PARQUE DA CRECHE MUNDO MÁGICO, NO MUNICÍPIO DE NOVO MUNDO/MT, INCLUINDO O FORNECIMENTO DE MATERIAIS, MÃO DE OBRA, EQUIPAMENTOS, FERRAMENTAS E DEMAIS INSUMOS NECESSÁRIOS À INTEGRAL EXECUÇÃO DO OBJETO, EM CONFORMIDADE COM OS PROJETOS, PLANILHAS ORÇAMENTÁRIAS, MEMORIAIS DESCRITIVOS E DEMAIS ESPECIFICAÇÕES TÉCNICAS QUE INTEGRAM O PRJETO BÁSICO",
+   "info": "",
+   "numero": "31/2026",
+   "processo": "106",
+   "modalidade": "Dispensa",
+   "modo_disputa": "Dispensa Com Disputa",
+   "forma": "Não informado",
+   "valor": 47050.93,
+   "abertura": "2026-12-10T08:00:00",
+   "encerramento": "2026-12-10T08:30:00",
+   "publicacao": "2026-12-14T16:24:06",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/01614517000133/2026/94",
+   "link_sistema": "https://transparencia.agilicloud.com.br/prefnovomundo-mt/licitacoes/licitacao?id=1660",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao"
+   ],
+   "visto_em": "2026-12-14T20:46:14"
   },
   {
    "id": "03439239000150-1-000118/2026",
@@ -4121,9 +4179,9 @@
    "abertura": "2026-09-21T08:30:00",
    "encerramento": "2026-12-16T08:30:00",
    "publicacao": "2026-09-21T07:26:32",
-   "situacao": "Divulgada no PNCP",
+   "situacao": "Suspensa",
    "link": "https://pncp.gov.br/app/editais/37464716000150/2026/90",
-   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]dOGzJHg5kFJ03MxURHIZLVKqvlTOEf18hlwTODlG_cchzT43cJ5IaAOr/n45k8nEohwtoe0CSi6O5gjKqjTTCxiAVamOMRH8OKpRasbMXsI=",
+   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]pG9LYdXs9bNl9fcONTKivzHREiwNtUQ7Z7eSj_PT5yzRoheIsn3wdhUoXJAHEXe4oSnOp1mdoRtv0jTBS/9g_AGB5E_RNgxOorgFmfvgP8U=",
    "categorias": [
     "Obras civis e Estradas"
    ],
@@ -5013,35 +5071,6 @@
    "visto_em": "2026-11-17T13:33:14"
   },
   {
-   "id": "04178518000170-1-000029/2026",
-   "fonte": "PNCP",
-   "municipio": "Santa Cruz do Xingu",
-   "orgao": "MUNICIPIO DE SANTA CRUZ DO XINGU",
-   "unidade": "PREFEITURA MUNICIPAL SANTA CRUZ DO XINGU - MT",
-   "esfera": "Municipal",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE OBRA PARA AMPLIAÇÃO DA ESCOLA MUNICIPAL RICIERI BERTE, CONTENDO O AUMENTO DE SALAS DE AULA BANHEIRO, ESCOVODROMO, DEPOSITO, COBERTURA DE ÁREA DE LAZER , PORTA E DEMAIS ESTRUTURAS, COMPREENDENDO O FORNECIMENTO DE MATERIAIS, MÃO DE OBRA, EQUIPAMENTOS E DEMAIS SERVIÇOS NECESSÁRIOS, CONFORME PROJETO BÁSICO/ARQUITETÔNICO, MEMORIAIS DESCRITIVOS, PLANILHAS ORÇAMENTÁRIAS E ESPECIFICAÇÕES TÉCNICAS.",
-   "info": "",
-   "numero": "20/2026",
-   "processo": "78/2026",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "Aberto-Fechado",
-   "forma": "Eletrônica",
-   "valor": 1871962.9,
-   "abertura": "2026-12-08T09:00:00",
-   "encerramento": "2026-12-23T09:00:00",
-   "publicacao": "2026-12-07T11:19:57",
-   "situacao": "Suspensa",
-   "link": "https://pncp.gov.br/app/editais/04178518000170/2026/29",
-   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98109403000202026",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "ampliacao"
-   ],
-   "visto_em": "2026-12-08T11:39:22"
-  },
-  {
    "id": "03533064000146-1-000212/2026",
    "fonte": "PNCP",
    "municipio": "Cuiabá",
@@ -5344,6 +5373,35 @@
     "reforma"
    ],
    "visto_em": "2026-12-11T11:56:41"
+  },
+  {
+   "id": "04178518000170-1-000029/2026",
+   "fonte": "PNCP",
+   "municipio": "Santa Cruz do Xingu",
+   "orgao": "MUNICIPIO DE SANTA CRUZ DO XINGU",
+   "unidade": "PREFEITURA MUNICIPAL SANTA CRUZ DO XINGU - MT",
+   "esfera": "Municipal",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE OBRA PARA AMPLIAÇÃO DA ESCOLA MUNICIPAL RICIERI BERTE, CONTENDO O AUMENTO DE SALAS DE AULA BANHEIRO, ESCOVODROMO, DEPOSITO, COBERTURA DE ÁREA DE LAZER , PORTA E DEMAIS ESTRUTURAS, COMPREENDENDO O FORNECIMENTO DE MATERIAIS, MÃO DE OBRA, EQUIPAMENTOS E DEMAIS SERVIÇOS NECESSÁRIOS, CONFORME PROJETO BÁSICO/ARQUITETÔNICO, MEMORIAIS DESCRITIVOS, PLANILHAS ORÇAMENTÁRIAS E ESPECIFICAÇÕES TÉCNICAS.",
+   "info": "",
+   "numero": "20/2026",
+   "processo": "78/2026",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "Aberto-Fechado",
+   "forma": "Eletrônica",
+   "valor": 1871962.9,
+   "abertura": "2026-12-15T09:00:00",
+   "encerramento": "2026-12-30T09:00:00",
+   "publicacao": "2026-12-07T11:19:57",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/04178518000170/2026/29",
+   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98109403000202026",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "ampliacao"
+   ],
+   "visto_em": "2026-12-08T11:39:22"
   },
   {
    "id": "37465317000103-1-000008/2026",
@@ -7777,6 +7835,64 @@
    "visto_em": "2026-12-11T20:46:04"
   },
   {
+   "id": "11364895000160-1-000027/2025",
+   "fonte": "PNCP",
+   "municipio": "Várzea Grande",
+   "orgao": "FUNDO MUNICIPAL DE SAUDE DE VARZEA GRANDE",
+   "unidade": "SECRETARIA MUNICIPAL DE SAUDE",
+   "esfera": "Municipal",
+   "objeto": "INEXIGIBILIDADE DE LICITACAO PARA CONTRATACAO DE EMPRESA ESPECIALIZADA NA PRESTACAO DE SERVICOS MEDICOS EM CIRURGIA EM UNIDADE HOSPITALAR PARA ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAUDE DE VARZEA GRANDE - MT.",
+   "info": "A ATENCAO TERCIARIA ESTA INTERLIGADA COM OUTROS DOIS NIVEIS DE ATENCAO, OS ESPECIALISTAS DA CATEGORIA ESTAO APTOS PARA TRATAR CASOS QUE NAO PUDERAM SER ATENDIDOS NA ATENCAO PRIMARIA OU NA MEDIA COMPLEXIDADE DA ATENCAO ESPECIALIZADA, POR SEREM MAIS SINGULARES OU COMPLEXOS, ONDE TEM A GARANTIA DE CONTINUIDADE DO TRATAMENTO INTERNACAO E INTERVENCAO MEDICO - HOSPITALAR MAIS COMPLEXA, POR MEIO DE REGULACAO DO ACESSO ASSISTENCIAL.\nDENTRE AS NECESSIDADES DE PROCEDIMENTO HOSPITALARES NO AMBITO DO SUS ESTA DIAGNOSTICO POR RADIOLOGIA INTERVENCIONISTA, CIRURGIA DO APARELHO CIRCULATORIO, CIRURGIA DO SISTEMA NERVOSO CENTRAL, CIRURGIA DO APARELHO DIGESTIVO, ORGAOS ANEXOS E PAREDE ABDOMINAL, CIRURGIA DO SISTEMA OSTEOMUSCULAR, E CIRURGIA DO APARELHO GENITURINARIO.\nE PRECISO RESSALTAR QUE A NECESSIDADE DA POPULACAO POR ATENCAO A SAUDE E DINAMICA E O VOLUME SO AUMENTA EM RAZAO DO TAMANHO POPULACIONAL, DAS CONDICOES E HABITOS DE VIDA, DA FALTA DE SANEAMENTO, DA VULNERABILIDADE SOCIAL E ETC...",
+   "numero": "1/2025",
+   "processo": "43/2025",
+   "modalidade": "Inexigibilidade",
+   "modo_disputa": "Não se aplica",
+   "forma": "Não informado",
+   "valor": 12945831.73,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-14T17:08:23",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/11364895000160/2025/27",
+   "link_sistema": "www.abaco.com.br",
+   "categorias": [
+    "Saneamento e Água"
+   ],
+   "termos": [
+    "saneamento"
+   ],
+   "visto_em": "2026-12-14T20:46:14"
+  },
+  {
+   "id": "06068089000104-1-000077/2026",
+   "fonte": "PNCP",
+   "municipio": "Tangará da Serra",
+   "orgao": "SERVICO AUTONOMO MUNICIPAL DE AGUA E ESGOTO - SAMAE",
+   "unidade": "SERVIÇO AUTÔNOMO MUNICIPAL DE ÁGUA E ESGOTO - SAMAE / MT ",
+   "esfera": "Municipal",
+   "objeto": "LOCAÇÃO DE IMÓVEL URBANO COMERCIAL SITUADO NA RUA JOSÉ CORSINO, Nº 273-W, CENTRO, TANGARÁ DA SERRA/MT, PARA INSTALAÇÃO DO SETOR COMERCIAL DO SAMAE DURANTE O PERÍODO DE REFORMA DO PRÉDIO PRÓPRIO QUE AT",
+   "info": "LOCAÇÃO DE IMÓVEL URBANO COMERCIAL SITUADO NA RUA JOSÉ CORSINO, Nº 273-W, CENTRO, TANGARÁ DA SERRA/MT, PARA INSTALAÇÃO DO SETOR COMERCIAL DO SAMAE DURANTE O PERÍODO DE REFORMA DO PRÉDIO PRÓPRIO QUE ATUALMENTE ABRIGA O REFERIDO SETOR.",
+   "numero": "51/2026",
+   "processo": "51",
+   "modalidade": "Inexigibilidade",
+   "modo_disputa": "Não se aplica",
+   "forma": "Não informado",
+   "valor": 108000.0,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-14T17:22:49",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/06068089000104/2026/77",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "reforma"
+   ],
+   "visto_em": "2026-12-14T20:46:14"
+  },
+  {
    "id": "AMM-1944972",
    "fonte": "Jornal AMM",
    "municipio": "Nova Bandeirantes",
@@ -7803,7 +7919,7 @@
    "termos": [
     "asfalt"
    ],
-   "visto_em": "2026-12-14T12:13:50"
+   "visto_em": "2026-12-14T20:46:14"
   },
   {
    "id": "AMM-1946060",
@@ -7832,7 +7948,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-14T12:13:50"
+   "visto_em": "2026-12-14T20:46:14"
   },
   {
    "id": "AMM-1949937",
@@ -7861,7 +7977,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-14T12:13:50"
+   "visto_em": "2026-12-14T20:46:14"
   },
   {
    "id": "AMM-1951891",
@@ -7891,7 +8007,7 @@
     "construcao",
     "servicos de engenharia"
    ],
-   "visto_em": "2026-12-14T12:13:50"
+   "visto_em": "2026-12-14T20:46:14"
   },
   {
    "id": "AMM-1954458",
@@ -7921,7 +8037,7 @@
     "ampliacao",
     "construcao"
    ],
-   "visto_em": "2026-12-14T12:13:50"
+   "visto_em": "2026-12-14T20:46:14"
   },
   {
    "id": "AMM-1955702",
@@ -7950,7 +8066,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-14T12:13:50"
+   "visto_em": "2026-12-14T20:46:14"
   }
  ]
 }
