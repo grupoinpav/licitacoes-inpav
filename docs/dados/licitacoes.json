@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-14T20:46:14",
+ "atualizado_em": "2026-12-15T12:01:25",
  "fontes": {
-  "PNCP": 74,
+  "PNCP": 69,
   "Jornal Oficial AMM": 40,
   "Diário Oficial (Querido Diário)": 0
  },
@@ -2795,7 +2795,7 @@
     "asfalt",
     "pavimentacao"
    ],
-   "visto_em": "2026-12-14T20:46:14"
+   "visto_em": "2026-12-15T12:01:24"
   },
   {
    "id": "03347135000116-1-000088/2026",
@@ -7919,7 +7919,7 @@
    "termos": [
     "asfalt"
    ],
-   "visto_em": "2026-12-14T20:46:14"
+   "visto_em": "2026-12-15T12:01:24"
   },
   {
    "id": "AMM-1946060",
@@ -7948,7 +7948,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-14T20:46:14"
+   "visto_em": "2026-12-15T12:01:24"
   },
   {
    "id": "AMM-1949937",
@@ -7977,7 +7977,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-14T20:46:14"
+   "visto_em": "2026-12-15T12:01:24"
   },
   {
    "id": "AMM-1951891",
@@ -8007,7 +8007,7 @@
     "construcao",
     "servicos de engenharia"
    ],
-   "visto_em": "2026-12-14T20:46:14"
+   "visto_em": "2026-12-15T12:01:24"
   },
   {
    "id": "AMM-1954458",
@@ -8037,7 +8037,7 @@
     "ampliacao",
     "construcao"
    ],
-   "visto_em": "2026-12-14T20:46:14"
+   "visto_em": "2026-12-15T12:01:24"
   },
   {
    "id": "AMM-1955702",
@@ -8066,7 +8066,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-14T20:46:14"
+   "visto_em": "2026-12-15T12:01:24"
   }
  ]
 }
