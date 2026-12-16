@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-12-16T11:11:01",
+ "atualizado_em": "2026-12-16T19:57:11",
  "fontes": {
-  "PNCP": 68,
-  "Jornal Oficial AMM": 41,
+  "PNCP": 63,
+  "Jornal Oficial AMM": 43,
   "Diário Oficial (Querido Diário)": 0
  },
- "total": 269,
+ "total": 270,
  "licitacoes": [
   {
    "id": "AMM-1933350",
@@ -2795,7 +2795,7 @@
     "asfalt",
     "pavimentacao"
    ],
-   "visto_em": "2026-12-16T11:11:01"
+   "visto_em": "2026-12-16T19:57:11"
   },
   {
    "id": "03347135000116-1-000088/2026",
@@ -7982,6 +7982,36 @@
    "visto_em": "2026-12-15T20:43:20"
   },
   {
+   "id": "15024037000127-1-000130/2026",
+   "fonte": "PNCP",
+   "municipio": "São José do Rio Claro",
+   "orgao": "MUNICIPIO DE SAO JOSE DO RIO CLARO",
+   "unidade": "MMT-PREFEITURA MUN. S. JOSE RIO CLARO",
+   "esfera": "Municipal",
+   "objeto": "Construção / Manutenção / Reforma - Telhado",
+   "info": "Contratação realizada por meio do Contrata+Brasil",
+   "numero": "13227/2026",
+   "processo": "13227",
+   "modalidade": "Inexigibilidade",
+   "modo_disputa": "Não se aplica",
+   "forma": "Não informado",
+   "valor": 4500.0,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-16T10:00:34",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/15024037000127/2026/130",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao",
+    "reforma"
+   ],
+   "visto_em": "2026-12-16T19:57:11"
+  },
+  {
    "id": "AMM-1944972",
    "fonte": "Jornal AMM",
    "municipio": "Nova Bandeirantes",
@@ -8008,7 +8038,7 @@
    "termos": [
     "asfalt"
    ],
-   "visto_em": "2026-12-16T11:11:01"
+   "visto_em": "2026-12-16T19:57:11"
   },
   {
    "id": "AMM-1946060",
@@ -8037,7 +8067,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-16T11:11:01"
+   "visto_em": "2026-12-16T19:57:11"
   },
   {
    "id": "AMM-1949937",
@@ -8066,7 +8096,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-16T11:11:01"
+   "visto_em": "2026-12-16T19:57:11"
   },
   {
    "id": "AMM-1951891",
@@ -8096,7 +8126,7 @@
     "construcao",
     "servicos de engenharia"
    ],
-   "visto_em": "2026-12-16T11:11:01"
+   "visto_em": "2026-12-16T19:57:11"
   },
   {
    "id": "AMM-1954458",
@@ -8126,7 +8156,7 @@
     "ampliacao",
     "construcao"
    ],
-   "visto_em": "2026-12-16T11:11:01"
+   "visto_em": "2026-12-16T19:57:11"
   },
   {
    "id": "AMM-1955702",
@@ -8155,7 +8185,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-16T11:11:01"
+   "visto_em": "2026-12-16T19:57:11"
   }
  ]
 }
