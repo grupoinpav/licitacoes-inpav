@@ -1,75 +1,12 @@
 {
- "atualizado_em": "2026-12-16T19:57:11",
+ "atualizado_em": "2026-12-17T11:04:36",
  "fontes": {
-  "PNCP": 63,
-  "Jornal Oficial AMM": 43,
+  "PNCP": 62,
+  "Jornal Oficial AMM": 41,
   "Diário Oficial (Querido Diário)": 0
  },
- "total": 270,
+ "total": 265,
  "licitacoes": [
-  {
-   "id": "AMM-1933350",
-   "fonte": "Jornal AMM",
-   "municipio": "Juína",
-   "orgao": "Prefeitura Municipal de Juína",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "O objeto da presente licitação é a CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE ENGENHARIA PARA PAVIMENTAÇÃO ASFÁLTICA EM CONCRETO BETUMINOSO USINADO A QUENTE - CBUQ NAS RUAS IRAI, MONTENEGRO E BOA VISTA DO BURICÁ, LOCALIZADAS NA QUADRA 305, NO BAIRRO MÓDULO 06, COM FORNECIMENTO DE MATERIAIS, MÃO DE OBRA E EQUIPAMENTOS NECESSÁRIOS À EXECUÇÃO DOS SERVIÇOS, CONFORME ESPECIFICAÇÕES CONSTANTES NO PROJETO BÁSICO, PLANILHA ORÇAMENTÁRIA,",
-   "info": "AVISO DE LICITAÇÃO - CONCORRÊNCIA ELETRÔNICA Nº 008/2026 - PMJ",
-   "numero": "8/2026",
-   "processo": "",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": "2026-11-16T00:00",
-   "encerramento": "2026-11-16T00:00",
-   "publicacao": "2026-10-29",
-   "situacao": "AVISO DE LICITAÇÃO - CONCORRÊNCIA ELETRÔNICA Nº 008/2026 - PMJ",
-   "link": "https://amm.diariomunicipal.org/publicacao/1933350/",
-   "link_sistema": "",
-   "categorias": [
-    "Pavimentação",
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "asfalt",
-    "cbuq",
-    "concreto betuminoso",
-    "pavimentacao",
-    "servicos de engenharia"
-   ],
-   "visto_em": "2026-11-17T14:56:51"
-  },
-  {
-   "id": "24977100000130-1-000046/2026",
-   "fonte": "PNCP",
-   "municipio": "Nova Mutum",
-   "orgao": "SAAE SERVICO AUTONOMO DE AGUA E ESGOTO",
-   "unidade": "SAAE SERVICO AUTONOMO DE AGUA E ESGOTO",
-   "esfera": "Municipal",
-   "objeto": "CONTRATAÇÃO DE EMPRESA DE ENGENHARIA PARA A EXECUÇÃO DE FECHAMENTOS DA UNIDADE DE CAPTAÇÃO DO DISTRITO RANCHÃO E REFORMA DA UNIDADE DA COMUNIDADE RURAL SÃO MANOEL.",
-   "info": "",
-   "numero": "44/2026",
-   "processo": "00000192/2026",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "Aberto-Fechado",
-   "forma": "Eletrônica",
-   "valor": 205181.45,
-   "abertura": "2026-11-16T14:00:00",
-   "encerramento": "2026-11-16T15:00:00",
-   "publicacao": "2026-11-16T09:43:55",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/24977100000130/2026/46",
-   "link_sistema": "https://www.gp.srv.br/transparencia_novamutum/servlet/licitacoes_v2?7",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "reforma"
-   ],
-   "visto_em": "2026-11-17T13:33:14"
-  },
   {
    "id": "15023922000191-1-000115/2026",
    "fonte": "PNCP",
@@ -2795,7 +2732,7 @@
     "asfalt",
     "pavimentacao"
    ],
-   "visto_em": "2026-12-16T19:57:11"
+   "visto_em": "2026-12-17T11:04:36"
   },
   {
    "id": "03347135000116-1-000088/2026",
@@ -4362,11 +4299,14 @@
    "link": "https://amm.diariomunicipal.org/publicacao/1953393/",
    "link_sistema": "",
    "categorias": [
+    "Drenagem",
     "Obras civis e Estradas"
    ],
    "termos": [
     "calcada",
-    "calcadas"
+    "calcadas",
+    "drenagem",
+    "terraplenagem"
    ],
    "visto_em": "2026-12-02T12:52:24"
   },
@@ -4769,6 +4709,35 @@
     "reforma"
    ],
    "visto_em": "2026-11-19T11:24:54"
+  },
+  {
+   "id": "37465002000166-1-000049/2026",
+   "fonte": "PNCP",
+   "municipio": "Querência",
+   "orgao": "PREFEITURA MUNICIPAL DE QUERENCIA",
+   "unidade": "PREFEITURA MUNICIPAL DE QUERÊNCIA/MT",
+   "esfera": "Municipal",
+   "objeto": "[LICITANET] - Aquisição de 01 (um) kit completo para combate inicial a incêndios rurais e ambientais, com tanque rotomoldado de 600 litros e motobomba a gasolina com partida elétrica, para instalação removível em pick-ups de diferentes marcas e modelos, desde que tecnicamente compatíveis, destinado à Secretaria Municipal de Agricultura, Pecuária, Meio Ambiente e Reforma Agrária de Querência – MT.",
+   "info": "",
+   "numero": "09/2026",
+   "processo": "122",
+   "modalidade": "Dispensa",
+   "modo_disputa": "Dispensa Com Disputa",
+   "forma": "Não informado",
+   "valor": 31753.97,
+   "abertura": "2026-12-16T17:08:36",
+   "encerramento": "2026-12-21T09:00:00",
+   "publicacao": "2026-12-16T17:08:40",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/37465002000166/2026/49",
+   "link_sistema": "https://licitanet.com.br/sessao/211605",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "reforma"
+   ],
+   "visto_em": "2026-12-17T11:04:36"
   },
   {
    "id": "AMM-1941073",
@@ -6233,95 +6202,6 @@
    "visto_em": "2026-12-09T12:09:55"
   },
   {
-   "id": "15024037000127-1-000071/2026",
-   "fonte": "PNCP",
-   "municipio": "São José do Rio Claro",
-   "orgao": "MUNICIPIO DE SAO JOSE DO RIO CLARO",
-   "unidade": "PREFEITURA MUNICIPAL DE SÃO JOSÉ DO RIO CLARO - MT",
-   "esfera": "Municipal",
-   "objeto": "CONTRATAÇÃO DE MICROEMPREENDEDOR INDIVIDUAL (MEI), POR MEIO DA PLATAFORMA CONTRATA+BRASIL, PARA A EXECUÇÃO DE SERVIÇOS DE MANUTENÇÃO PREDIAL E PEQUENOS REPAROS EM IMÓVEIS DA SECRETARIA MUNICIPAL DE SAÚDE E SANEAMENTO BÁSICO",
-   "info": "",
-   "numero": "78/2026",
-   "processo": "00001255/2026",
-   "modalidade": "Inexigibilidade",
-   "modo_disputa": "Não se aplica",
-   "forma": "Não informado",
-   "valor": 7900.0,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-16T08:19:41",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/15024037000127/2026/71",
-   "link_sistema": "https://www.gp.srv.br/transparencia_saojosedorioclaro/servlet/licitacoes_v2?1",
-   "categorias": [
-    "Saneamento e Água"
-   ],
-   "termos": [
-    "saneamento"
-   ],
-   "visto_em": "2026-11-17T13:33:14"
-  },
-  {
-   "id": "15024037000127-1-000073/2026",
-   "fonte": "PNCP",
-   "municipio": "São José do Rio Claro",
-   "orgao": "MUNICIPIO DE SAO JOSE DO RIO CLARO",
-   "unidade": "PREFEITURA MUNICIPAL DE SÃO JOSÉ DO RIO CLARO - MT",
-   "esfera": "Municipal",
-   "objeto": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS DESTINADOS AO ACOLHIMENTO DO PÚBLICO ATENDIDO NAS CAMPANHAS DE SAÚDE PROMOVIDAS PELAS UNIDADES DA SECRETARIA MUNICIPAL DE SAÚDE E SANEAMENTO BÁSICO – SESAS, POR MEIO DA PLATAFORMA CONTRATA+BRASIL.",
-   "info": "",
-   "numero": "76/2026",
-   "processo": "00001236/2026",
-   "modalidade": "Inexigibilidade",
-   "modo_disputa": "Não se aplica",
-   "forma": "Não informado",
-   "valor": 39344.0,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-16T08:20:45",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/15024037000127/2026/73",
-   "link_sistema": "https://www.gp.srv.br/transparencia_saojosedorioclaro/servlet/licitacoes_v2?1",
-   "categorias": [
-    "Saneamento e Água"
-   ],
-   "termos": [
-    "saneamento"
-   ],
-   "visto_em": "2026-11-17T13:33:14"
-  },
-  {
-   "id": "AMM-1942385",
-   "fonte": "Jornal AMM",
-   "municipio": "Reserva do Cabaçal",
-   "orgao": "Prefeitura Municipal de Reserva do Cabaçal",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "A Prefeitura Municipal de Reserva do Cabaçal-MT, com sede na Av. Mato Grosso, 221, Centro, CEP: 78.265-000, Reserva do Cabaçal-MT, torna público que realizará no dia 28/10/2026 as 08:00 HORAS, CONCORRENCIA PUBLICA PRESENCIAL para Contratação de empresa especializada para pavimentação asfáltica em TSD no perímetro urbano, nos trechos: Rua A T1-T2, Rua B T1-T2, Rua C T1-T2, Rua D, Rua dos Pioneiros, Rua Andaraí T1-T3, Rua E, Rua Princesa Isabel, Rua Projetada A1, Rua dos Bandeirantes, Rua Tiradent",
-   "info": "AVISO DE LICITAÇÃO CONCORRENCIA PUBLICA PRESENCIAL N° 01/2026",
-   "numero": "1/2026",
-   "processo": "",
-   "modalidade": "Concorrência",
-   "modo_disputa": "",
-   "forma": "Presencial",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-16",
-   "situacao": "AVISO DE LICITAÇÃO CONCORRENCIA PUBLICA PRESENCIAL N° 01/2026",
-   "link": "https://amm.diariomunicipal.org/publicacao/1942385/",
-   "link_sistema": "",
-   "categorias": [
-    "Pavimentação"
-   ],
-   "termos": [
-    "asfalt",
-    "pavimentacao",
-    "tsd"
-   ],
-   "visto_em": "2026-11-17T14:03:02"
-  },
-  {
    "id": "AMM-1943561",
    "fonte": "Jornal AMM",
    "municipio": "Barra do Garças",
@@ -6370,35 +6250,6 @@
    "publicacao": "2026-11-17",
    "situacao": "AVISO DE LICITAÇÃO/EDITAL",
    "link": "https://amm.diariomunicipal.org/publicacao/1943542/",
-   "link_sistema": "",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "reforma"
-   ],
-   "visto_em": "2026-11-17T14:48:10"
-  },
-  {
-   "id": "AMM-1942236",
-   "fonte": "Jornal AMM",
-   "municipio": "Barra do Garças",
-   "orgao": "Prefeitura Municipal de Barra do Garças",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "Contratação de empresa especializada para execução da obra de reforma da unidade escolar Centro Municipal de Educação Básica – C.M.E.B",
-   "info": "AVISO DE LICITAÇÃO/EDITAL",
-   "numero": "",
-   "processo": "",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-16",
-   "situacao": "AVISO DE LICITAÇÃO/EDITAL",
-   "link": "https://amm.diariomunicipal.org/publicacao/1942236/",
    "link_sistema": "",
    "categorias": [
     "Obras civis e Estradas"
@@ -8038,7 +7889,7 @@
    "termos": [
     "asfalt"
    ],
-   "visto_em": "2026-12-16T19:57:11"
+   "visto_em": "2026-12-17T11:04:36"
   },
   {
    "id": "AMM-1946060",
@@ -8067,7 +7918,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-16T19:57:11"
+   "visto_em": "2026-12-17T11:04:36"
   },
   {
    "id": "AMM-1949937",
@@ -8096,7 +7947,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-16T19:57:11"
+   "visto_em": "2026-12-17T11:04:36"
   },
   {
    "id": "AMM-1951891",
@@ -8126,7 +7977,7 @@
     "construcao",
     "servicos de engenharia"
    ],
-   "visto_em": "2026-12-16T19:57:11"
+   "visto_em": "2026-12-17T11:04:36"
   },
   {
    "id": "AMM-1954458",
@@ -8156,7 +8007,7 @@
     "ampliacao",
     "construcao"
    ],
-   "visto_em": "2026-12-16T19:57:11"
+   "visto_em": "2026-12-17T11:04:36"
   },
   {
    "id": "AMM-1955702",
@@ -8185,7 +8036,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-16T19:57:11"
+   "visto_em": "2026-12-17T11:04:36"
   }
  ]
 }
