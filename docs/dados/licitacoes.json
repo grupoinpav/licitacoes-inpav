@@ -1,286 +1,12 @@
 {
- "atualizado_em": "2026-12-19T23:01:53",
+ "atualizado_em": "2026-12-20T15:50:02",
  "fontes": {
-  "PNCP": 0,
-  "Jornal Oficial AMM": 44,
+  "PNCP": 63,
+  "Jornal Oficial AMM": 30,
   "Diário Oficial (Querido Diário)": 0
  },
- "total": 269,
+ "total": 249,
  "licitacoes": [
-  {
-   "id": "AMM-1931032",
-   "fonte": "Jornal AMM",
-   "municipio": "Santo Afonso",
-   "orgao": "Prefeitura Municipal de Santo Afonso",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM OBRAS E SERVIÇOS DE ENGENHARIA PARA A EXECUÇÃO DA CONSTRUÇÃO DO PONTO DE APOIO EM SAÚDE “PADRE SHINAIDER”, LOCALIZADO NO DISTRITO BOA ESPERANÇA, S/Nº, ZONA RURAL, MUNICÍPIO DE SANTO AFONSO – MT, COMPREENDENDO A EXECUÇÃO INTEGRAL DA OBRA, INCLUINDO O FORNECIMENTO DE MATERIAIS, MÃO DE OBRA, EQUIPAMENTOS, FERRAMENTAS, TRANSPORTE, INSUMOS E DEMAIS RECURSOS NECESSÁRIOS À SUA PERFEITA EXECUÇÃO E CONCLUSÃO, EM CONFORMIDADE COM OS PROJETOS, MEMORIAIS DESCRITIVOS, ESPECIFICAÇÕES TÉCNICAS, PLANILHA ORÇAMENTÁRIA,",
-   "info": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA Nº 003/2026",
-   "numero": "3/2026",
-   "processo": "",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": "2026-11-19T00:00",
-   "encerramento": "2026-11-19T00:00",
-   "publicacao": "2026-10-26",
-   "situacao": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA Nº 003/2026",
-   "link": "https://amm.diariomunicipal.org/publicacao/1931032/",
-   "link_sistema": "",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "construcao",
-    "servicos de engenharia"
-   ],
-   "visto_em": "2026-11-23T20:26:08"
-  },
-  {
-   "id": "04709778000125-1-000028/2026",
-   "fonte": "PNCP",
-   "municipio": "Juína",
-   "orgao": "DEPARTAMENTO DA AGUA E ESGOTO SANITARIO",
-   "unidade": "Departamento de Água e Esgoto Sanitário de Juína",
-   "esfera": "Municipal",
-   "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA PARA REALIZAR COLETA NO TRATAMENTO E DESTINAÇÃO FINAL DOS RESÍDUOS GERADOS PELA ESTAÇÃO DE TRATAMENTO DE ESGOTO – ETE E NA ESTAÇÃO DE TRATAMENTO DE LODO - ETL, PARA ATENDIMENTO AS NECESSIDADES DO DEPARTAMENTO DE ÁGUA E ESGOTO SANITÁRIO DO MUNICÍPIO DE JUÍNA/MT",
-   "info": "",
-   "numero": "13/2026",
-   "processo": "93",
-   "modalidade": "Pregão - Eletrônico",
-   "modo_disputa": "Fechado-Aberto",
-   "forma": "Eletrônica",
-   "valor": 178000.0,
-   "abertura": "2026-11-05T15:00:00",
-   "encerramento": "2026-11-19T06:00:00",
-   "publicacao": "2026-11-06T09:34:43",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/04709778000125/2026/28",
-   "link_sistema": "https://transparencia.juina.mt.gov.br/daejuina-mt/licitacoes/licitacao?id=807",
-   "categorias": [
-    "Saneamento e Água"
-   ],
-   "termos": [
-    "estacao de tratamento",
-    "ete"
-   ],
-   "visto_em": "2026-11-17T13:33:14"
-  },
-  {
-   "id": "AMM-1938059",
-   "fonte": "Jornal AMM",
-   "municipio": "General Carneiro",
-   "orgao": "Prefeitura Municipal de General Carneiro",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "REGISTRO DE PREÇOS PARA FUTURA EVENTUAL AQUISIÇÃO DE MATERIAIS PARA SINALIZAÇÃO ASFALTICA A FIM DE ATENDER A SECRETARIA MUNICIPAL DE OBRAS DA PREFEITURA MUNICIPAL DE GENERAL CARNEIRO, CONFORME ESPECIFICAÇÕES DO ANEXO I - TERMO DE REFERÊNCIA DO EDITAL",
-   "info": "AVISO DE LICITAÇÃO EDITAL DE PREGÃO ELETRÔNICO N.º 009/2026",
-   "numero": "9/2026",
-   "processo": "",
-   "modalidade": "Pregão - Eletrônico",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": "2026-11-19T08:00",
-   "encerramento": "2026-11-19T08:00",
-   "publicacao": "2026-11-09",
-   "situacao": "AVISO DE LICITAÇÃO EDITAL DE PREGÃO ELETRÔNICO N.º 009/2026",
-   "link": "https://amm.diariomunicipal.org/publicacao/1938059/",
-   "link_sistema": "",
-   "categorias": [
-    "Pavimentação"
-   ],
-   "termos": [
-    "asfalt"
-   ],
-   "visto_em": "2026-11-17T14:48:10"
-  },
-  {
-   "id": "03702217000131-1-000052/2026",
-   "fonte": "PNCP",
-   "municipio": "Rondonópolis",
-   "orgao": "SANEAR - SERVICO DE SANEAMENTO AMBIENTAL DE RONDONOPOLIS TEREZINHA SILVA DE SOUZA",
-   "unidade": "SERVIÇO DE SANEAMENTO AMBIENTAL DE RONDONÓPOLIS - SANEAR - MT",
-   "esfera": "Municipal",
-   "objeto": "REGISTRO DE PRECOS PARA FUTURA E EVENTUAL AQUISICAO DE REAGENTES QUIMICOS, SOLUCOES PADRAO, MATERIAIS, VIDRARIAS E DEMAIS INSUMOS LABORATORIAIS, DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DO LABORATORIO DA ESTACAO DE TRATAMENTO DE ESGOTO – ETE DO SANEAR,",
-   "info": "",
-   "numero": "53/2026",
-   "processo": "00000231/2026",
-   "modalidade": "Pregão - Eletrônico",
-   "modo_disputa": "Aberto",
-   "forma": "Eletrônica",
-   "valor": 288076.71,
-   "abertura": "2026-11-18T17:00:00",
-   "encerramento": "2026-11-19T08:00:00",
-   "publicacao": "2026-11-05T10:11:08",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/03702217000131/2026/52",
-   "link_sistema": "https://www.gp.srv.br/transparencia_sanear/servlet/licitacoes_v2?1",
-   "categorias": [
-    "Saneamento e Água"
-   ],
-   "termos": [
-    "estacao de tratamento",
-    "ete"
-   ],
-   "visto_em": "2026-11-17T13:33:14"
-  },
-  {
-   "id": "03238862000145-1-000096/2026",
-   "fonte": "PNCP",
-   "municipio": "Vila Rica",
-   "orgao": "MUNICIPIO DE VILA RICA",
-   "unidade": "MUNICIPIO DE VILA RICA",
-   "esfera": "Municipal",
-   "objeto": "REGISTRO DE PREÇO PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE HIDROSSEMEADURA, DESTINADOS À REVEGETAÇÃO, ESTABILIZAÇÃO E PROTEÇÃO DAS ÁREAS DE SOLO EXPOSTO GERADAS PELAS OBRAS DE PAVIMENTAÇÃO DA RODOVIA MT-431, NO MUNICÍPIO DE VILA RICA/MT, COMPREENDENDO O FORNECIMENTO E A APLICAÇÃO DE TODOS OS INSUMOS NECESSÁRIOS À EXECUÇÃO DA CALDA DE HIDROSSEMEADURA, A REALIZAÇÃO DE ANÁLISE LABORATORIAL DE SOLO EM LABORATÓRIO CREDENCIADO, A EXECUÇÃO DE TODAS AS CORREÇÕES INDICADAS PELA ANÁLISE ANTES DA APLICAÇÃO DA CALDA, O ACOMPANHAMENTO TÉCNICO DA GERMINAÇÃO POR PROFISSIONAL DESIGNADO PELA CONTRATADA, A DISPONIBILIZAÇÃO DE FUNCIONÁRIO PARA IRRIGAÇÃO PELO PERÍODO DE 25 A 30 DIAS APÓS A APLICAÇÃO, E A REAPLICAÇÃO SEM ÔNUS ADICIONAL EM CASO DE TAXA DE GERMINAÇÃO INFERIOR AO MÍNIMO EXIGIDO DE 98%, EM CONFORMIDADE COM AS ESPECIFICAÇÕES TÉCNICAS ESTABELECIDAS NESTE INSTRUMENTO, PARA ATENDIMENTO ÀS DEMANDAS DA SECRETARIA DE VIAÇÃO E OBRAS PÚBLICAS DO MUNICÍPIO DE VILA RICA/MT.",
-   "info": "",
-   "numero": "PE 43/2026",
-   "processo": "100/2026",
-   "modalidade": "Pregão - Eletrônico",
-   "modo_disputa": "Aberto",
-   "forma": "Eletrônica",
-   "valor": 5671631.54,
-   "abertura": "2026-11-17T08:00:00",
-   "encerramento": "2026-11-19T08:30:00",
-   "publicacao": "2026-11-06T09:08:40",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/03238862000145/2026/96",
-   "link_sistema": "",
-   "categorias": [
-    "Pavimentação",
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "pavimentacao",
-    "rodovia"
-   ],
-   "visto_em": "2026-11-17T13:33:14"
-  },
-  {
-   "id": "03239019000183-1-000067/2026",
-   "fonte": "PNCP",
-   "municipio": "Guarantã do Norte",
-   "orgao": "MUNICIPIO DE GUARANTA DO NORTE",
-   "unidade": "PREFEITURA MUNICIPAL DE GUARANTÃ DO NORTE - MT",
-   "esfera": "Municipal",
-   "objeto": "CONTRATAÇÃO DE EMPRESA HABILITADA EM PRESTAÇÃO DE OBRAS E ENGENHARIA PARA A “AMPLIAÇÃO DAS SALAS DE AULAS NAS UNIDADES ESCOLARES, CENTRO MUNICIPAL DE EDUCAÇÃO INFANTIL GENTE MIÚDA, ESCOLA MUNICIPAL SANTA MARTA E ESCOLA MUNICIPAL PROFª. SUELI OLMIRA PEREIRA EM GUARANTÃ DO NORTE - MT.",
-   "info": "",
-   "numero": "5/2026",
-   "processo": "172",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "Fechado-Aberto",
-   "forma": "Eletrônica",
-   "valor": 1185571.48,
-   "abertura": "2026-09-08T09:00:00",
-   "encerramento": "2026-11-19T09:00:00",
-   "publicacao": "2026-09-08T08:29:07",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/03239019000183/2026/67",
-   "link_sistema": "https://transparencia.agilicloud.com.br/prefguarantanorte-mt/licitacoes/licitacao?id=4618",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "ampliacao"
-   ],
-   "visto_em": "2026-11-17T13:33:14"
-  },
-  {
-   "id": "03347135000116-1-000080/2026",
-   "fonte": "PNCP",
-   "municipio": "Jaciara",
-   "orgao": "MUNICIPIO DE JACIARA",
-   "unidade": "PREFEITURA MUNICIPAL DE JACIARA-MT",
-   "esfera": "Municipal",
-   "objeto": "“Contratação de empresa especializada para execução de pavimentação asfáltica na Estrada Vicinal JC-11, no Município de Jaciara-MT”.",
-   "info": "“Contratação de empresa especializada para execução de pavimentação asfáltica na Estrada Vicinal JC-11, no Município de Jaciara-MT”.",
-   "numero": "13/2026",
-   "processo": "13",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "Aberto",
-   "forma": "Eletrônica",
-   "valor": 2030105.33,
-   "abertura": "2026-11-06T07:00:00",
-   "encerramento": "2026-11-19T09:00:00",
-   "publicacao": "2026-11-05T09:14:51",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/03347135000116/2026/80",
-   "link_sistema": "",
-   "categorias": [
-    "Pavimentação",
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "asfalt",
-    "estrada",
-    "pavimentacao",
-    "vicinal"
-   ],
-   "visto_em": "2026-11-17T13:33:14"
-  },
-  {
-   "id": "15023989000126-1-000056/2026",
-   "fonte": "PNCP",
-   "municipio": "Pontes e Lacerda",
-   "orgao": "MUNICIPIO DE PONTES E LACERDA",
-   "unidade": "MUNICIPIO DE PONTES E LACERDA/MT ",
-   "esfera": "Municipal",
-   "objeto": "[LICITANET] - FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA\nESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE REFORMA, RECUPERAÇÃO E MANUTENÇÃO DE\nCAÇAMBAS DE CAMINHÕES BASCULANTES INCLUINDO O FORNECIMENTO DE MATERIAIS E MÃO DE OBRA\nPARA A SECRETARIA MUNICIPAL DE OBRAS E SERVIÇOS PÚBLICOS",
-   "info": "",
-   "numero": "047/2026",
-   "processo": "201",
-   "modalidade": "Pregão - Eletrônico",
-   "modo_disputa": "Aberto",
-   "forma": "Eletrônica",
-   "valor": 534750.0,
-   "abertura": "2026-11-04T11:31:53",
-   "encerramento": "2026-11-19T09:00:00",
-   "publicacao": "2026-11-04T11:32:03",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/15023989000126/2026/56",
-   "link_sistema": "https://licitanet.com.br/sessao/206879",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "reforma"
-   ],
-   "visto_em": "2026-11-17T13:33:14"
-  },
-  {
-   "id": "15023989000126-1-000071/2026",
-   "fonte": "PNCP",
-   "municipio": "Pontes e Lacerda",
-   "orgao": "MUNICIPIO DE PONTES E LACERDA",
-   "unidade": "PREFEITURA MUNICIPAL DE PONTES E LACERDA",
-   "esfera": "Municipal",
-   "objeto": "CONTRATAÇÃO DE PRESTAÇÃO DE SERVIÇOS TECNICOS DE ENGENHARIA PARA ANALISE, VALIDAÇÃO E EMISSÃO DE PARECEWR TÉCNICO SOBRE PROJETOS DE AMPLIAÇÃO DO SISTEMA DE ABASTECIMENTO DE AGUA E SISTEMA DE ESGOTAMENTO SANITÁRIO",
-   "info": "",
-   "numero": "224/2026",
-   "processo": "00006795/2026",
-   "modalidade": "Dispensa",
-   "modo_disputa": "Dispensa Com Disputa",
-   "forma": "Não informado",
-   "valor": 58296.5,
-   "abertura": "2026-11-19T15:15:00",
-   "encerramento": "2026-11-19T15:15:00",
-   "publicacao": "2026-11-27T15:55:33",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/15023989000126/2026/71",
-   "link_sistema": "https://www.gp.srv.br/transparencia_ponteselacerda/servlet/licitacoes_v2?1",
-   "categorias": [
-    "Saneamento e Água",
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "abastecimento de agua",
-    "ampliacao",
-    "esgotamento sanitario",
-    "sistema de abastecimento"
-   ],
-   "visto_em": "2026-11-28T11:17:51"
-  },
   {
    "id": "01614538000159-1-000058/2026",
    "fonte": "PNCP",
@@ -6285,215 +6011,6 @@
    "visto_em": "2026-12-09T12:09:55"
   },
   {
-   "id": "AMM-1945094",
-   "fonte": "Jornal AMM",
-   "municipio": "Ponte Branca",
-   "orgao": "Prefeitura Municipal de Ponte Branca",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "AVISO DE LICITAÇÃO PREGÃO PRESENCIAL Nº 10/2026 PROCESSO LICITATÓRIO Nº 65/2026 A Prefeitura Municipal de Ponte Branca – MT torna público que, com fundamento na Lei Federal nº 14.133/2021 e no Decreto Municipal nº 72/2023, realizará licitação na modalidade PREGÃO PRESENCIAL, do tipo MENOR PREÇO POR ITEM , objetivando a AQUISIÇÃO DE 01 (UM) IMPLEMENTO COMBINADO DE HIDROJATEAMENTO DE ALTA PRESSÃO E SUCÇÃO A VÁCUO, NOVO, COM CAPACIDADE NOMINAL DE 15.000 LITROS, INCLUINDO FORNECIMENTO, MONTAGEM E IN",
-   "info": "AVISO DE LICITAÇÃO",
-   "numero": "",
-   "processo": "",
-   "modalidade": "Pregão - Presencial",
-   "modo_disputa": "",
-   "forma": "Presencial",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-19",
-   "situacao": "AVISO DE LICITAÇÃO",
-   "link": "https://amm.diariomunicipal.org/publicacao/1945094/",
-   "link_sistema": "",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "ponte"
-   ],
-   "visto_em": "2026-11-19T11:24:54"
-  },
-  {
-   "id": "AMM-1944556",
-   "fonte": "Jornal AMM",
-   "municipio": "Santa Cruz do Xingu",
-   "orgao": "Prefeitura Municipal de Santa Cruz do Xingu",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM ENGENHARIA PARA A CONSTRUÇÃO DA CAPELA MORTUÁRIA MUNICIPAL DE SANTA CRUZ DO XINGU - MT, LOCALIZADA NA RUA MARIA DE LOURDES MORAIS, Nº 110, BAIRRO CENTRO, CONFORME PROJETOS, ESPECIFICAÇÕES TÉCNICAS E",
-   "info": "Aviso de Licitação Concorrência Eletrônica n° 008/2026",
-   "numero": "8/2026",
-   "processo": "",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-19",
-   "situacao": "Aviso de Licitação Concorrência Eletrônica n° 008/2026",
-   "link": "https://amm.diariomunicipal.org/publicacao/1944556/",
-   "link_sistema": "",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "construcao"
-   ],
-   "visto_em": "2026-11-19T11:24:54"
-  },
-  {
-   "id": "01377043000153-1-000055/2026",
-   "fonte": "PNCP",
-   "municipio": "Lucas do Rio Verde",
-   "orgao": "SERVICO AUTONOMO DE AGUA E ESGOTO",
-   "unidade": "SAAE - Lucas do Rio Verde - MT",
-   "esfera": "Municipal",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM ENGENHARIA E GEOLOGIA PARA PROCESSO DE AUTORIZAÇÃO DE PERFURAÇÃO DE POÇO TUBULAR PROFUNDO JUNTO À SEMA/MT, ELABORAÇÃO DE ESTUDO GEOFÍSICO E PROJETO EXECUTIVO DE PERFURAÇÃO (PROFUNDIDADE 200M E DIÂMETRO 8”), COM A FINALIDADE VIABILIZAR A FUTURA IMPLANTAÇÃO DE UM NOVO POÇO TUBULAR PROFUNDO, VISANDO À AMPLIAÇÃO E À MELHORIA DO SISTEMA DE ABASTECIMENTO DE ÁGUA DOS BAIRROS ALAMEDA DOS BURITIS, FLORAIS DOS BURITIS, PARQUE DOS BURITIS E VENEZA, NO MUNICÍPIO DE LUCAS DO RIO VERDE – MT.",
-   "info": "",
-   "numero": "DL 21/2026",
-   "processo": "57/2026",
-   "modalidade": "Dispensa",
-   "modo_disputa": "Não se aplica",
-   "forma": "Não informado",
-   "valor": 26850.0,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-19T10:10:39",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/01377043000153/2026/55",
-   "link_sistema": "",
-   "categorias": [
-    "Saneamento e Água",
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "abastecimento de agua",
-    "ampliacao",
-    "poco tubular",
-    "sistema de abastecimento"
-   ],
-   "visto_em": "2026-11-19T20:26:53"
-  },
-  {
-   "id": "00965152000129-1-000014/2026",
-   "fonte": "PNCP",
-   "municipio": "Campinápolis",
-   "orgao": "MUNICIPIO DE CAMPINAPOLIS",
-   "unidade": "MUNICIPIO DE CAMPINÁPOLIS/MT",
-   "esfera": "Municipal",
-   "objeto": "CONTRATAÇÃO DE PRESTAÇÃO DE SERVIÇOS ESPECIALIZADOS DE TERRAPLANAGEM E ESCAVAÇÃO PARA LIMPEZA DA REPRESA DE CAPTAÇÃO DE AGUA DO DAE DO MUNICIPIO DE CAMPINAPOLIS-MT.",
-   "info": "",
-   "numero": "4/2026",
-   "processo": "338",
-   "modalidade": "Dispensa",
-   "modo_disputa": "Não se aplica",
-   "forma": "Não informado",
-   "valor": 20064.0,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-19T15:01:31",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/00965152000129/2026/14",
-   "link_sistema": "https://transparencia.agilicloud.com.br/prefcampinapolismt/licitacoes/licitacao?id=25429",
-   "categorias": [
-    "Saneamento e Água",
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "captacao de agua",
-    "terraplanagem"
-   ],
-   "visto_em": "2026-11-20T11:28:28"
-  },
-  {
-   "id": "00965152000129-1-000020/2026",
-   "fonte": "PNCP",
-   "municipio": "Campinápolis",
-   "orgao": "MUNICIPIO DE CAMPINAPOLIS",
-   "unidade": "MUNICIPIO DE CAMPINÁPOLIS/MT",
-   "esfera": "Municipal",
-   "objeto": "CONTRATACAO DE EMPRESA ESPECIALIZADA EM PRESTACAO DE SERVICOS COM CALHAS E FORN ECIMENTO DE MATERIAIS PARA ATENDER AS REFORMAS DAS ESCOLAS DO MUNICIPIO DE CAMPINAPOLIS-MT",
-   "info": "",
-   "numero": "8/2026",
-   "processo": "692",
-   "modalidade": "Dispensa",
-   "modo_disputa": "Não se aplica",
-   "forma": "Não informado",
-   "valor": 61899.0,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-19T15:19:15",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/00965152000129/2026/20",
-   "link_sistema": "https://transparencia.agilicloud.com.br/prefcampinapolismt/licitacoes/licitacao?id=25435",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "reforma"
-   ],
-   "visto_em": "2026-11-20T11:28:28"
-  },
-  {
-   "id": "00965152000129-1-000062/2026",
-   "fonte": "PNCP",
-   "municipio": "Campinápolis",
-   "orgao": "MUNICIPIO DE CAMPINAPOLIS",
-   "unidade": "MUNICIPIO DE CAMPINÁPOLIS/MT",
-   "esfera": "Municipal",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA ELABORAÇÃO DE LAUDO DE AVALIAÇÃO MERCADOLÓGICA DE IMÓVEL, INCLUINDO TERRENO E EVENTUAIS BENFEITORIAS, DESTINADO A SUBSIDIAR O MUNICÍPIO NA DEFINIÇÃO DO VALOR DE MERCADO E DA INDENIZAÇÃO PARA FINS DE DESAPROPRIAÇÃO POR INTERESSE PÚBLICO, VISANDO À IMPLANTAÇÃO E CONSTRUÇÃO DO LAGO MUNICIPAL.",
-   "info": "",
-   "numero": "61/2026",
-   "processo": "7379",
-   "modalidade": "Dispensa",
-   "modo_disputa": "Não se aplica",
-   "forma": "Não informado",
-   "valor": 18000.0,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-19T16:05:45",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/00965152000129/2026/62",
-   "link_sistema": "https://transparencia.agilicloud.com.br/prefcampinapolismt/licitacoes/licitacao?id=25497",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "construcao"
-   ],
-   "visto_em": "2026-11-20T11:28:28"
-  },
-  {
-   "id": "00309037000104-1-000008/2026",
-   "fonte": "PNCP",
-   "municipio": "Campo Verde",
-   "orgao": "FUNDO MUNICIPAL DE PREVIDENCIA SOCIAL DOS SERVIDORES DE CAMPO VERDE",
-   "unidade": "MMT-FUNDO MUN. DE PREV. SOCIAL CAMPO VERDE",
-   "esfera": "Municipal",
-   "objeto": "CONTRATAÇÃO DE PREST DE SERV TÉCNICOS ESPECIALIZADOS PARA ELABORAÇÃO DE PROJETO DE LEI, VISANDO A REFORMA DA PREVIDÊNCIA MUNICIPAL CONFORME DIRETRIZES DA EC Nº 103/2019 E REESTRUT. DA LEI MUNICIPAL VIGENTE, COM REUNIÃO ONLINE COM A COMISSÃO E EXECUTIVO",
-   "info": "",
-   "numero": "5/2026",
-   "processo": "00000086/2026",
-   "modalidade": "Inexigibilidade",
-   "modo_disputa": "Não se aplica",
-   "forma": "Não informado",
-   "valor": 18712.5,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-19T16:54:52",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/00309037000104/2026/8",
-   "link_sistema": "https://www.gp.srv.br/transparencia_campoverde/servlet/licitacoes_v2?3",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "reforma"
-   ],
-   "visto_em": "2026-11-20T11:28:28"
-  },
-  {
    "id": "AMM-1946102",
    "fonte": "Jornal AMM",
    "municipio": "Santa Cruz do Xingu",
@@ -7350,65 +6867,6 @@
    "visto_em": "2026-12-05T11:35:26"
   },
   {
-   "id": "AMM-1944902",
-   "fonte": "Jornal AMM",
-   "municipio": "Canarana",
-   "orgao": "Prefeitura Municipal de Canarana",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "O município de Canarana - MT, torna público que realizará a CONCORRÊNCIA Nº 012/2026 , do tipo obras e serviços de engenharia, na forma eletrônica, critério de julgamento MENOR PREÇO sob o regime de empreitada global nos termos da Lei Federal nº 14.133/2021, Decreto Municipal nº 3.450/2023 e demais legislações pertinentes , que tem por objeto a construção Unidade de Atenção Especializada em Saúde – CAPS, conforme proposta nº 13978186000126037 junto ao Ministério da Saúde, conforme edital anexos,",
-   "info": "AVISO DE LICITAÇÃO - CONCORRÊNCIA Nº 012/2026",
-   "numero": "12/2026",
-   "processo": "",
-   "modalidade": "Concorrência",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-19",
-   "situacao": "AVISO DE LICITAÇÃO - CONCORRÊNCIA Nº 012/2026",
-   "link": "https://amm.diariomunicipal.org/publicacao/1944902/",
-   "link_sistema": "",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "construcao",
-    "servicos de engenharia"
-   ],
-   "visto_em": "2026-12-05T11:35:26"
-  },
-  {
-   "id": "AMM-1944933",
-   "fonte": "Jornal AMM",
-   "municipio": "Santa Carmem",
-   "orgao": "Prefeitura Municipal de Santa Carmem",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "Processo Administrativo Licitatório Nº 295/2026 O PREFEITO MUNICIPAL DE SANTA CARMEM - MT, no uso de suas atribuições, torna público que realizará, através do site https://www.portaldecompraspublicas.com.br/, licitação na modalidade de CONCORRÊNCIA, na forma ELETRÔNICA, do tipo de disputa MENOR PREÇO, objetivando a contratação de empresa especializada em engenharia para execução da obra de construção de passeio público e acessibilidade universal, em ruas e avenidas do município de Santa Carmem,",
-   "info": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA N° 13/2026",
-   "numero": "13/2026",
-   "processo": "",
-   "modalidade": "Pregão - Eletrônico",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-19",
-   "situacao": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA N° 13/2026",
-   "link": "https://amm.diariomunicipal.org/publicacao/1944933/",
-   "link_sistema": "",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "construcao"
-   ],
-   "visto_em": "2026-12-07T11:42:26"
-  },
-  {
    "id": "AMM-1955577",
    "fonte": "Jornal AMM",
    "municipio": "Nova Xavantina",
@@ -7436,35 +6894,6 @@
     "construcao"
    ],
    "visto_em": "2026-12-07T11:42:26"
-  },
-  {
-   "id": "AMM-1944965",
-   "fonte": "Jornal AMM",
-   "municipio": "Cláudia",
-   "orgao": "Prefeitura Municipal de Cláudia",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA ÁREA DE ENGENHARIA CIVIL PARA EXECUÇÃO DE OBRA DE CONSTRUÇÃO DE PISTA DE CAMINHADA, CONTEMPLANDO FORNECIMENTO DE MATERIAIS, MÃO DE OBRA, EQUIPAMENTOS E DEMAIS INSUMOS NECESSÁRIOS, CONFORME PROJETOS, MEMORIAL DESCRITIVO, PLANILHAS ORÇAMENTÁRIAS,",
-   "info": "AVISO DE LICITAÇÃO - CONCORRÊNCIA ELETRÔNICA Nº 005/2026 PROCESSO ADMINISTRATIVO Nº 128/2026",
-   "numero": "5/2026",
-   "processo": "",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-19",
-   "situacao": "AVISO DE LICITAÇÃO - CONCORRÊNCIA ELETRÔNICA Nº 005/2026 PROCESSO ADMINISTRATIVO Nº 128/2026",
-   "link": "https://amm.diariomunicipal.org/publicacao/1944965/",
-   "link_sistema": "",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "construcao"
-   ],
-   "visto_em": "2026-12-07T20:54:07"
   },
   {
    "id": "AMM-1956846",
@@ -7968,53 +7397,17 @@
    "link_sistema": "",
    "categorias": [
     "Pavimentação",
-    "Drenagem",
     "Obras civis e Estradas"
    ],
    "termos": [
-    "aguas pluviais",
     "asfalt",
-    "drenagem",
     "imprimacao",
-    "meio-fio",
     "pavimentacao",
-    "sarjeta",
-    "sinalizacao horizontal",
     "sub-base",
     "terraplenagem",
-    "tratamento superficial",
-    "tsd"
+    "tratamento superficial"
    ],
    "visto_em": "2026-12-19T16:17:51"
-  },
-  {
-   "id": "AMM-1944972",
-   "fonte": "Jornal AMM",
-   "municipio": "Nova Bandeirantes",
-   "orgao": "Prefeitura Municipal de Nova Bandeirantes",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "O Município de Nova Bandeirantes, Estado de Mato Grosso, através da Pregoeira Oficial, comunica aos interessados que será aberta licitação na modalidade. MODALIDADE: PREGÃO ELETRÔNICO Nº. 085/2026 PROCESSO LICITATÓRIO Nº.: 140/2026 TIPO: MENOR PREÇO POR LOTE DATA DE ABERTURA/HORA : Dia 03 (três) de dezembro de 2026 às 09:00 horas. (Horário de Brasília). Este pregão será regido pela plataforma da BLL (www.bll.org.br) com aplicação subsidiária da Lei nº. 14.133/21, suas alterações e demais disposi",
-   "info": "AVISO DE LICITAÇÃO – PREGÃO ELETRÔNICO Nº. 085/2026",
-   "numero": "85/2026",
-   "processo": "",
-   "modalidade": "Pregão - Eletrônico",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-19",
-   "situacao": "AVISO DE LICITAÇÃO – PREGÃO ELETRÔNICO Nº. 085/2026",
-   "link": "https://amm.diariomunicipal.org/publicacao/1944972/",
-   "link_sistema": "",
-   "categorias": [
-    "Pavimentação"
-   ],
-   "termos": [
-    "asfalt"
-   ],
-   "visto_em": "2026-12-19T23:01:53"
   },
   {
    "id": "AMM-1946060",
@@ -8043,7 +7436,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-19T23:01:53"
+   "visto_em": "2026-12-20T15:50:02"
   },
   {
    "id": "AMM-1949937",
@@ -8072,7 +7465,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-19T23:01:53"
+   "visto_em": "2026-12-20T15:50:02"
   },
   {
    "id": "AMM-1951891",
@@ -8102,7 +7495,7 @@
     "construcao",
     "servicos de engenharia"
    ],
-   "visto_em": "2026-12-19T23:01:53"
+   "visto_em": "2026-12-20T15:50:02"
   },
   {
    "id": "AMM-1954458",
@@ -8132,7 +7525,7 @@
     "ampliacao",
     "construcao"
    ],
-   "visto_em": "2026-12-19T23:01:53"
+   "visto_em": "2026-12-20T15:50:02"
   },
   {
    "id": "AMM-1955702",
@@ -8161,7 +7554,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-19T23:01:53"
+   "visto_em": "2026-12-20T15:50:02"
   }
  ]
 }
