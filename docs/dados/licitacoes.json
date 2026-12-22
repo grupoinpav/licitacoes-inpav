@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-12-20T15:50:02",
+ "atualizado_em": "2026-12-22T01:36:31",
  "fontes": {
-  "PNCP": 63,
-  "Jornal Oficial AMM": 30,
+  "PNCP": 60,
+  "Jornal Oficial AMM": 32,
   "Diário Oficial (Querido Diário)": 0
  },
- "total": 249,
+ "total": 255,
  "licitacoes": [
   {
    "id": "01614538000159-1-000058/2026",
@@ -4430,6 +4430,35 @@
    "visto_em": "2026-12-19T16:17:51"
   },
   {
+   "id": "AMM-1967273",
+   "fonte": "Jornal AMM",
+   "municipio": "Querência",
+   "orgao": "Prefeitura Municipal de Querência",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "CONCORRÊNCIA ELETRÔNICA Nº 13/2026 Processo Administrativo nº 124/2026 Torna-se público que a Prefeitura Municipal de Querência – MT, por meio do Setor de Licitações, realizará Concorrência Eletrônica, com critério de julgamento de menor preço global, modo de disputa aberto e inversão de fases, nos termos dos arts. 17, § 1º, e 28, II, da Lei nº 14.133/2021 e demais disposições aplicáveis. Tipo: MENOR PREÇO GLOBAL – MODO ABERTO Objeto: Contratação de empresa especializada em engenharia e/ou arqui",
+   "info": "AVISO DE LICITAÇÃO",
+   "numero": "",
+   "processo": "",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "",
+   "forma": "Eletrônica",
+   "valor": null,
+   "abertura": "2026-12-22T00:00",
+   "encerramento": "2026-12-22T00:00",
+   "publicacao": "2026-12-21",
+   "situacao": "AVISO DE LICITAÇÃO",
+   "link": "https://amm.diariomunicipal.org/publicacao/1967273/",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao"
+   ],
+   "visto_em": "2026-12-22T01:36:31"
+  },
+  {
    "id": "37465002000166-1-000046/2026",
    "fonte": "PNCP",
    "municipio": "Querência",
@@ -5003,6 +5032,35 @@
    "visto_em": "2026-11-26T11:29:27"
   },
   {
+   "id": "03347101000121-1-000251/2026",
+   "fonte": "PNCP",
+   "municipio": "Rondonópolis",
+   "orgao": "MUNICIPIO DE RONDONOPOLIS",
+   "unidade": "PREFEITURA MUNICIPAL DE RONDONÓPOLIS - MT",
+   "esfera": "Municipal",
+   "objeto": "CONSTRUÇÃO DE QUADRA POLIESPORTIVA PADRÃO SEMECEL PARA EMEB CARLOS PEREIRA BARBOSA, LOCALIZADA NA RUA ALBÂNIA, S/Nº, BAIRRO JARDIM EUROPA, NO MUNICÍPIO DE RONDONÓPOLIS – MT.   CONFORME ESTUDO TÉCNICO PRELIMINAR E DEMAIS ANEXOS DESTE EDITAL",
+   "info": "",
+   "numero": "27/2026",
+   "processo": "90889",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "Fechado-Aberto",
+   "forma": "Eletrônica",
+   "valor": 973061.96,
+   "abertura": "2026-12-17T19:00:00",
+   "encerramento": "2027-01-05T14:30:00",
+   "publicacao": "2026-12-21T14:48:28",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/03347101000121/2026/251",
+   "link_sistema": "https://transparencia.rondonopolis.mt.gov.br/rondonopolis/licitacoes/licitacao?id=30304",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao"
+   ],
+   "visto_em": "2026-12-22T01:36:31"
+  },
+  {
    "id": "01614521000100-1-000147/2026",
    "fonte": "PNCP",
    "municipio": "Nova Ubiratã",
@@ -5492,6 +5550,35 @@
    "visto_em": "2026-11-26T20:32:05"
   },
   {
+   "id": "04178518000170-1-000005/2027",
+   "fonte": "PNCP",
+   "municipio": "Santa Cruz do Xingu",
+   "orgao": "MUNICIPIO DE SANTA CRUZ DO XINGU",
+   "unidade": "PREFEITURA MUNICIPAL SANTA CRUZ DO XINGU - MT",
+   "esfera": "Municipal",
+   "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE TANQUE/RESERVATÓRIO DE ÁGUA PARA COMBATE A INCÊNDIO, DESTINADO AO TRANSPORTE, ARMAZENAMENTO E DISTRIBUIÇÃO DE ÁGUA PARA ATENDIMENTO DAS DEMANDAS DA SECRETARIA MUNICIPAL DE OBRAS DO MUNICÍPIO DE SANTA CRUZ DO XINGU – MT.",
+   "info": "",
+   "numero": "6/2027",
+   "processo": "082/2026",
+   "modalidade": "Pregão - Eletrônico",
+   "modo_disputa": "Aberto",
+   "forma": "Eletrônica",
+   "valor": 86793.33,
+   "abertura": "2026-12-22T09:00:00",
+   "encerramento": "2027-01-14T09:00:00",
+   "publicacao": "2026-12-21T15:05:36",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/04178518000170/2027/5",
+   "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98109405000062027",
+   "categorias": [
+    "Saneamento e Água"
+   ],
+   "termos": [
+    "reservatorio"
+   ],
+   "visto_em": "2026-12-22T01:36:31"
+  },
+  {
    "id": "15024037000127-1-000119/2026",
    "fonte": "PNCP",
    "municipio": "São José do Rio Claro",
@@ -5922,6 +6009,35 @@
     "servicos de engenharia"
    ],
    "visto_em": "2026-11-17T13:33:14"
+  },
+  {
+   "id": "03238862000145-1-000104/2026",
+   "fonte": "PNCP",
+   "municipio": "Vila Rica",
+   "orgao": "MUNICIPIO DE VILA RICA",
+   "unidade": "MUNICIPIO DE VILA RICA",
+   "esfera": "Municipal",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM OBRAS E SERVIÇOS DE ENGENHARIA PARA EXECUÇÃO DA NOVA UNIDADE BÁSICA DE SAÚDE (PSF I) - ÁREA CONSTRUÍDA 380,61 M², CONFORME PROJETOS E PLANILHAS EM ANEXO.",
+   "info": "",
+   "numero": "003/2026",
+   "processo": "109/2026",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "Aberto",
+   "forma": "Eletrônica",
+   "valor": 2008368.01,
+   "abertura": "2027-01-28T00:00:00",
+   "encerramento": "2027-01-28T08:30:00",
+   "publicacao": "2026-12-21T16:10:01",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/03238862000145/2026/104",
+   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]aBO2gko5Ki4/lmjjdwBaUeSfpfeRRRFNd2yiNGgbzzKpbqLFpnjPm2pM1XhIJTlKRk6k4knlkfGFr9JQLPsTV_sqhS8v8SXfsnNiJmL5ssg=",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "servicos de engenharia"
+   ],
+   "visto_em": "2026-12-22T01:36:31"
   },
   {
    "id": "37465002000166-1-000050/2026",
@@ -7410,6 +7526,35 @@
    "visto_em": "2026-12-19T16:17:51"
   },
   {
+   "id": "15359219000159-1-000049/2026",
+   "fonte": "PNCP",
+   "municipio": "Juína",
+   "orgao": "JUINA CAMARA MUNICIPAL",
+   "unidade": "CÂMARA MUNICIPAL DE JUÍNA - MT",
+   "esfera": "Municipal",
+   "objeto": "Aquisição de materiais hidráulicos para substituição de reservatório, composta por 01 (uma) caixa-d'água de 500 litros em polietileno com tampa e proteção UV, 01 (um) adaptador soldável com flange de 50 mm (1.1/2\") em PVC rígido com anel de vedação e 01 (uma) embalagem de 75 g de adesivo plástico para PVC rígido, todos adequados a instalações de água potável, destinada ao atendimento das necessidades do Palácio dos Pioneiros da Câmara Municipal de Juína/MT, sem inclusão de serviços de instalação ou retirada.",
+   "info": "",
+   "numero": "17/2026",
+   "processo": "17/2026",
+   "modalidade": "Dispensa",
+   "modo_disputa": "Não se aplica",
+   "forma": "Não informado",
+   "valor": 359.37,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-21T11:49:14",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/15359219000159/2026/49",
+   "link_sistema": "https://transparencia.juina.mt.gov.br/camjuina-mt/licitacoes/licitacao?id=315",
+   "categorias": [
+    "Saneamento e Água"
+   ],
+   "termos": [
+    "reservatorio"
+   ],
+   "visto_em": "2026-12-22T01:36:31"
+  },
+  {
    "id": "AMM-1946060",
    "fonte": "Jornal AMM",
    "municipio": "Arenápolis",
@@ -7436,7 +7581,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-20T15:50:02"
+   "visto_em": "2026-12-22T01:36:31"
   },
   {
    "id": "AMM-1949937",
@@ -7465,7 +7610,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-20T15:50:02"
+   "visto_em": "2026-12-22T01:36:31"
   },
   {
    "id": "AMM-1951891",
@@ -7495,7 +7640,7 @@
     "construcao",
     "servicos de engenharia"
    ],
-   "visto_em": "2026-12-20T15:50:02"
+   "visto_em": "2026-12-22T01:36:31"
   },
   {
    "id": "AMM-1954458",
@@ -7525,7 +7670,7 @@
     "ampliacao",
     "construcao"
    ],
-   "visto_em": "2026-12-20T15:50:02"
+   "visto_em": "2026-12-22T01:36:31"
   },
   {
    "id": "AMM-1955702",
@@ -7554,7 +7699,36 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-20T15:50:02"
+   "visto_em": "2026-12-22T01:36:31"
+  },
+  {
+   "id": "AMM-1967650",
+   "fonte": "Jornal AMM",
+   "municipio": "Vila Rica",
+   "orgao": "Prefeitura Municipal de Vila Rica",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "Contratação de empresa especializada em obras e serviços de engenharia para execução da nova unidade básica de saúde (PSF I) - área construída 380,61 m², conforme projetos e planilhas em anexo",
+   "info": "aviso CONCORRENCIA ELETRONICA 003/2026",
+   "numero": "",
+   "processo": "",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "",
+   "forma": "Eletrônica",
+   "valor": null,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-21",
+   "situacao": "aviso CONCORRENCIA ELETRONICA 003/2026",
+   "link": "https://amm.diariomunicipal.org/publicacao/1967650/",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "servicos de engenharia"
+   ],
+   "visto_em": "2026-12-22T01:36:31"
   }
  ]
 }
