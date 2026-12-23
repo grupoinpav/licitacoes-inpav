@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-12-22T01:36:31",
+ "atualizado_em": "2026-12-23T00:16:39",
  "fontes": {
-  "PNCP": 60,
-  "Jornal Oficial AMM": 32,
+  "PNCP": 16,
+  "Jornal Oficial AMM": 41,
   "Diário Oficial (Querido Diário)": 0
  },
- "total": 255,
+ "total": 266,
  "licitacoes": [
   {
    "id": "01614538000159-1-000058/2026",
@@ -4456,7 +4456,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-22T01:36:31"
+   "visto_em": "2026-12-23T00:16:39"
   },
   {
    "id": "37465002000166-1-000046/2026",
@@ -4634,6 +4634,40 @@
     "saneamento"
    ],
    "visto_em": "2026-12-11T20:46:04"
+  },
+  {
+   "id": "03238912000194-1-000038/2026",
+   "fonte": "PNCP",
+   "municipio": "Nova Canaã do Norte",
+   "orgao": "MUNICIPIO DE NOVA CANAA DO NORTE",
+   "unidade": "MUNICIPIO DE NOVA CANAA DO NORTE",
+   "esfera": "Municipal",
+   "objeto": "Aquisição de materiais destinados à execução dos serviços de pavimentação asfáltica em Tratamento Superficial Duplo (TSD) e de sinalização viária em diversas vias públicas do Distrito Colorado do Norte, município de Nova Canaã do Norte/MT, conforme Convênio nº 1049/2026/SINFRA, conforme exigências constantes no Anexo I (Termo de Referência).",
+   "info": "Aquisição de materiais destinados à execução dos serviços de pavimentação asfáltica em Tratamento Superficial Duplo (TSD) e de sinalização viária em diversas vias públicas do Distrito Colorado do Norte, município de Nova Canaã do Norte/MT, conforme Convênio nº 1049/2026/SINFRA, conforme exigências constantes no Anexo I (Termo de Referência).",
+   "numero": "34/2026",
+   "processo": "34",
+   "modalidade": "Pregão - Presencial",
+   "modo_disputa": "Aberto",
+   "forma": "Presencial",
+   "valor": 1038032.5,
+   "abertura": "2026-12-22T00:01:00",
+   "encerramento": "2026-12-22T23:59:00",
+   "publicacao": "2026-12-22T09:30:50",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/03238912000194/2026/38",
+   "link_sistema": "http://201.25.112.194:8079/Transparencia/InformacoesLicitacoes.aspx",
+   "categorias": [
+    "Pavimentação",
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "asfalt",
+    "pavimentacao",
+    "sinalizacao viaria",
+    "tratamento superficial",
+    "tsd"
+   ],
+   "visto_em": "2026-12-23T00:16:39"
   },
   {
    "id": "03214145000183-1-000104/2026",
@@ -5577,6 +5611,35 @@
     "reservatorio"
    ],
    "visto_em": "2026-12-22T01:36:31"
+  },
+  {
+   "id": "37465002000166-1-000052/2026",
+   "fonte": "PNCP",
+   "municipio": "Querência",
+   "orgao": "PREFEITURA MUNICIPAL DE QUERENCIA",
+   "unidade": "PREFEITURA MUNICIPAL DE QUERÊNCIA/MT",
+   "esfera": "Municipal",
+   "objeto": "[LICITANET] - Registro de preços para futura e eventual contratação de empresa especializada\npara fornecimento e instalação de reservatórios metálicos elevados destinados ao\narmazenamento de água potável, para atendimento das necessidades do Município de\nQuerência/MT, conforme as condições estabelecidas no edital e em seus anexos.",
+   "info": "",
+   "numero": "28/2026",
+   "processo": "123",
+   "modalidade": "Pregão - Eletrônico",
+   "modo_disputa": "Aberto-Fechado",
+   "forma": "Eletrônica",
+   "valor": 4574422.0,
+   "abertura": "2026-12-22T12:51:07",
+   "encerramento": "2027-01-15T08:00:00",
+   "publicacao": "2026-12-22T12:51:12",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/37465002000166/2026/52",
+   "link_sistema": "https://licitanet.com.br/sessao/212013",
+   "categorias": [
+    "Saneamento e Água"
+   ],
+   "termos": [
+    "reservatorio"
+   ],
+   "visto_em": "2026-12-23T00:16:39"
   },
   {
    "id": "15024037000127-1-000119/2026",
@@ -6686,35 +6749,6 @@
    "visto_em": "2026-12-02T12:52:24"
   },
   {
-   "id": "AMM-1952456",
-   "fonte": "Jornal AMM",
-   "municipio": "São Félix do Araguaia",
-   "orgao": "Prefeitura Municipal de São Félix do Araguaia",
-   "unidade": "",
-   "esfera": "Municipal",
-   "objeto": "A Prefeitura Municipal de São Félix do Araguaia , Estado de Mato Grosso , TORNA PÚBLICO para conhecimento dos interessados que realizará sessão pública na Modalidade de CONCORRÊNCIA ELETRÔNICA Nº 012/2026: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM ENGENHARIA CIVIL PARA EXECUÇÃO DE OBRA DE REFORMA E REVITALIZAÇÃO DA ACADEMIA DA SAÚDE, LOCALIZADA NA RUA SETE, BAIRRO VILA SANTO ANTÔNIO, SETOR COHAB, CEP 78.670-000, NO MUNICÍPIO DE SÃO FÉLIX DO ARAGUAIA – MT, CONFORME PROJETO BÁSICO, MEMORIAL DESCRITI",
-   "info": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA Nº 012/2026 PROCESSO ADMINISTRATIVO Nº 127/2026",
-   "numero": "12/2026",
-   "processo": "",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "",
-   "forma": "Eletrônica",
-   "valor": null,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-12-02",
-   "situacao": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA Nº 012/2026 PROCESSO ADMINISTRATIVO Nº 127/2026",
-   "link": "https://amm.diariomunicipal.org/publicacao/1952456/",
-   "link_sistema": "",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "reforma"
-   ],
-   "visto_em": "2026-12-02T12:52:24"
-  },
-  {
    "id": "AMM-1953173",
    "fonte": "Jornal AMM",
    "municipio": "Cocalinho",
@@ -7513,15 +7547,22 @@
    "link_sistema": "",
    "categorias": [
     "Pavimentação",
+    "Drenagem",
     "Obras civis e Estradas"
    ],
    "termos": [
+    "aguas pluviais",
     "asfalt",
+    "drenagem",
     "imprimacao",
+    "meio-fio",
     "pavimentacao",
+    "sarjeta",
+    "sinalizacao horizontal",
     "sub-base",
     "terraplenagem",
-    "tratamento superficial"
+    "tratamento superficial",
+    "tsd"
    ],
    "visto_em": "2026-12-19T16:17:51"
   },
@@ -7555,6 +7596,211 @@
    "visto_em": "2026-12-22T01:36:31"
   },
   {
+   "id": "AMM-1967650",
+   "fonte": "Jornal AMM",
+   "municipio": "Vila Rica",
+   "orgao": "Prefeitura Municipal de Vila Rica",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "Contratação de empresa especializada em obras e serviços de engenharia para execução da nova unidade básica de saúde (PSF I) - área construída 380,61 m², conforme projetos e planilhas em anexo",
+   "info": "aviso CONCORRENCIA ELETRONICA 003/2026",
+   "numero": "",
+   "processo": "",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "",
+   "forma": "Eletrônica",
+   "valor": null,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-21",
+   "situacao": "aviso CONCORRENCIA ELETRONICA 003/2026",
+   "link": "https://amm.diariomunicipal.org/publicacao/1967650/",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "servicos de engenharia"
+   ],
+   "visto_em": "2026-12-22T01:36:31"
+  },
+  {
+   "id": "09237626000190-1-000004/2026",
+   "fonte": "PNCP",
+   "municipio": "Canarana",
+   "orgao": "CONSORCIO INTERMUNICIPAL DE DESENVOLVIMENTO ECONOMICO SOCIAL E AMBIENTAL DO MEDIO ARAGUAIA - CODEMA",
+   "unidade": "CONSORCIO INTERMUNICIPAL DE DESENVOLVIMENTO ECONOMICO SOCIAL E AMBIENTAL DO MEDIO ARAGUAIA - CODEMA",
+   "esfera": "Municipal",
+   "objeto": "Contratação emergencial de empresa para manutenção e conservação de rodovias não pavimentadas, conforme termo de convenio nº 1928/2025-SINFRA",
+   "info": "",
+   "numero": "006/2026",
+   "processo": "006",
+   "modalidade": "Dispensa",
+   "modo_disputa": "Não se aplica",
+   "forma": "Não informado",
+   "valor": 4144782.63,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-22T12:18:20",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/09237626000190/2026/4",
+   "link_sistema": "http://licitacoescodema.com.br",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "rodovias"
+   ],
+   "visto_em": "2026-12-23T00:16:39"
+  },
+  {
+   "id": "01639708000150-1-000368/2026",
+   "fonte": "PNCP",
+   "municipio": "Sapezal",
+   "orgao": "CAMARA MUNICIPAL DE SAPEZAL",
+   "unidade": "CAMARA MUNICIPAL DE SAPEZAL",
+   "esfera": "Municipal",
+   "objeto": "VALOR QUE SE EMPENHA PARA ATENDER ÀS DESPESAS REFERENTES À PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO E REPARO EM 02 (DOIS) APARELHOS DE AR-CONDICIONADO DO GABINETE 06, COM SUBSTITUIÇÃO DE BOMBA DE DRENAGEM E BOIA, LIMPEZA DE DRENO E CALHA DOS EQUIPAMENTOS TIPO CASSETE K7, CORREÇÃO DE VAZAMENTO DE GÁS EM EQUIPAMENTO K7, COM FORNECIMENTO DE 01 (UMA) PORCA 5/8\" E 01 (UM) KG DE GÁS REFRIGERANTE, BEM COMO MANUTENÇÃO DO APARELHO DE AR-CONDICIONADO DA COPA, MARCA GREE, COM CAPACIDADE DE 12.000 BTUs, E RECARGA DE GÁS REFRIGERANTE ATÉ 45 PSI, VISANDO À CONSERVAÇÃO DOS EQUIPAMENTOS, À MANUTENÇÃO DE SEU ADEQUADO FUNCIONAMENTO E À PRESERVAÇÃO DE SUA VIDA ÚTIL, BEM COMO ÀSSEGURAR CONDIÇÕES ADEQUADAS DE CLIMATIZAÇÃO DOS AMBIENTES DESTA CASA DE LEIS.",
+   "info": "",
+   "numero": "1306/2026",
+   "processo": "1306",
+   "modalidade": "Dispensa",
+   "modo_disputa": "Não se aplica",
+   "forma": "Não informado",
+   "valor": 2100.0,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-22T12:42:17",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/01639708000150/2026/368",
+   "link_sistema": "",
+   "categorias": [
+    "Drenagem"
+   ],
+   "termos": [
+    "drenagem"
+   ],
+   "visto_em": "2026-12-23T00:16:39"
+  },
+  {
+   "id": "01639708000150-1-000429/2026",
+   "fonte": "PNCP",
+   "municipio": "Sapezal",
+   "orgao": "CAMARA MUNICIPAL DE SAPEZAL",
+   "unidade": "CAMARA MUNICIPAL DE SAPEZAL",
+   "esfera": "Municipal",
+   "objeto": "VALOR QUE SE EMPENHA PARA ATENDER ÀS DESPESAS COM A AQUISIÇÃO DE EQUIPAMENTOS DESTINADOS À IMPLANTAÇÃO E À AMPLIAÇÃO DO SISTEMA DE SEGURANÇA E MONITORAMENTO POR CÂMERAS NAS DEPENDÊNCIAS DESTA CASA DE LEIS, COMPREENDENDO CÂMERA IP BULLET 1080P COM INFRAVERMELHO DE ALCANCE DE 30 METROS E SWITCH COM 4 PORTAS FAST POE E 1 PORTA FAST ETHERNET, VISANDO APRIMORAR A VIGILÂNCIA E A SEGURANÇA DO PRÉDIO.",
+   "info": "",
+   "numero": "1377/2026",
+   "processo": "1377",
+   "modalidade": "Dispensa",
+   "modo_disputa": "Não se aplica",
+   "forma": "Não informado",
+   "valor": 2038.07,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-22T12:48:08",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/01639708000150/2026/429",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "ampliacao"
+   ],
+   "visto_em": "2026-12-23T00:16:39"
+  },
+  {
+   "id": "01639708000150-1-000460/2026",
+   "fonte": "PNCP",
+   "municipio": "Sapezal",
+   "orgao": "CAMARA MUNICIPAL DE SAPEZAL",
+   "unidade": "CAMARA MUNICIPAL DE SAPEZAL",
+   "esfera": "Municipal",
+   "objeto": "AQUISIÇÃO DE MATERIAIS ELÉTRICOS E ELETRONICOS PARA MANUTENÇÃO E AMPLIAÇÃO DO DA INFRAESTRUTURA DE REDE INTERNA DA CÂMARA MUNICIPAL DE SAPEZAL-MT, DANDO MANUNTENÇÃO NA REDE INTERNA, PARA INSTALAÇÃO DE UM NOVO RACK (PARA SERVIDORES) AMPLIANDO E ATUALIZANDO O CENTRO DE PROCESSAMENTO DE DADOS DA INSTUTIÇÃO.",
+   "info": "",
+   "numero": "1413/2026",
+   "processo": "1413",
+   "modalidade": "Dispensa",
+   "modo_disputa": "Não se aplica",
+   "forma": "Não informado",
+   "valor": 1253.43,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-22T12:52:02",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/01639708000150/2026/460",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "ampliacao"
+   ],
+   "visto_em": "2026-12-23T00:16:39"
+  },
+  {
+   "id": "01639708000150-1-000501/2026",
+   "fonte": "PNCP",
+   "municipio": "Sapezal",
+   "orgao": "CAMARA MUNICIPAL DE SAPEZAL",
+   "unidade": "CAMARA MUNICIPAL DE SAPEZAL",
+   "esfera": "Municipal",
+   "objeto": "VALOR QUE SE EMPENHA PARA ATENDER AS DESPESAS NA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE MÃO DE OBRA VISANDO O ALINHAMENTO DE TERRENO E A INSTALAÇÃO DE 40 M² DE PISO INTERTRAVADO (PAVER)  NO ENTORNO DO AUDITÓRIO, INCLUINDO OS SERVIÇOS DE REPARO E RECOMPOSIÇÃO DE MEIO-FIO, NAS DEPENDÊNCIAS DA CÂMARA MUNICIPAL DE SAPEZAL/MT, COM FORNECIMENTO DE MATERIAIS (AREIA E CIMENTO) E FERRAMENTAS NECESSÁRIAS",
+   "info": "",
+   "numero": "1434/2026",
+   "processo": "1434",
+   "modalidade": "Dispensa",
+   "modo_disputa": "Não se aplica",
+   "forma": "Não informado",
+   "valor": 4800.0,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-22T13:02:25",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/01639708000150/2026/501",
+   "link_sistema": "",
+   "categorias": [
+    "Pavimentação"
+   ],
+   "termos": [
+    "intertravad",
+    "meio-fio",
+    "paver"
+   ],
+   "visto_em": "2026-12-23T00:16:39"
+  },
+  {
+   "id": "01639708000150-1-000529/2026",
+   "fonte": "PNCP",
+   "municipio": "Sapezal",
+   "orgao": "CAMARA MUNICIPAL DE SAPEZAL",
+   "unidade": "CAMARA MUNICIPAL DE SAPEZAL",
+   "esfera": "Municipal",
+   "objeto": "VALOR QUE SE EMPENHA PARA ATENDER ÀS DESPESAS DECORRENTES DA PRESTAÇÃO DE SERVIÇOS DE MÃO DE OBRA PARA RETIRADA E REALOCAÇÃO DE MÓVEIS NAS SALAS E NO PLENÁRIO, EM DECORRÊNCIA DA REFORMA DO PRÉDIO DESTA CASA DE LEIS.",
+   "info": "",
+   "numero": "1482/2026",
+   "processo": "1482",
+   "modalidade": "Dispensa",
+   "modo_disputa": "Não se aplica",
+   "forma": "Não informado",
+   "valor": 1500.0,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-22T13:27:38",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/01639708000150/2026/529",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "reforma"
+   ],
+   "visto_em": "2026-12-23T00:16:39"
+  },
+  {
    "id": "AMM-1946060",
    "fonte": "Jornal AMM",
    "municipio": "Arenápolis",
@@ -7581,7 +7827,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-22T01:36:31"
+   "visto_em": "2026-12-23T00:16:39"
   },
   {
    "id": "AMM-1949937",
@@ -7610,7 +7856,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-22T01:36:31"
+   "visto_em": "2026-12-23T00:16:39"
   },
   {
    "id": "AMM-1951891",
@@ -7640,7 +7886,36 @@
     "construcao",
     "servicos de engenharia"
    ],
-   "visto_em": "2026-12-22T01:36:31"
+   "visto_em": "2026-12-23T00:16:39"
+  },
+  {
+   "id": "AMM-1968555",
+   "fonte": "Jornal AMM",
+   "municipio": "São Félix do Araguaia",
+   "orgao": "Prefeitura Municipal de São Félix do Araguaia",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "contratação de empresa de engenharia civil para reforma e revitalização da Academia da Saúde, restou DESERTA em 17/12/2026 por ausência de propostas",
+   "info": "REMARCAÇÃO CONCORRÊNCIA Nº 012/2026 – PROC. ADM. Nº 127/2026",
+   "numero": "12/2026",
+   "processo": "",
+   "modalidade": "Concorrência",
+   "modo_disputa": "",
+   "forma": "Não informado",
+   "valor": null,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-22",
+   "situacao": "REMARCAÇÃO CONCORRÊNCIA Nº 012/2026 – PROC. ADM. Nº 127/2026",
+   "link": "https://amm.diariomunicipal.org/publicacao/1968555/",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "reforma"
+   ],
+   "visto_em": "2026-12-23T00:16:39"
   },
   {
    "id": "AMM-1954458",
@@ -7670,7 +7945,7 @@
     "ampliacao",
     "construcao"
    ],
-   "visto_em": "2026-12-22T01:36:31"
+   "visto_em": "2026-12-23T00:16:39"
   },
   {
    "id": "AMM-1955702",
@@ -7699,18 +7974,48 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-22T01:36:31"
+   "visto_em": "2026-12-23T00:16:39"
   },
   {
-   "id": "AMM-1967650",
+   "id": "AMM-1967353",
    "fonte": "Jornal AMM",
-   "municipio": "Vila Rica",
-   "orgao": "Prefeitura Municipal de Vila Rica",
+   "municipio": "Canarana",
+   "orgao": "Prefeitura Municipal de Canarana",
    "unidade": "",
    "esfera": "Municipal",
-   "objeto": "Contratação de empresa especializada em obras e serviços de engenharia para execução da nova unidade básica de saúde (PSF I) - área construída 380,61 m², conforme projetos e planilhas em anexo",
-   "info": "aviso CONCORRENCIA ELETRONICA 003/2026",
-   "numero": "",
+   "objeto": "O município de Canarana - MT, torna público que realizará a CONCORRÊNCIA Nº 013/2026 , do tipo obras e serviços de engenharia, na forma eletrônica, critério de julgamento MENOR PREÇO sob o regime de empreitada global nos termos da Lei Federal nº 14.133/2021, Decreto Municipal nº 3.450/2023 e demais legislações pertinentes , que tem por objeto a construção do complexo esportivo, lazer e empreendedorismo , conforme edital anexos, cuja sessão ocorrerá no dia 13/01/2027 às 13:00 hs (Horário Brasília",
+   "info": "AVISO DE LICITAÇÃO - CONCORRÊNCIA Nº 013/2026",
+   "numero": "13/2026",
+   "processo": "",
+   "modalidade": "Concorrência",
+   "modo_disputa": "",
+   "forma": "Eletrônica",
+   "valor": null,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-21",
+   "situacao": "AVISO DE LICITAÇÃO - CONCORRÊNCIA Nº 013/2026",
+   "link": "https://amm.diariomunicipal.org/publicacao/1967353/",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "construcao",
+    "servicos de engenharia"
+   ],
+   "visto_em": "2026-12-23T00:16:39"
+  },
+  {
+   "id": "AMM-1968767",
+   "fonte": "Jornal AMM",
+   "municipio": "Brasnorte",
+   "orgao": "Prefeitura Municipal de Brasnorte",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "A PREFEITURA MUNICIPAL DE BRASNORTE, MATO GROSSO , pessoa jurídica de direito público, por meio de sua Agente de Contratação, torna público, para conhecimento dos interessados, que fará realizar no dia 14/01/2027 as 09:00h (Horário de Brasília ), Licitação na modalidade Concorrência Eletrônica (Obra) nº 003/2026 , no Tipo “ MENOR PREÇO GLOBAL”, modo aberto, plataforma Licitanet , para o seguinte objeto “CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA EXECUÇÃO DE SERVIÇOS DE ENGENHARIA DESTINADOS À COMPL",
+   "info": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA (OBRA COMUM) Nº. 003/2026 Processo Administrativo 103/2026",
+   "numero": "3/2026",
    "processo": "",
    "modalidade": "Concorrência - Eletrônica",
    "modo_disputa": "",
@@ -7718,17 +8023,47 @@
    "valor": null,
    "abertura": null,
    "encerramento": null,
-   "publicacao": "2026-12-21",
-   "situacao": "aviso CONCORRENCIA ELETRONICA 003/2026",
-   "link": "https://amm.diariomunicipal.org/publicacao/1967650/",
+   "publicacao": "2026-12-22",
+   "situacao": "AVISO DE LICITAÇÃO CONCORRÊNCIA ELETRÔNICA (OBRA COMUM) Nº. 003/2026 Processo Administrativo 103/2026",
+   "link": "https://amm.diariomunicipal.org/publicacao/1968767/",
    "link_sistema": "",
    "categorias": [
     "Obras civis e Estradas"
    ],
    "termos": [
+    "infraestrutura urbana",
     "servicos de engenharia"
    ],
-   "visto_em": "2026-12-22T01:36:31"
+   "visto_em": "2026-12-23T00:16:39"
+  },
+  {
+   "id": "AMM-1968563",
+   "fonte": "Jornal AMM",
+   "municipio": "Santa Cruz do Xingu",
+   "orgao": "Prefeitura Municipal de Santa Cruz do Xingu",
+   "unidade": "",
+   "esfera": "Municipal",
+   "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE TANQUE/RESERVATÓRIO DE ÁGUA PARA COMBATE A INCÊNDIO, DESTINADO AO TRANSPORTE, ARMAZENAMENTO E DISTRIBUIÇÃO DE ÁGUA PARA ATENDIMENTO DAS DEMANDAS DA SECRETARIA MUNICIPAL DE OBRAS DO MUNICÍPIO DE SANTA CRUZ DO XINGU – MT",
+   "info": "Aviso de Licitação Pregão Eletrônico n° 016/2026",
+   "numero": "16/2026",
+   "processo": "",
+   "modalidade": "Pregão - Eletrônico",
+   "modo_disputa": "",
+   "forma": "Eletrônica",
+   "valor": null,
+   "abertura": null,
+   "encerramento": null,
+   "publicacao": "2026-12-22",
+   "situacao": "Aviso de Licitação Pregão Eletrônico n° 016/2026",
+   "link": "https://amm.diariomunicipal.org/publicacao/1968563/",
+   "link_sistema": "",
+   "categorias": [
+    "Saneamento e Água"
+   ],
+   "termos": [
+    "reservatorio"
+   ],
+   "visto_em": "2026-12-23T00:16:39"
   }
  ]
 }
