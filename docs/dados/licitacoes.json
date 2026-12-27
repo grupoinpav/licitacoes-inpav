@@ -1,103 +1,12 @@
 {
- "atualizado_em": "2026-12-26T16:34:53",
+ "atualizado_em": "2026-12-27T17:05:52",
  "fontes": {
-  "PNCP": 57,
+  "PNCP": 56,
   "Jornal Oficial AMM": 24,
   "Diário Oficial (Querido Diário)": 0
  },
- "total": 244,
+ "total": 241,
  "licitacoes": [
-  {
-   "id": "03238987000175-1-000111/2026",
-   "fonte": "PNCP",
-   "municipio": "Marcelândia",
-   "orgao": "MUNICIPIO DE MARCELANDIA",
-   "unidade": "Prefeitura Municipal de Marcelândia",
-   "esfera": "Municipal",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM ENGENHARIA CIVIL PARA EXECUÇÃO DA OBRA DE CONSTRUÇÃO DO MURO DO CEMITÉRIO MUNICIPAL DE MARCELÂNDIA – MT, COM FORNECIMENTO DE MATERIAIS E MÃO DE OBRA.",
-   "info": "",
-   "numero": "43/2026",
-   "processo": "122",
-   "modalidade": "Pregão - Eletrônico",
-   "modo_disputa": "Fechado-Aberto",
-   "forma": "Eletrônica",
-   "valor": 241908.69,
-   "abertura": "2026-11-13T07:00:00",
-   "encerramento": "2026-11-26T08:00:00",
-   "publicacao": "2026-11-12T16:58:11",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/03238987000175/2026/111",
-   "link_sistema": "https://transparencia.agilicloud.com.br/prefmarcelandia/licitacoes/licitacao?id=30886",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "construcao"
-   ],
-   "visto_em": "2026-11-17T13:33:14"
-  },
-  {
-   "id": "45017669000124-1-000004/2026",
-   "fonte": "PNCP",
-   "municipio": "Rondonópolis",
-   "orgao": "AUTARQUIA MUNICIPAL DE TRANSPORTE COLETIVO DE RONDONOPOLIS",
-   "unidade": "AUTARQUIA MUNICIPAL DE TRANSPORTE COLETIVO DE RONDONOPOLIS",
-   "esfera": "Municipal",
-   "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE COMBUSTÍVEIS, COMPREENDENDO ÓLEO DIESEL S-10, MEDIANTE DISPONIBILIZAÇÃO, EM REGIME DE COMODATO, DE TANQUE COM CAPACIDADE MÍNIMA DE 15.000 LITROS E DE TODO O SISTEMA DE ABASTECIMENTO, E GASOLINA COMUM, MEDIANTE ABASTECIMENTO DIRETAMENTE EM BOMBA DE POSTO LOCALIZADO NO MUNICÍPIO DE RONDONÓPOLIS-MT, DE PROPRIEDADE DA CONTRATADA OU POR ELA INDICADO, DESTINADOS AO ABASTECIMENTO DA FROTA DE VEÍCULOS OFICIAIS DA AUTARQUIA MUNICIPAL DE TRANSPORTE COLETIVO – AMTC",
-   "info": "",
-   "numero": "9/2026",
-   "processo": "00000008/2026",
-   "modalidade": "Pregão - Eletrônico",
-   "modo_disputa": "Aberto",
-   "forma": "Eletrônica",
-   "valor": 16837900.0,
-   "abertura": "2026-11-26T08:30:00",
-   "encerramento": "2026-11-26T08:30:00",
-   "publicacao": "2026-11-12T10:27:30",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/45017669000124/2026/4",
-   "link_sistema": "https://www.gp.srv.br/transparencia_amtc/servlet/licitacoes_v2?11",
-   "categorias": [
-    "Saneamento e Água"
-   ],
-   "termos": [
-    "sistema de abastecimento"
-   ],
-   "visto_em": "2026-11-17T13:33:14"
-  },
-  {
-   "id": "15024029000180-1-000108/2026",
-   "fonte": "PNCP",
-   "municipio": "São José dos Quatro Marcos",
-   "orgao": "MUNICIPIO DE SAO JOSE DOS QUATRO MARCOS",
-   "unidade": "MUNICÍPIO DE SÃO JOSÉ DOS QUATRO MARCOS/MT",
-   "esfera": "Municipal",
-   "objeto": "[LICITANET] - SERVIÇO DE REFORMA - AMPLIAÇÃO E MELHORIAS DO SISTEMA DE ABASTECIMENTO DE ÁGUA NO MUNICÍPIO DE SÃO JOSÉ DOS QUATRO MARCOS/MT – CONVENIO FUNASA Nº 0020/2020.",
-   "info": "",
-   "numero": "01/2026",
-   "processo": "119",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "Aberto-Fechado",
-   "forma": "Eletrônica",
-   "valor": 711261.11,
-   "abertura": "2026-10-09T14:03:27",
-   "encerramento": "2026-11-26T09:00:00",
-   "publicacao": "2026-10-09T14:03:42",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/15024029000180/2026/108",
-   "link_sistema": "https://licitanet.com.br/sessao/203235",
-   "categorias": [
-    "Saneamento e Água",
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "abastecimento de agua",
-    "ampliacao",
-    "reforma",
-    "sistema de abastecimento"
-   ],
-   "visto_em": "2026-11-17T13:33:14"
-  },
   {
    "id": "01614521000100-1-000113/2026",
    "fonte": "PNCP",
@@ -3862,7 +3771,7 @@
    "termos": [
     "construcao"
    ],
-   "visto_em": "2026-12-26T16:34:53"
+   "visto_em": "2026-12-27T17:05:52"
   },
   {
    "id": "37465002000166-1-000046/2026",
@@ -7295,7 +7204,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-26T16:34:53"
+   "visto_em": "2026-12-27T17:05:52"
   },
   {
    "id": "AMM-1951891",
@@ -7325,7 +7234,7 @@
     "construcao",
     "servicos de engenharia"
    ],
-   "visto_em": "2026-12-26T16:34:53"
+   "visto_em": "2026-12-27T17:05:52"
   },
   {
    "id": "AMM-1954458",
@@ -7355,7 +7264,7 @@
     "ampliacao",
     "construcao"
    ],
-   "visto_em": "2026-12-26T16:34:53"
+   "visto_em": "2026-12-27T17:05:52"
   },
   {
    "id": "AMM-1955702",
@@ -7384,7 +7293,7 @@
    "termos": [
     "reforma"
    ],
-   "visto_em": "2026-12-26T16:34:53"
+   "visto_em": "2026-12-27T17:05:52"
   }
  ]
 }
