@@ -1,189 +1,12 @@
 {
- "atualizado_em": "2026-12-30T18:02:24",
+ "atualizado_em": "2026-12-31T00:44:38",
  "fontes": {
-  "PNCP": 50,
+  "PNCP": 52,
   "Jornal Oficial AMM": 0,
   "Diário Oficial (Querido Diário)": 0
  },
- "total": 236,
+ "total": 231,
  "licitacoes": [
-  {
-   "id": "01614521000100-1-000140/2026",
-   "fonte": "PNCP",
-   "municipio": "Nova Ubiratã",
-   "orgao": "MUNICIPIO DE NOVA UBIRATA",
-   "unidade": "PREFEITURA MUNICIPAL DE NOVA UBIRATÃ-MT",
-   "esfera": "Municipal",
-   "objeto": "Contratação de empresa especializada em obras de engenharia para execução da reforma e ampliação do antigo prédio do DETRAN, situado na Avenida Tancredo Neves, Quadra 34, Lote 09, Centro, Nova Ubiratã–MT, destinado à implantação do Centro do Autista.",
-   "info": "",
-   "numero": "14/2026",
-   "processo": "14",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "Fechado-Aberto",
-   "forma": "Eletrônica",
-   "valor": 804788.96,
-   "abertura": "2026-11-06T08:00:00",
-   "encerramento": "2026-11-30T07:00:00",
-   "publicacao": "2026-11-06T11:50:09",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/01614521000100/2026/140",
-   "link_sistema": "https://transparencia.novaubirata.mt.gov.br/novaubirata/licitacoes/licitacao?id=14193",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "ampliacao",
-    "obras de engenharia",
-    "reforma"
-   ],
-   "visto_em": "2026-11-17T13:33:14"
-  },
-  {
-   "id": "37464989000102-1-000062/2026",
-   "fonte": "PNCP",
-   "municipio": "Nova Marilândia",
-   "orgao": "MUNICIPIO DE NOVA MARILANDIA",
-   "unidade": "PREFEITURA MUNICIPAL DE NOVA MARILÂNDIA - MT",
-   "esfera": "Municipal",
-   "objeto": "CONTRATAÇÃO DE EMPRESA DE ENGENHARIA PARA EXECUÇÃO DE OBRA DE CONSTRUÇÃO DE UMA PRAÇA MUNICIPAL, DENOMINADA “PRIMAVERA”, NO BAIRRO JARDIM PLANALTO II, DE ACORDO COM O TERMO DE CONVÊNIO N° 2427-2026/SINFRA, FIRMADO COM A SECRETARIA DE ESTADO DE INFRAESTRUT",
-   "info": "",
-   "numero": "69/2026",
-   "processo": "00003806/2026",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "Aberto",
-   "forma": "Eletrônica",
-   "valor": 1464365.62,
-   "abertura": "2026-11-30T08:00:00",
-   "encerramento": "2026-11-30T08:00:00",
-   "publicacao": "2026-11-12T16:25:05",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/37464989000102/2026/62",
-   "link_sistema": "https://www.gp.srv.br/transparencia_novamarilandia/servlet/licitacoes_v2?1",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "construcao"
-   ],
-   "visto_em": "2026-11-17T13:33:14"
-  },
-  {
-   "id": "24772246000140-1-000177/2026",
-   "fonte": "PNCP",
-   "municipio": "Lucas do Rio Verde",
-   "orgao": "MUNICIPIO DE LUCAS DO RIO VERDE",
-   "unidade": "Prefeitura Municipal de Lucas do Rio Verde - MT",
-   "esfera": "Municipal",
-   "objeto": "CONCESSÃO ONEROSA, INTRANSFERÍVEL E POR TEMPO DETERMINADO, DE ÁREA PÚBLICA AEROPORTUÁRIA EXTERNA (HANGAR 05), DESTINADO A CONSTRUÇÃO E EXPLORAÇÃO COMERCIAL DE ESTACIONAMENTO DE AERONAVES NO AEROPORTO BOM FUTURO, LOCALIZADO NO AEROPORTO BOM FUTURO NO MUNICÍPIO DE LUCAS DO RIO VERDE – MT.",
-   "info": "",
-   "numero": "CC 18/2026",
-   "processo": "162/2026",
-   "modalidade": "Concorrência - Presencial",
-   "modo_disputa": "Aberto-Fechado",
-   "forma": "Presencial",
-   "valor": 487555.2,
-   "abertura": "2026-10-29T17:00:00",
-   "encerramento": "2026-11-30T08:00:00",
-   "publicacao": "2026-12-08T14:42:26",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/24772246000140/2026/177",
-   "link_sistema": "",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "construcao"
-   ],
-   "visto_em": "2026-12-09T12:09:55"
-  },
-  {
-   "id": "01974088000105-1-000161/2026",
-   "fonte": "PNCP",
-   "municipio": "Primavera do Leste",
-   "orgao": "MUNICIPIO DE PRIMAVERA DO LESTE",
-   "unidade": "MUNICÍPIO DE PRIMAVERA DO LESTE/MT",
-   "esfera": "Municipal",
-   "objeto": "[LICITANET] - Registro de Preços, com fundamento na Lei Federal nº 14.133/2021 e demais normas aplicáveis, objetivando a futura e eventual contratação de empresa especializada na prestação de serviços de limpeza de fossa, limpeza de caixa de gordura, desentupimento de esgoto sanitário, desentupimento de caixa séptica e serviços de limpeza, desobstrução e sucção de redes coletoras de esgoto e águas pluviais com utilização de caminhão hidrojato combinado, destinados ao atendimento das demandas operacionais, preventivas e emergenciais das unidades administrativas vinculadas às Secretarias Municipais de Primavera do Leste – MT",
-   "info": "",
-   "numero": "064/2026",
-   "processo": "197/2026",
-   "modalidade": "Pregão - Eletrônico",
-   "modo_disputa": "Aberto",
-   "forma": "Eletrônica",
-   "valor": 647507.28,
-   "abertura": "2026-11-10T10:23:32",
-   "encerramento": "2026-11-30T08:30:00",
-   "publicacao": "2026-11-10T10:23:50",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/01974088000105/2026/161",
-   "link_sistema": "https://licitanet.com.br/sessao/207466",
-   "categorias": [
-    "Drenagem"
-   ],
-   "termos": [
-    "aguas pluviais"
-   ],
-   "visto_em": "2026-11-17T13:33:14"
-  },
-  {
-   "id": "01614088000102-1-000088/2026",
-   "fonte": "PNCP",
-   "municipio": "Feliz Natal",
-   "orgao": "MUNICIPIO DE FELIZ NATAL",
-   "unidade": "MUNICÍPIO DE FELIZ NATAL - MT",
-   "esfera": "Municipal",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA CONSTRUÇÃO DO CENTRO DE ATENDIMENTO AO AUTISMO, CONFORME TERMO DE CONVÊNIO Nº. 2325-2026/SINFRA – QUE ENTRE SI CELEBRAM A SECRETARIA DE ESTADO DE INFRAESTRUTURA E LOGÍSTICA – SINFRA E A PREFEITURA MUNICIPAL",
-   "info": "",
-   "numero": "0000007/2026",
-   "processo": "0000076/2026",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "Aberto",
-   "forma": "Eletrônica",
-   "valor": 3039197.47,
-   "abertura": "2026-11-11T08:00:00",
-   "encerramento": "2026-11-30T13:00:00",
-   "publicacao": "2026-11-09T10:20:57",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/01614088000102/2026/88",
-   "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]4VGFFiw36FsDRAsALoEfnR7hWROjPgojl5_3MB4eIKx1kdHNkKIBhzI5EgwpaS6T7Wtvltz8SN2ZdkL1YIY0mGz/QhyKM9dLCz8gley_k2k=",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "construcao"
-   ],
-   "visto_em": "2026-11-17T13:33:14"
-  },
-  {
-   "id": "37464989000102-1-000063/2026",
-   "fonte": "PNCP",
-   "municipio": "Nova Marilândia",
-   "orgao": "MUNICIPIO DE NOVA MARILANDIA",
-   "unidade": "PREFEITURA MUNICIPAL DE NOVA MARILÂNDIA - MT",
-   "esfera": "Municipal",
-   "objeto": "CONTRATAÇÃO DE EMPRESA DE ENGENHARIA PARA EXECUÇÃO DE OBRA DE REFORMA E AMPLIAÇÃO DO PRÉDIO DE ASISTÊNCIA SOCIAL MUNICIPAL (CENTRO DE CONVIVÊNCIA PARA CRIANÇAS E ADOLESCENTES), DE ACORDO COM O TERMO DE CONVÊNIO N° 2413-2026/SINFRA, FIRMADO COM A SECRETARI",
-   "info": "",
-   "numero": "70/2026",
-   "processo": "00003807/2026",
-   "modalidade": "Concorrência - Eletrônica",
-   "modo_disputa": "Aberto",
-   "forma": "Eletrônica",
-   "valor": 1424719.41,
-   "abertura": "2026-11-30T13:00:00",
-   "encerramento": "2026-11-30T13:00:00",
-   "publicacao": "2026-11-12T17:24:26",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/37464989000102/2026/63",
-   "link_sistema": "https://www.gp.srv.br/transparencia_novamarilandia/servlet/licitacoes_v2?1",
-   "categorias": [
-    "Obras civis e Estradas"
-   ],
-   "termos": [
-    "ampliacao",
-    "reforma"
-   ],
-   "visto_em": "2026-11-17T13:33:14"
-  },
   {
    "id": "03507498000171-1-000148/2026",
    "fonte": "PNCP",
@@ -5113,6 +4936,37 @@
    "visto_em": "2026-12-01T12:56:29"
   },
   {
+   "id": "01617905000178-1-000021/2026",
+   "fonte": "PNCP",
+   "municipio": "Carlinda",
+   "orgao": "MUNICIPIO DE CARLINDA",
+   "unidade": "PREFEITURA MUNICIPAL DE CARLINDA - MT",
+   "esfera": "Municipal",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DA REFORMA, AMPLIAÇÃO E CONSTRUÇÃO DE INFRAESTRUTURA ESPORTIVA NA ESCOLA MUNICIPAL MANOEL BANDEIRA, LOCALIZADA NO MUNICÍPIO DE CARLINDA - MT",
+   "info": "",
+   "numero": "3/2026",
+   "processo": "78",
+   "modalidade": "Concorrência - Presencial",
+   "modo_disputa": "Fechado-Aberto",
+   "forma": "Presencial",
+   "valor": 2967995.57,
+   "abertura": "2027-01-19T08:00:00",
+   "encerramento": "2027-01-19T08:00:00",
+   "publicacao": "2026-12-30T08:16:23",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/01617905000178/2026/21",
+   "link_sistema": "https://transparencia.agilicloud.com.br/prefcarlinda-mt/licitacoes/licitacao?id=14105",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "ampliacao",
+    "construcao",
+    "reforma"
+   ],
+   "visto_em": "2026-12-31T00:44:38"
+  },
+  {
    "id": "03214145000183-1-000105/2026",
    "fonte": "PNCP",
    "municipio": "Cáceres",
@@ -5355,6 +5209,36 @@
     "tsd"
    ],
    "visto_em": "2026-12-10T12:11:53"
+  },
+  {
+   "id": "24772246000140-1-000183/2026",
+   "fonte": "PNCP",
+   "municipio": "Lucas do Rio Verde",
+   "orgao": "MUNICIPIO DE LUCAS DO RIO VERDE",
+   "unidade": "Prefeitura Municipal de Lucas do Rio Verde - MT",
+   "esfera": "Municipal",
+   "objeto": "Contratação de empresa especializada em serviços de engenharia (fornecimento de mão-de-obra e materiais) para a Reforma da Cozinha da Escola Municipal Olavo Bilac, conforme Memorial Descritivo, Projetos e Planilha Orçamentária, no município de Lucas do Rio Verde – MT.",
+   "info": "",
+   "numero": "CE 21/2026",
+   "processo": "195/2026",
+   "modalidade": "Concorrência - Eletrônica",
+   "modo_disputa": "Aberto-Fechado",
+   "forma": "Eletrônica",
+   "valor": 697162.57,
+   "abertura": "2027-01-04T17:00:00",
+   "encerramento": "2027-01-27T08:00:00",
+   "publicacao": "2026-12-30T10:11:27",
+   "situacao": "Divulgada no PNCP",
+   "link": "https://pncp.gov.br/app/editais/24772246000140/2026/183",
+   "link_sistema": "",
+   "categorias": [
+    "Obras civis e Estradas"
+   ],
+   "termos": [
+    "reforma",
+    "servicos de engenharia"
+   ],
+   "visto_em": "2026-12-31T00:44:38"
   },
   {
    "id": "03239076000162-1-000173/2026",
@@ -5724,36 +5608,6 @@
     "construcao"
    ],
    "visto_em": "2026-12-09T12:09:55"
-  },
-  {
-   "id": "01614517000133-1-000088/2026",
-   "fonte": "PNCP",
-   "municipio": "Novo Mundo",
-   "orgao": "MUNICIPIO DE NOVO MUNDO",
-   "unidade": "PREFEITURA MUNICIPAL DE NOVO MUNDO - MT",
-   "esfera": "Municipal",
-   "objeto": "DISPENSA DE LICITAÇÃO PARA AQUISIÇÃO DE 01 (UM) COMPRESSOR DE AR DE 2 HP E 01 (UM) COMPRESSOR DE AR DE 60 PCM, DESTINADOS AO CONTROLE E ACIONAMENTO DAS VÁLVULAS DA ESTAÇÃO DE TRATAMENTO DE ÁGUA – ETA, PARA ATENDER ÀS NECESSIDADES DO DEPARTAMENTO DE ÁGUA E ESGOTO DA SECRETARIA MUNICIPAL DE TRANSPORTE E OBRAS PÚBLICAS DO MUNICÍPIO DE NOVO MUNDO – MT.",
-   "info": "",
-   "numero": "28/2026",
-   "processo": "99",
-   "modalidade": "Dispensa",
-   "modo_disputa": "Não se aplica",
-   "forma": "Não informado",
-   "valor": 40640.0,
-   "abertura": null,
-   "encerramento": null,
-   "publicacao": "2026-11-30T10:03:46",
-   "situacao": "Divulgada no PNCP",
-   "link": "https://pncp.gov.br/app/editais/01614517000133/2026/88",
-   "link_sistema": "https://transparencia.agilicloud.com.br/prefnovomundo-mt/licitacoes/licitacao?id=1652",
-   "categorias": [
-    "Saneamento e Água"
-   ],
-   "termos": [
-    "estacao de tratamento",
-    "eta"
-   ],
-   "visto_em": "2026-12-01T12:56:29"
   },
   {
    "id": "15024037000127-1-000091/2026",
